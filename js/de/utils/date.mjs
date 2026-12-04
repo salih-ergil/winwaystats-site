@@ -52,6 +52,11 @@ export function longDate(d, zone = 'local') {
     const x = tr(d, zone);
     return t('date.longDate', { day: x.getUTCDate(), month: MONTHS_LONG[x.getUTCMonth()], year: x.getUTCFullYear() }).toLocaleUpperCase(locale);
 }
+/** "24 Eylül 2026" (cümle içinde; longDate'in büyük harfsiz hali) */
+export function plainLongDate(d, zone = 'local') {
+    const x = tr(d, zone);
+    return t('date.longDate', { day: x.getUTCDate(), month: MONTHS_LONG[x.getUTCMonth()], year: x.getUTCFullYear() });
+}
 /** "12.09.2026" */
 export function shortDate(d, zone = 'local') {
     const x = tr(d, zone);
