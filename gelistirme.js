@@ -29,7 +29,13 @@ function list(rows, kind) {
   if (!items.length) return '';
   const mark = kind === 'done' ? '✓' : '→';
   return `<h3>${esc(kind === 'done' ? s.done : s.next)}</h3><ul class="dev-list ${kind}">${items
-    .map((r) => `<li><span class="dev-mark">${mark}</span><span>${esc(r.text?.[W.lang] || r.text?.tr || '')}</span></li>`)
+    .map((r) => {
+      // "8 Ekim · ..." biçiminde tarih kalın yazılır (Salih, 2026-12-04)
+      const txt = r.text?.[W.lang] || r.text?.tr || '';
+      const i = txt.indexOf(' · ');
+      const body = i > 0 && i < 14 ? `<b>${esc(txt.slice(0, i))}</b> · ${esc(txt.slice(i + 3))}` : esc(txt);
+      return `<li><span class="dev-mark">${mark}</span><span>${body}</span></li>`;
+    })
     .join('')}</ul>`;
 }
 async function loadCalendar() {
