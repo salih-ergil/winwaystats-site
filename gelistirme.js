@@ -43,13 +43,14 @@ async function loadCalendar() {
       box.innerHTML = `<p class="muted">${esc(s.empty)}</p>`;
       return;
     }
-    box.innerHTML = weeks
-      .map((w, i) => {
-        const wr = rows.filter((x) => x.week === w);
-        const head = i === 1 ? `<h2 class="dev-older">${esc(s.older)}</h2>` : '';
-        return `${head}<section class="card panel dev-week${i === 0 ? ' current' : ''}"><h2>${esc(weekLabel(w))}</h2>${list(wr, 'done')}${list(wr, 'next')}</section>`;
-      })
-      .join('');
+    // Son hafta en üstte; görüş formu onun altında; önceki haftalar formun altında (Salih, 2026-12-04)
+    const card = (w, current) => {
+      const wr = rows.filter((x) => x.week === w);
+      return `<section class="card panel dev-week${current ? ' current' : ''}"><h2>${esc(weekLabel(w))}</h2>${list(wr, 'done')}${list(wr, 'next')}</section>`;
+    };
+    box.innerHTML = card(weeks[0], true);
+    const older = weeks.slice(1);
+    $('dev-older').innerHTML = older.length ? `<h2 class="dev-older">${esc(s.older)}</h2>${older.map((w) => card(w, false)).join('')}` : '';
   } catch {
     box.innerHTML = `<p class="msg error">${esc(s.loadError)}</p>`;
   }
