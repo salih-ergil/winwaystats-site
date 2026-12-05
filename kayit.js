@@ -171,6 +171,12 @@ async function submitForm(e) {
       msg.className = 'msg error';
       return;
     }
+    // E-posta kodu kayıtta istenmez (Salih, 2026-12-05; sunucuda mailer_autoconfirm açık): oturum hemen gelir, kod adımı atlanır.
+    // Doğrulama ödül talebinde yapılacak. Ayar kapatılırsa (oturum gelmez) eski kod adımı aynen çalışır.
+    if (data.session) {
+      await finishSignup();
+      return;
+    }
     $('otp-email').textContent = email;
     step('step-otp');
   } catch (err) {
@@ -182,6 +188,17 @@ async function submitForm(e) {
     if (window.turnstile) window.turnstile.reset();
     captchaToken = null;
   }
+}
+
+async function finishSignup() {
+  store('ww_partner_code', null);
+  store('ww_partner_source', null);
+  // Partnere bağlandı mı (bilgi amaçlı); site oturumu kapatılır, kullanıcı uygulamada giriş yapacak
+  const { data: st } = await client.rpc('my_partner_status');
+  $('done-linked').hidden = !st?.linked;
+  $('done-partner').hidden = !fromPartner;
+  await client.auth.signOut();
+  step('step-done');
 }
 
 async function submitOtp(e) {
@@ -198,14 +215,7 @@ async function submitOtp(e) {
   try {
     const { error } = await client.auth.verifyOtp({ email, token: v, type: 'email' });
     if (error) throw error;
-    store('ww_partner_code', null);
-    store('ww_partner_source', null);
-    // Partnere bağlandı mı (bilgi amaçlı); site oturumu kapatılır, kullanıcı uygulamada giriş yapacak
-    const { data: st } = await client.rpc('my_partner_status');
-    $('done-linked').hidden = !st?.linked;
-    $('done-partner').hidden = !fromPartner;
-    await client.auth.signOut();
-    step('step-done');
+    await finishSignup();
   } catch (err) {
     msg.textContent = /expired|invalid/i.test(String(err?.message)) ? s.err.otpBad : s.err.generic;
     msg.className = 'msg error';
