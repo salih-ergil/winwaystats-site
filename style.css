@@ -128,3 +128,11 @@ table.inner td { white-space: normal; }
   .stats.three { grid-template-columns: 1fr; }
   .stat b { font-size: 19px; }
 }
+
+/* Çerez bandı (2026-12-12): "Kabul et" ve "Reddet" aynı görünümde */
+.cerez { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: var(--surface, #1b231c); border-top: 1px solid var(--border); padding: 14px 0 calc(14px + env(safe-area-inset-bottom, 0px)); box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.35); }
+.cerez[hidden] { display: none; }
+.cerez .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.cerez p { flex: 1 1 420px; margin: 0; font-size: 14px; line-height: 1.5; }
+.cerez-btns { display: flex; gap: 10px; flex: 0 0 auto; }
+.cerez-btns button { min-width: 120px; }
