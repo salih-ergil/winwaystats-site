@@ -1,7 +1,8 @@
 // winwaystats.com çerez izni ve Meta pikseli (Salih, 2026-12-12). Piksel yalnızca "Kabul et"ten sonra yüklenir; "Reddet"te hiçbir
 // reklam çerezi yüklenmez. Seçim tarayıcıda saklanır (ws-cerez: kabul / red); alt bilgideki "Çerez tercihleri" bandı yeniden açar.
 // Sadece piksel açık sayfalarda yüklenir (ana sayfa, yasal metinler, yazılar); kayıt, Verilerim, Hesap Silme, kupon ve Partners'ta yok.
-// Meta'nın otomatik yapılandırması (düğme / form bilgisi toplama) kapalı; sadece sayfa görüntüleme (PageView) gönderilir.
+// Meta'nın otomatik yapılandırması (düğme / form bilgisi toplama) kapalı; sayfa görüntüleme (PageView) ve mağaza düğmesi tıklaması
+// (StoreClick, store: app_store / google_play) gönderilir.
 (function () {
   var KEY = 'ws-cerez';
   var script = document.currentScript;
@@ -45,6 +46,11 @@
     var c = get();
     if (c === 'kabul') load();
     else if (c !== 'red') show();
+    // Mağaza düğmesi: izin verilmişse Meta'ya "StoreClick" olayı (bağlantı yeni sekmede açılır, sayfa olayı gönderebilir)
+    document.addEventListener('click', function (e) {
+      var m = e.target && e.target.closest ? e.target.closest('[data-magaza]') : null;
+      if (m && loaded && window.fbq) window.fbq('trackCustom', 'StoreClick', { store: m.getAttribute('data-magaza') });
+    });
     document.addEventListener('click', function (e) {
       var t = e.target && e.target.closest ? e.target.closest('[data-cerez]') : null;
       if (!t) return;

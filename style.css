@@ -136,3 +136,8 @@ table.inner td { white-space: normal; }
 .cerez p { flex: 1 1 420px; margin: 0; font-size: 14px; line-height: 1.5; }
 .cerez-btns { display: flex; gap: 10px; flex: 0 0 auto; }
 .cerez-btns button { min-width: 120px; }
+
+/* Mağaza düğmeleri (2026-12-12) */
+.store-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.store-btn { display: inline-flex; align-items: center; justify-content: center; min-width: 200px; padding: 13px 20px; border-radius: 12px; background: var(--green); color: var(--on-green); font-weight: 700; font-size: 16px; text-decoration: none; }
+.store-btn:hover { filter: brightness(1.08); }
