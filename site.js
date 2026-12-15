@@ -98,7 +98,7 @@
   /* Manifesto: kaydırdıkça kelime kelime yanar */
   var words = document.getElementById('words');
   if (words) {
-    var hl = ['keyfi', 'gerçek.', 'parayı', 'dışarıda'];
+    var hl = (words.dataset.hl || '').split('|');
     words.innerHTML = words.textContent.trim().split(/\s+/).map(function (w) {
       return '<span' + (hl.indexOf(w) >= 0 ? ' data-hl' : '') + '>' + w + '</span> ';
     }).join('');
@@ -127,7 +127,7 @@
   steps.forEach(function (s) { sio.observe(s); });
 
   /* Sayılar sayarak artar */
-  var fmt = new Intl.NumberFormat('tr-TR');
+  var fmt = new Intl.NumberFormat(root.lang || 'tr');
   var cio = new IntersectionObserver(function (es) {
     es.forEach(function (e) {
       if (!e.isIntersecting) return;
