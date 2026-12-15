@@ -5,10 +5,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Cyg1qhKVyS1XvSyd+hQMhN5/E6YljDWuiMbT4Kj6vO4=' https://challenges.cloudflare.com https://connect.facebook.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://gvpyzzcbcvlwrqhcnrqf.supabase.co https://www.facebook.com; connect-src 'self' https://gvpyzzcbcvlwrqhcnrqf.supabase.co wss://gvpyzzcbcvlwrqhcnrqf.supabase.co https://challenges.cloudflare.com https://connect.facebook.net https://www.facebook.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>if(top!==self){document.documentElement.style.display='none';top.location=self.location.href;}</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Yarışma ve Ödül Kuralları · WinwayStats</title>
 <meta name="description" content="WinwayStats: gerçek para olmadan futbol tahmini ve davranış farkındalığı.">
-<meta name="theme-color" content="#1d211d">
+<meta name="theme-color" content="#0b110c">
 <meta name="facebook-domain-verification" content="mmcepxg8l0q2dr0wh0cwvobyrvut7m">
 <link rel="icon" href="/favicon.png">
 <link rel="canonical" href="https://winwaystats.com/yarisma-kurallari">
@@ -30,71 +30,84 @@
 <meta property="og:image" content="https://winwaystats.com/icon.png">
 <meta property="og:locale" content="tr_TR">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/style.css">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/Montserrat.woff2" crossorigin>
+<link rel="stylesheet" href="/ortak.css?v=646709d2c9">
+<link rel="stylesheet" href="/sayfa.css?v=b2657ca6cf">
 </head>
-<body>
-<header class="site"><div class="wrap">
-  <a class="brand" href="/"><img src="/icon.png" alt="" width="32" height="32">WinwayStats</a>
-  <nav class="main"><a href="/">Anasayfa</a><a href="/yazilar">Yazılar</a><a href="/verilerim">Verilerim</a><a href="/hesap-silme">Hesap Silme</a></nav>
-  <div class="langs"><a href="/yarisma-kurallari" hreflang="tr" aria-current="true">TR</a><a href="/en/yarisma-kurallari" hreflang="en">EN</a><a href="/de/yarisma-kurallari" hreflang="de">DE</a><a href="/ru/yarisma-kurallari" hreflang="ru">RU</a><a href="/es/yarisma-kurallari" hreflang="es">ES</a><a href="/fr/yarisma-kurallari" hreflang="fr">FR</a><a href="/pt/yarisma-kurallari" hreflang="pt">PT</a><a href="/it/yarisma-kurallari" hreflang="it">IT</a><a href="/pl/yarisma-kurallari" hreflang="pl">PL</a></div>
-</div></header>
-<main><div class="wrap">
+<body class="ic">
+<div class="spot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a class="brand" href="/"><img src="/img/simge.png" alt="" width="34" height="34"><span>Winway<b>Stats</b></span></a>
+  <nav class="links"><a href="/#nasil">Nasıl çalışır</a><a href="/yazilar">Yazılar</a><a href="/verilerim">Verilerim</a><a href="/#sss">SSS</a></nav>
+  <div class="nav-right">
+    <a class="btn btn-sm magnet" href="/#indir"><span class="uzun">Ücretsiz indir</span><span class="kisa">İndir</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü" data-open="Menü" data-close="Menüyü kapat"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden><div class="menu-in">
+  <div class="menu-main"><a href="/yazilar"><b>Yazılar</b><span>WinwayStats hakkında yazılar</span></a><a href="/verilerim"><b>Verilerim</b><span>Hesabındaki verileri gör</span></a><a href="/hesap-silme"><b>Hesap Silme</b><span>Hesabını ve verilerini sil</span></a><a href="mailto:info@winway.com.tr"><b>İletişim</b><span>info@winway.com.tr</span></a></div>
+  <div class="menu-cols"><div><h3>Anasayfa</h3><a href="/#nasil">Nasıl çalışır</a><a href="/#kurallar">Değişmez kurallar</a><a href="/#pisagol">Pisagol</a><a href="/#sss">Sık sorulanlar</a></div><div><h3>Kurumsal ve yasal</h3><a href="/hakkimizda">Hakkımızda</a><a href="/yarisma-kurallari" aria-current="page">Yarışma ve Ödül Kuralları</a><a href="/gizlilik">Gizlilik Politikası</a><a href="/kvkk">KVKK Aydınlatma Metni</a><a href="/kullanici-sozlesmesi">Kullanıcı Sözleşmesi</a></div></div>
+  <div class="menu-lang"><a href="/yarisma-kurallari" hreflang="tr" class="on" aria-current="true">TR</a><a href="/en/yarisma-kurallari" hreflang="en">EN</a><a href="/de/yarisma-kurallari" hreflang="de">DE</a><a href="/ru/yarisma-kurallari" hreflang="ru">RU</a><a href="/es/yarisma-kurallari" hreflang="es">ES</a><a href="/fr/yarisma-kurallari" hreflang="fr">FR</a><a href="/pt/yarisma-kurallari" hreflang="pt">PT</a><a href="/it/yarisma-kurallari" hreflang="it">IT</a><a href="/pl/yarisma-kurallari" hreflang="pl">PL</a></div>
+</div></div>
+<main id="top">
+<section class="sh"><svg class="sh-pitch" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><line x1="600" y1="0" x2="600" y2="420"/><circle cx="600" cy="210" r="120"/><rect x="-10" y="60" width="200" height="300"/><rect x="1010" y="60" width="200" height="300"/><path d="M190 140 A86 86 0 0 1 190 280"/><path d="M1010 140 A86 86 0 0 0 1010 280"/></g></svg><div class="sw"><p class="eyebrow">Kurumsal</p><h1>Yarışma ve Ödül Kuralları</h1><p class="updated">15 Aralık 2026 (yürürlük: 1 Aralık 2026)</p></div></section>
+<div class="sw legal-grid">
+<aside class="toc"><details id="toc"><summary>İçindekiler</summary><nav><a href="#b1">1. Yarışmanın niteliği</a><a href="#b2">2. Puan ve sıralama</a><a href="#b3">3. Ödüle katılım şartları</a><a href="#b4">4. Aylık paket ödülü (PRO süresi)</a><a href="#b5">5. Harcanabilir puan</a><a href="#b6">6. Ödül Dönemi ve fiziki ödüller</a><a href="#b7">7. Kuralların değişmesi ve duyuru</a><a href="#b8">8. Takvim özeti (2026-27 sezonu)</a></nav></details></aside>
 <article class="legal">
 
-<h1>Yarışma ve Ödül Kuralları</h1>
-<div class="updated">15 Aralık 2026 (yürürlük: 1 Aralık 2026)</div>
-<h2>1. Yarışmanın niteliği</h2>
+<section id="b1"><h2>1. Yarışmanın niteliği</h2>
 <p>WinwayStats aylık sıralaması, futbol maçlarına ilişkin tahmin kararlarının bir takvim ayı boyunca biriken sonucuna göre düzenlenen, bilgi ve karar kalitesine dayalı bir beceri yarışmasıdır. Sıralama tek bir kuponun sonucuna göre değil, ay içindeki bütün kuponlardan kazanılan ve kaybedilen puanların toplamına göre belirlenir.</p>
 <p>Katılım ücretsizdir. Yarışmaya katılmak, puan kazanmak veya bu kurallardaki şartları sağlayarak ödül almak için ücretli abonelik ya da başka bir ödeme gerekmez; coin satın alınamaz. Her kullanıcıya her ayın 1'inde 50.000 ₵ aylık bütçe tanımlanır.</p>
 <p>Uygulama özelliklerine erişim, üyelik paketine ve varsa deneme veya promosyon süresine göre farklılık gösterebilir. Ancak üyelik türü; aylık coin bütçesini, kuponların puanlandırılmasını, sıralama ve eşitlik kurallarını, harcanabilir puan kazanma koşullarını veya ödüllerin puan karşılıklarını değiştirmez. Ücretli abonelik nedeniyle ek coin, ek puan, puan çarpanı, sıralama önceliği veya ödül talebinde ayrıcalık tanınmaz.</p>
 <p>Hesap yaşı, farklı günlerde katılım, puan, bakiye, sıralama ve ödül dönemlerine ilişkin koşullar, üyelik türünden bağımsız olarak bütün katılımcılara aynı şekilde uygulanır. Ücretli abonelik, bu koşullardan herhangi birini kaldırmaz veya hafifletmez; tek başına ödüle hak kazandırmaz ve ödül kazanmayı garanti etmez.</p>
 <p>Coin ve puanın parasal değeri yoktur; satılamaz, devredilemez, nakde ya da başka bir değere çevrilemez. Puan yalnızca bu kurallarda tanımlanan ödüller için kullanılabilir.</p>
-<p>Yarışmayı yalnızca Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi (&quot;WinwayStats&quot;) düzenler. Apple Inc. ve Google LLC bu yarışmanın ve ödüllerin sponsoru değildir ve bunlarla hiçbir şekilde ilgili değildir.</p>
-<h2>2. Puan ve sıralama</h2>
+<p>Yarışmayı yalnızca Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi (&quot;WinwayStats&quot;) düzenler. Apple Inc. ve Google LLC bu yarışmanın ve ödüllerin sponsoru değildir ve bunlarla hiçbir şekilde ilgili değildir.</p></section>
+<section id="b2"><h2>2. Puan ve sıralama</h2>
 <p>Puan, her kuponun sonucuna göre kazanılır ya da kaybedilir. Puan tahmin sayısıyla değil, kararın sonucuyla değişir.</p>
 <p>Kuponun puanı şöyle hesaplanır (1 Aralık 2026 ve sonrasında oynanan kuponlar):</p>
-<p class="item">• Kazanan kupon: Tekli kuponda maçın oranı × puan çarpanı. Kombine kuponda (iki ve daha fazla maç) toplam oran × puan çarpanı; toplam oran, kupondaki maçların oranlarının çarpımıdır ve 100'ü geçerse 100 sayılır. Örnek (çarpan 1,47): 2,40 oranlı tekli kupon 3,53 puan; 2,29 ve 1,48 oranlı kombine kupon (toplam oran 3,39) 4,98 puan alır.</p>
-<p class="item">• Kaybeden kupon: Tekli kuponda (oran × 1,47) ÷ (oran − 1) kadar eksi puan yazılır. Kombine kuponda toplam oran − maç sayısı kadar eksi puan yazılır; bu değer (toplam oran × 1,47) ÷ (toplam oran − 1) değerinden az olamaz ve toplam oran 100'ü geçerse 100 sayılır. Örnekler: 1,50 oranlı tekli kupon kazanırsa +2,21, kaybederse −4,42; 3,00 oranlı tekli kupon kazanırsa +4,41, kaybederse −2,21; toplam oranı 21,24 olan 7 maçlık kupon kazanırsa +31,22, kaybederse −14,24; toplam oranı 100'ü geçen 5 maçlık kupon kazanırsa +147, kaybederse −95 puan.</p>
-<p class="item">• Puan çarpanı ve Başlangıç dönemi: Puan çarpanı 1,47'dir. Her hesabın ilk 30 takvim günü Başlangıç dönemidir: dönemin 1. günü çarpan 1,47'dir ve her gün 0,02 artar (30. gün 2,05); 31. günden itibaren 1,47'dir. Dönem hesabın açıldığı gün başlar; 1 Aralık 2026'dan önce açılmış hesaplarda 1 Aralık 2026'da başlar. Kupona, oynandığı günün (Türkiye saati) çarpanı uygulanır. Başlangıç dönemi çarpanı yalnızca kazanılan puana uygulanır; kaybedilen puan her zaman 1,47 ile hesaplanır. Gün sayımı kupon oynansa da oynanmasa da ilerler. Başlangıç dönemi bütün kullanıcılara üyelik türünden bağımsız olarak aynı şekilde uygulanır.</p>
-<p class="item">• Haftalık ek puan: Başlangıç döneminin her tam haftasında (1–7, 8–14, 15–21 ve 22–28. günler), haftanın yedi gününün her birinde o gün oynanıp sonuçlanan kuponların Başlangıç dönemi çarpanıyla hesaplanan puanı, aynı kuponların 1,47 ile hesaplanan puanından yüksekse (günlük fark artıysa), o haftanın günlük farklarının toplamının üçte biri ek puan olarak eklenir. Kupon oynanmayan ya da günlük farkı sıfır olan bir gün, o haftayı ek puan dışında bırakır. Ek puan, haftanın bütün kuponları sonuçlandıktan sonra haftanın son gününün (Türkiye saati) ait olduğu aya yazılır. 29. ve 30. günler ek puana girmez.</p>
-<p class="item">• Kupon tutarı: Tam puan için kupon tutarı en az 500 ₵ (aylık bütçenin %1'i) olmalıdır. Daha düşük tutarda puan, tutarla orantılı azalır (250 ₵'lik kupon yarım puan alır). 500 ₵'nin üzerindeki tutar ek puan getirmez. Bu kural kaybeden kuponun eksi puanına da uygulanır.</p>
-<p class="item">• Puanda kullanılan oran: Puan, kuponun oynandığı anda uygulamada gösterilen ve kuponun oynandığı orandan hesaplanır; maçın oranı sonradan değişse de kuponun puanı değişmez.</p>
-<p class="item">• İptal edilen maç ve iade: Kombine kupondaki iptal edilen maç hesaptan çıkarılır, puan kalan maçlarla hesaplanır. İade edilen kupon ve henüz sonuçlanmamış kupon 0 puandır.</p>
-<p class="item">• Tekrar oynanan kupon: Aynı tahminlerden oluşan bir kupon, puan alan önceki kupondan sonraki 3 dakika içinde yeniden oynanırsa puan almaz; yalnızca coin hesabında geçerlidir.</p>
-<p class="item">• Puanlar iki ondalık basamağa yuvarlanır. Kuponun puanı, kuponun oynandığı ayın puanına yazılır. Bir ayın puan toplamı eksiye düşebilir. Bir kupon ay bittikten sonra sonuçlanırsa coin kazancı ya da iadesi de kuponun oynandığı ayın ay sonu bakiyesine sayılır; yeni ayın 50.000 ₵ bütçesine eklenmez. İzleyen ayın 8'ine kadar sonuçlanmayan kupon, aylık paket ödülünün hesabında dikkate alınmaz.</p>
-<p class="item">• 1 Aralık 2026'dan önce oynanan kuponların puanı, oynandıkları tarihte geçerli kuralla hesaplanmış olarak kalır.</p>
+<p class="item">Kazanan kupon: Tekli kuponda maçın oranı × puan çarpanı. Kombine kuponda (iki ve daha fazla maç) toplam oran × puan çarpanı; toplam oran, kupondaki maçların oranlarının çarpımıdır ve 100'ü geçerse 100 sayılır. Örnek (çarpan 1,47): 2,40 oranlı tekli kupon 3,53 puan; 2,29 ve 1,48 oranlı kombine kupon (toplam oran 3,39) 4,98 puan alır.</p>
+<p class="item">Kaybeden kupon: Tekli kuponda (oran × 1,47) ÷ (oran − 1) kadar eksi puan yazılır. Kombine kuponda toplam oran − maç sayısı kadar eksi puan yazılır; bu değer (toplam oran × 1,47) ÷ (toplam oran − 1) değerinden az olamaz ve toplam oran 100'ü geçerse 100 sayılır. Örnekler: 1,50 oranlı tekli kupon kazanırsa +2,21, kaybederse −4,42; 3,00 oranlı tekli kupon kazanırsa +4,41, kaybederse −2,21; toplam oranı 21,24 olan 7 maçlık kupon kazanırsa +31,22, kaybederse −14,24; toplam oranı 100'ü geçen 5 maçlık kupon kazanırsa +147, kaybederse −95 puan.</p>
+<p class="item">Puan çarpanı ve Başlangıç dönemi: Puan çarpanı 1,47'dir. Her hesabın ilk 30 takvim günü Başlangıç dönemidir: dönemin 1. günü çarpan 1,47'dir ve her gün 0,02 artar (30. gün 2,05); 31. günden itibaren 1,47'dir. Dönem hesabın açıldığı gün başlar; 1 Aralık 2026'dan önce açılmış hesaplarda 1 Aralık 2026'da başlar. Kupona, oynandığı günün (Türkiye saati) çarpanı uygulanır. Başlangıç dönemi çarpanı yalnızca kazanılan puana uygulanır; kaybedilen puan her zaman 1,47 ile hesaplanır. Gün sayımı kupon oynansa da oynanmasa da ilerler. Başlangıç dönemi bütün kullanıcılara üyelik türünden bağımsız olarak aynı şekilde uygulanır.</p>
+<p class="item">Haftalık ek puan: Başlangıç döneminin her tam haftasında (1–7, 8–14, 15–21 ve 22–28. günler), haftanın yedi gününün her birinde o gün oynanıp sonuçlanan kuponların Başlangıç dönemi çarpanıyla hesaplanan puanı, aynı kuponların 1,47 ile hesaplanan puanından yüksekse (günlük fark artıysa), o haftanın günlük farklarının toplamının üçte biri ek puan olarak eklenir. Kupon oynanmayan ya da günlük farkı sıfır olan bir gün, o haftayı ek puan dışında bırakır. Ek puan, haftanın bütün kuponları sonuçlandıktan sonra haftanın son gününün (Türkiye saati) ait olduğu aya yazılır. 29. ve 30. günler ek puana girmez.</p>
+<p class="item">Kupon tutarı: Tam puan için kupon tutarı en az 500 ₵ (aylık bütçenin %1'i) olmalıdır. Daha düşük tutarda puan, tutarla orantılı azalır (250 ₵'lik kupon yarım puan alır). 500 ₵'nin üzerindeki tutar ek puan getirmez. Bu kural kaybeden kuponun eksi puanına da uygulanır.</p>
+<p class="item">Puanda kullanılan oran: Puan, kuponun oynandığı anda uygulamada gösterilen ve kuponun oynandığı orandan hesaplanır; maçın oranı sonradan değişse de kuponun puanı değişmez.</p>
+<p class="item">İptal edilen maç ve iade: Kombine kupondaki iptal edilen maç hesaptan çıkarılır, puan kalan maçlarla hesaplanır. İade edilen kupon ve henüz sonuçlanmamış kupon 0 puandır.</p>
+<p class="item">Tekrar oynanan kupon: Aynı tahminlerden oluşan bir kupon, puan alan önceki kupondan sonraki 3 dakika içinde yeniden oynanırsa puan almaz; yalnızca coin hesabında geçerlidir.</p>
+<p class="item">Puanlar iki ondalık basamağa yuvarlanır. Kuponun puanı, kuponun oynandığı ayın puanına yazılır. Bir ayın puan toplamı eksiye düşebilir. Bir kupon ay bittikten sonra sonuçlanırsa coin kazancı ya da iadesi de kuponun oynandığı ayın ay sonu bakiyesine sayılır; yeni ayın 50.000 ₵ bütçesine eklenmez. İzleyen ayın 8'ine kadar sonuçlanmayan kupon, aylık paket ödülünün hesabında dikkate alınmaz.</p>
+<p class="item">1 Aralık 2026'dan önce oynanan kuponların puanı, oynandıkları tarihte geçerli kuralla hesaplanmış olarak kalır.</p>
 <p>Aylık sıralama o ayın puan toplamına göre yapılır ve her ayın 1'inde (Türkiye saati) sıfırlanır. Sıralama bütün kullanıcılar için tektir; ülkeye göre ayrı sıralama yoktur.</p>
 <p>Puan eşitliğinde o ayki kazanma oranı (o ay sonuçlanan kuponlar içinde kazananların oranı) yüksek olan öne geçer; o da eşitse kullanıcı adı sırasında önce gelen öne geçer.</p>
 <p>Sıralama puanına hiçbir ödül işlemi dokunmaz: ödül almak sıralamadaki puanı ya da geçmiş tabloları değiştirmez.</p>
-<p>Temel sıralama bilgileri ve kullanıcının kendi yarışma verileri bütün üyelik türlerinde görüntülenebilir. Diğer kullanıcıların ayrıntılı kupon geçmişine, paylaşıma açık bekleyen kuponlarına ve kupon analiz özelliklerine erişim, üyelik paketine göre farklılık gösterebilir. Bu erişim farklılıkları puan hesaplama yöntemini, sıralama kurallarını veya ödüle hak kazanma koşullarını değiştirmez.</p>
-<h2>3. Ödüle katılım şartları</h2>
+<p>Temel sıralama bilgileri ve kullanıcının kendi yarışma verileri bütün üyelik türlerinde görüntülenebilir. Diğer kullanıcıların ayrıntılı kupon geçmişine, paylaşıma açık bekleyen kuponlarına ve kupon analiz özelliklerine erişim, üyelik paketine göre farklılık gösterebilir. Bu erişim farklılıkları puan hesaplama yöntemini, sıralama kurallarını veya ödüle hak kazanma koşullarını değiştirmez.</p></section>
+<section id="b3"><h2>3. Ödüle katılım şartları</h2>
 <p>Bir ayın ödüllerine katılabilmek için o ayın sonunda şunların tamamı gerekir:</p>
-<p class="item">• Hesap en az 30 günlük olmalıdır. Ancak hesabı ayın sonunda henüz 30 günlük olmayan kullanıcı bu nedenle ödülden düşmez ve puanı geçersiz sayılmaz: o ayın diğer şartlarını sağladıysa aylık paket ödülünü (bölüm 4) kazanır ve PRO süresi hesabın 31. gününde başlar; o ayın puanı harcanabilir puana (bölüm 5) bekletilerek, hesabın 31. gününde kendiliğinden eklenir. Örnek: 5 Aralık'ta açılan hesap Aralık'ın diğer şartlarını sağladıysa, Aralık puanı 4 Ocak'ta harcanabilir puana eklenir; Aralık sıralamasında ilk 20'ye girdiyse PRO süresi de 4 Ocak'ta başlar.</p>
-<p class="item">• O ay en az 14 farklı günde kupon oynanmış olmalıdır. Kısa süreli bir çıkış değil, ay boyunca süren karar süreci ödüllendirilir.</p>
-<p class="item">• Kullanıcı Sözleşmesi'ne ve bu kurallara uyulmuş olmalıdır. Birden fazla hesap kullanımı, otomasyon, hesap paylaşımı ya da hileli yoldan elde edilen puan ve sıralamalar geçersiz sayılır. Her ödül talebi onaylanmadan önce hesap incelenir; aykırılık bulunmayan talep onaylanır, aykırılık bulunan talep reddedilir ve ilgili puan geçersiz sayılır.</p>
-<p>Ödül almayan hesaplar: WinwayStats'ın yetkili, test ve inceleme hesapları. Bu hesaplar sıralamada görünebilir, ödül almaz. Partner programındaki kullanıcılar diğer kullanıcılarla aynı kurallarla ödül alabilir.</p>
-<h2>4. Aylık paket ödülü (PRO süresi)</h2>
+<p class="item">Hesap en az 30 günlük olmalıdır. Ancak hesabı ayın sonunda henüz 30 günlük olmayan kullanıcı bu nedenle ödülden düşmez ve puanı geçersiz sayılmaz: o ayın diğer şartlarını sağladıysa aylık paket ödülünü (bölüm 4) kazanır ve PRO süresi hesabın 31. gününde başlar; o ayın puanı harcanabilir puana (bölüm 5) bekletilerek, hesabın 31. gününde kendiliğinden eklenir. Örnek: 5 Aralık'ta açılan hesap Aralık'ın diğer şartlarını sağladıysa, Aralık puanı 4 Ocak'ta harcanabilir puana eklenir; Aralık sıralamasında ilk 20'ye girdiyse PRO süresi de 4 Ocak'ta başlar.</p>
+<p class="item">O ay en az 14 farklı günde kupon oynanmış olmalıdır. Kısa süreli bir çıkış değil, ay boyunca süren karar süreci ödüllendirilir.</p>
+<p class="item">Kullanıcı Sözleşmesi'ne ve bu kurallara uyulmuş olmalıdır. Birden fazla hesap kullanımı, otomasyon, hesap paylaşımı ya da hileli yoldan elde edilen puan ve sıralamalar geçersiz sayılır. Her ödül talebi onaylanmadan önce hesap incelenir; aykırılık bulunmayan talep onaylanır, aykırılık bulunan talep reddedilir ve ilgili puan geçersiz sayılır.</p>
+<p>Ödül almayan hesaplar: WinwayStats'ın yetkili, test ve inceleme hesapları. Bu hesaplar sıralamada görünebilir, ödül almaz. Partner programındaki kullanıcılar diğer kullanıcılarla aynı kurallarla ödül alabilir.</p></section>
+<section id="b4"><h2>4. Aylık paket ödülü (PRO süresi)</h2>
 <p>Her ay, 3. bölümdeki şartları sağlayan ve ay sonu bakiyesi 50.000 ₵'nin üzerinde olan kullanıcılar arasında puana göre ilk 20 sıraya giren ve o ay en az 120 puan toplayan kullanıcılara uygulama içi Winway Plus paketi erişimi verilir. Bu ödüller fiziki ödüllerden ayrı promosyon ödülleridir.</p>
-<p class="item">• 1–13. sıra: 1 ay PRO</p>
-<p class="item">• 14–20. sıra: 15 gün PRO</p>
+<p class="item">1–13. sıra: 1 ay PRO</p>
+<p class="item">14–20. sıra: 15 gün PRO</p>
 <p>Süren paketi olan kullanıcının kazandığı süre mevcut paketin bitişinden sonra başlar. Ödül paketi ücretsizdir; nakde, coin'e ya da başka ödüle çevrilemez, devredilemez; ücret iadesi ya da cayma hakkı konusu olmaz.</p>
 <p>Paket ödülü süresince PRO erişimleri açıktır; süre bitince FREE erişimi geçerli olur. Sürenin bitmesi kazanılmış puanı, sıralamayı ve ödül haklarını değiştirmez.</p>
 <p>Paket ödülü, o ayın bütün kuponları sonuçlandıktan sonra ve en geç izleyen ayın 8'ine kadar hesaba kendiliğinden tanımlanır.</p>
-<p>Paket ödülü bütün ülkelerde geçerlidir ve fiziki ödüllerden bağımsızdır; aynı ay hem paket hem fiziki ödül kazanılabilir.</p>
-<h2>5. Harcanabilir puan</h2>
+<p>Paket ödülü bütün ülkelerde geçerlidir ve fiziki ödüllerden bağımsızdır; aynı ay hem paket hem fiziki ödül kazanılabilir.</p></section>
+<section id="b5"><h2>5. Harcanabilir puan</h2>
 <p>Sıralama puanından ayrı olarak her kullanıcının bir harcanabilir puan bakiyesi vardır. Bu bakiye yalnızca Ödül Dönemi'nde (bölüm 6) ödül talebi için kullanılır; sıralamayı etkilemez.</p>
 <p>Bir ayın puanı, ay sonunda şu şartla harcanabilir puana eklenir: 3. bölümdeki şartlar sağlanmış, ay sonu bakiyesi en az 35.000 ₵ ve o ay en az 150 puan toplanmış olmalıdır. Bu şartı sağlamayan ayın puanı sıralamada kalır, harcanabilir puana eklenmez ve sonraki aya devretmez. Hesap yaşı şartı bunun istisnasıdır: ay sonunda hesabı henüz 30 günlük olmayan kullanıcının puanı silinmez, hesap 30 günü doldurduğunda eklenir (bölüm 3).</p>
 <p>Harcanabilir puan, ödül talebinde kullanıldıkça azalır. Kullanılmayan harcanabilir puan, kazanıldığı sezonun son ödül döneminin bitiminde (31 Temmuz) sona erer; yeni sezona devretmez.</p>
 <p>Harcanabilir puanın ne zaman kullanılabileceği, 2027-28 sezonundan itibaren iki kademeye göre belirlenir:</p>
-<p class="item">• A (Hemen): ay sonu bakiyesi 50.000 ₵ ve üzeri, o ay 200 puan ve üzeri, aylık sıralamada ilk 20 içinde → hemen sonraki ayın Ödül Dönemi (örnek: Eylül puanı → Ekim).</p>
-<p class="item">• B (Birikim): ay sonu bakiyesi 35.000 ₵ ve üzeri, o ay 150 puan ve üzeri, sıradan bağımsız → bir sonraki değil, ondan sonraki ayın Ödül Dönemi (örnek: Eylül puanı → Kasım).</p>
+<p class="item">A (Hemen): ay sonu bakiyesi 50.000 ₵ ve üzeri, o ay 200 puan ve üzeri, aylık sıralamada ilk 20 içinde → hemen sonraki ayın Ödül Dönemi (örnek: Eylül puanı → Ekim).</p>
+<p class="item">B (Birikim): ay sonu bakiyesi 35.000 ₵ ve üzeri, o ay 150 puan ve üzeri, sıradan bağımsız → bir sonraki değil, ondan sonraki ayın Ödül Dönemi (örnek: Eylül puanı → Kasım).</p>
 <p>A kademesi aynı ayda hem sıralamada hem bakiyeyi korumada başarıyı; B kademesi sürdürülen düzenli başarıyı ve sabrı ödüllendirir.</p>
-<p>2026-27 sezonu geçiş kuralı: Bu sezon iki Ödül Dönemi olduğundan A ve B kademesi ayrımı uygulanmaz; şartı sağlayan her ayın puanı en yakın Ödül Dönemi'nde kullanılabilir. Aralık 2026–Mart 2027 puanları Nisan 2027 döneminde, Nisan–Haziran 2027 puanları Temmuz 2027 döneminde kullanılır. Ekim ve Kasım 2026'da o tarihte geçerli kuralla (bakiye en az 40.000 ₵ ve en az 100 puan) biriken puanlar harcanabilir puan sayılır ve Nisan 2027 döneminde kullanılabilir; kimsenin kazanılmış puanı geriye dönük silinmez. Kademe ayrımı Eylül 2027 puanlarıyla başlar.</p>
-<h2>6. Ödül Dönemi ve fiziki ödüller</h2>
+<p>2026-27 sezonu geçiş kuralı: Bu sezon iki Ödül Dönemi olduğundan A ve B kademesi ayrımı uygulanmaz; şartı sağlayan her ayın puanı en yakın Ödül Dönemi'nde kullanılabilir. Aralık 2026–Mart 2027 puanları Nisan 2027 döneminde, Nisan–Haziran 2027 puanları Temmuz 2027 döneminde kullanılır. Ekim ve Kasım 2026'da o tarihte geçerli kuralla (bakiye en az 40.000 ₵ ve en az 100 puan) biriken puanlar harcanabilir puan sayılır ve Nisan 2027 döneminde kullanılabilir; kimsenin kazanılmış puanı geriye dönük silinmez. Kademe ayrımı Eylül 2027 puanlarıyla başlar.</p></section>
+<section id="b6"><h2>6. Ödül Dönemi ve fiziki ödüller</h2>
 <p>Ödül Dönemi, harcanabilir puanla ödül talep edilebilen süredir. Ödüller; hediye çekleri, ürünler ve WinwayStats'ın ödül listesinde duyurduğu diğer ödüllerdir. Ödül olarak para verilmez; WinwayStats bir ödülü nakde, coin'e ya da puana çevirmez ve ödül yerine para ödemez. Teslim edilen ödülün sonraki kullanımı kullanıcıya aittir.</p>
 <p>2026-27 sezonu takvimi:</p>
-<p class="item">• 1. Ödül Dönemi: talep 1–15 Nisan 2027, teslim 16–30 Nisan 2027.</p>
-<p class="item">• 2. Ödül Dönemi: talep 1–15 Temmuz 2027, teslim 16–30 Temmuz 2027.</p>
+<p class="item">1. Ödül Dönemi: talep 1–15 Nisan 2027, teslim 16–30 Nisan 2027.</p>
+<p class="item">2. Ödül Dönemi: talep 1–15 Temmuz 2027, teslim 16–30 Temmuz 2027.</p>
 <p>2027-28 sezonundan itibaren Ödül Dönemi her ay açılır; ilk dönem Ekim 2027'dir (Eylül 2027 puanlarıyla). Aylık dönemin günleri sezon başlamadan duyurulur.</p>
 <p>Ödül listesi ve puan karşılığı: Her Ödül Dönemi'nin ödül listesi ve ödüllerin puan karşılığı, talep süresinin başlangıcından en geç 20 gün önce uygulamada ve winwaystats.com'da açıklanır. Ödüllerin puan karşılığı, ödül listesiyle birlikte açıklanır.</p>
 <p>Talep sırası ve stok: Talep süresinin ilk 5 günü yalnızca harcanabilir puanı en yüksek ilk 20 kullanıcı talepte bulunabilir; 6. günden itibaren şartı sağlayan herkes talepte bulunabilir. Şeffaflık gereği bu 20 kullanıcı, talep süresi başlamadan önce uygulamada kullanıcı adıyla gösterilir. Bu 20 kullanıcı, talep süresinin başladığı gün saat 00:00'daki (Türkiye saati) harcanabilir puana göre belirlenir. Her ödül için stok sınırlıdır. Bir kullanıcı aynı dönemde aynı ödülü bir kez talep edebilir; farklı ödüller harcanabilir puanı yettiği ölçüde talep edilebilir. Stoğu biten ödül yerine, kullanıcı kabul ederse eşdeğer puan karşılığında hediye çeki verilir; kabul etmezse puan iade edilir.</p>
@@ -102,28 +115,33 @@
 <p>Teslim: Ödül, teslim süresi içinde WinwayStats tarafından kargoyla ya da hediye çekleri için e-postayla gönderilir. Teslim alınamayan ödül için dönem sonuna kadar ikinci deneme yapılır; yine teslim edilemezse puan iade edilir. Kargolama ve teslim maliyetleri kullanıcıdan temin edilmez.</p>
 <p>Teslim için istenen bilgiler: Ürün ya da deneyim ödülü talep eden kullanıcıdan, talep sırasında ve yalnızca teslim için (talep reddedilir ya da iptal edilirse silinir): ad ve soyad, teslimat adresi, telefon, 18 yaşından büyük olduğuna dair beyan; T.C. kimlik numarası; ödüle göre takım, maç ve tarih tercihi, beden ya da numara; maç bileti, gezi ve iki kişilik etkinliklerde katılımcıların adı ve soyadı, T.C. kimlik numarası, doğum tarihi ve telefonu ile Passolig kartı ve pasaport beyanı (diğer katılımcının bilgileri, talep eden kullanıcının o kişinin izniyle paylaştığını beyan etmesiyle alınır). Bu bilgiler teslim ve yasal yükümlülükler dışında kullanılmaz; saklama süresi Gizlilik Politikası'nda belirtilir. Bilgileri vermeyen kullanıcının talebi iptal edilir ve puanı iade edilir.</p>
 <p>Vergi ve yasal yükümlülükler: Ödüle ilişkin vergi ve benzeri yasal yükümlülükler WinwayStats tarafından yerine getirilir; kullanıcıdan hiçbir ad altında ücret istenmez.</p>
-<p>Ödül, talebi yapan hesabın sahibine teslim edilir; talep hakkı başka bir hesaba devredilemez, ödül WinwayStats tarafından nakde ya da başka ödüle çevrilmez.</p>
-<h2>7. Kuralların değişmesi ve duyuru</h2>
+<p>Ödül, talebi yapan hesabın sahibine teslim edilir; talep hakkı başka bir hesaba devredilemez, ödül WinwayStats tarafından nakde ya da başka ödüle çevrilmez.</p></section>
+<section id="b7"><h2>7. Kuralların değişmesi ve duyuru</h2>
 <p>Bu kurallar yayımlandığı tarihten sonraki aylar için geçerlidir; başlamış bir ayın kuralı o ay içinde değiştirilmez. Kasım 2026 ve önceki ayların ödülleri, o aylarda geçerli olan kurallarla verilir.</p>
 <p>Kural değişiklikleri, yürürlüğe girmeden önce uygulamada ve winwaystats.com'da duyurulur; ödül listesi ve puan karşılıkları için 6. bölümdeki süre geçerlidir.</p>
 <p>Yarışmaya katılım ücretsiz ve isteğe bağlıdır. Sıralamada yer almak ve ödül kazanmak için bu kuralların uygulamada, Yarışma ve Ödül Kuralları sayfasının sonunda kabul edilmesi gerekir; kabul tarihi kaydedilir. Kuralları kabul etmeyen kullanıcı 1 Aralık 2026'dan itibaren aylık sıralamada yer almaz ve ödül kazanamaz; uygulamanın diğer bölümlerini aynı şekilde kullanır ve kuralları istediği zaman kabul edebilir. Kurallar güncellendiğinde yeniden kabul istenir.</p>
-<p>Türkçe metin bağlayıcıdır; diğer dillerdeki çeviriler bilgi amaçlıdır.</p>
-<h2>8. Takvim özeti (2026-27 sezonu)</h2>
-<p class="item">• 1 Aralık 2026: Yeni kurallar yürürlükte; Kasım ödülleri önceki kuralla verilir.</p>
-<p class="item">• En geç 12 Mart 2027: 1. Ödül Dönemi'nin ödül listesi ve puan karşılıkları açıklanır.</p>
-<p class="item">• 1–15 Nisan 2027: 1. Ödül Dönemi talep (ilk 5 gün harcanabilir puanı en yüksek 20 kullanıcı); 16–30 Nisan teslim.</p>
-<p class="item">• En geç 11 Haziran 2027: 2. Ödül Dönemi'nin ödül listesi açıklanır.</p>
-<p class="item">• 1–15 Temmuz 2027: 2. Ödül Dönemi talep; 16–30 Temmuz teslim.</p>
-<p class="item">• 31 Temmuz 2027: Sezonun harcanabilir puanı sona erer.</p>
-<p class="item">• Eylül 2027: Yeni sezon; A / B kademesi başlar, ilk aylık Ödül Dönemi Ekim 2027.</p>
+<p>Türkçe metin bağlayıcıdır; diğer dillerdeki çeviriler bilgi amaçlıdır.</p></section>
+<section id="b8"><h2>8. Takvim özeti (2026-27 sezonu)</h2>
+<p class="item">1 Aralık 2026: Yeni kurallar yürürlükte; Kasım ödülleri önceki kuralla verilir.</p>
+<p class="item">En geç 12 Mart 2027: 1. Ödül Dönemi'nin ödül listesi ve puan karşılıkları açıklanır.</p>
+<p class="item">1–15 Nisan 2027: 1. Ödül Dönemi talep (ilk 5 gün harcanabilir puanı en yüksek 20 kullanıcı); 16–30 Nisan teslim.</p>
+<p class="item">En geç 11 Haziran 2027: 2. Ödül Dönemi'nin ödül listesi açıklanır.</p>
+<p class="item">1–15 Temmuz 2027: 2. Ödül Dönemi talep; 16–30 Temmuz teslim.</p>
+<p class="item">31 Temmuz 2027: Sezonun harcanabilir puanı sona erer.</p>
+<p class="item">Eylül 2027: Yeni sezon; A / B kademesi başlar, ilk aylık Ödül Dönemi Ekim 2027.</p></section>
 </article>
-</div></main>
-<footer class="site"><div class="wrap">
-  <nav><a href="/gizlilik">Gizlilik Politikası</a><a href="/kullanici-sozlesmesi">Kullanıcı Sözleşmesi</a><a href="/kvkk">KVKK Aydınlatma Metni</a><a href="/hakkimizda">Hakkımızda</a><a href="/on-bilgilendirme">Ön Bilgilendirme Formu</a><a href="/mesafeli-satis">Mesafeli Satış Sözleşmesi</a><a href="/yarisma-kurallari">Yarışma ve Ödül Kuralları</a><a href="#" data-cerez="ayar">Çerez tercihleri</a><a href="mailto:info@winway.com.tr">İletişim: info@winway.com.tr</a></nav>
-  <div>© 2026 Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi · MERSİS 0813151660800001 · KEP winway@hs01.kep.tr</div>
-</div></footer>
+</div>
+</main>
+<footer class="foot">
+  <div class="foot-brand"><b>WinwayStats</b><span>Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</span><span>MERSİS 0813151660800001</span><span>KEP winway@hs01.kep.tr</span><span>© 2026 · 18+ · Gerçek Para Yok</span></div>
+  <nav aria-label="Hesap ve içerik"><h3>Hesap ve içerik</h3><a href="/yazilar">Yazılar</a><a href="/verilerim">Verilerim</a><a href="/hesap-silme">Hesap Silme</a><a href="mailto:info@winway.com.tr">İletişim</a></nav>
+  <nav aria-label="Kurumsal"><h3>Kurumsal</h3><a href="/hakkimizda">Hakkımızda</a><a href="/yarisma-kurallari">Yarışma ve Ödül Kuralları</a><a href="/mesafeli-satis">Mesafeli Satış Sözleşmesi</a><a href="/on-bilgilendirme">Ön Bilgilendirme Formu</a></nav>
+  <nav aria-label="Yasal"><h3>Yasal</h3><a href="/gizlilik">Gizlilik Politikası</a><a href="/kvkk">KVKK Aydınlatma Metni</a><a href="/kullanici-sozlesmesi">Kullanıcı Sözleşmesi</a><a href="#" data-cerez="ayar">Çerez tercihleri</a></nav>
+</footer>
+<link rel="stylesheet" href="/cerez.css?v=844dd70211">
 <div id="cerez-bant" class="cerez" role="region" aria-label="Çerez tercihleri" hidden><div class="wrap"><p>Reklamlarımızın etkisini ölçmek için çerez kullanıyoruz. Kabul etmezsen bu çerezler yüklenmez. <a href="/gizlilik">Gizlilik Politikası</a></p><div class="cerez-btns"><button type="button" class="secondary" data-cerez="red">Reddet</button><button type="button" class="secondary" data-cerez="kabul">Kabul et</button></div></div></div>
 <script src="/cerez.js?v=80df89eff5" data-pixel="1210208118245576" defer></script>
+<script src="/site.js?v=2fccc3d2f5" defer></script>
 
 </body>
 </html>

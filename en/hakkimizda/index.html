@@ -5,10 +5,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Cyg1qhKVyS1XvSyd+hQMhN5/E6YljDWuiMbT4Kj6vO4=' https://challenges.cloudflare.com https://connect.facebook.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://gvpyzzcbcvlwrqhcnrqf.supabase.co https://www.facebook.com; connect-src 'self' https://gvpyzzcbcvlwrqhcnrqf.supabase.co wss://gvpyzzcbcvlwrqhcnrqf.supabase.co https://challenges.cloudflare.com https://connect.facebook.net https://www.facebook.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>if(top!==self){document.documentElement.style.display='none';top.location=self.location.href;}</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>About Us · WinwayStats</title>
 <meta name="description" content="WinwayStats: football predictions without real money, and behavioural awareness.">
-<meta name="theme-color" content="#1d211d">
+<meta name="theme-color" content="#0b110c">
 <meta name="facebook-domain-verification" content="mmcepxg8l0q2dr0wh0cwvobyrvut7m">
 <link rel="icon" href="/favicon.png">
 <link rel="canonical" href="https://winwaystats.com/en/hakkimizda">
@@ -30,49 +30,67 @@
 <meta property="og:image" content="https://winwaystats.com/icon.png">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/style.css">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/Montserrat.woff2" crossorigin>
+<link rel="stylesheet" href="/ortak.css?v=646709d2c9">
+<link rel="stylesheet" href="/sayfa.css?v=b2657ca6cf">
 </head>
-<body>
-<header class="site"><div class="wrap">
-  <a class="brand" href="/en"><img src="/icon.png" alt="" width="32" height="32">WinwayStats</a>
-  <nav class="main"><a href="/en">Home</a><a href="/en/yazilar">Articles</a><a href="/en/verilerim">My data</a><a href="/en/hesap-silme">Delete account</a></nav>
-  <div class="langs"><a href="/hakkimizda" hreflang="tr">TR</a><a href="/en/hakkimizda" hreflang="en" aria-current="true">EN</a><a href="/de/hakkimizda" hreflang="de">DE</a><a href="/ru/hakkimizda" hreflang="ru">RU</a><a href="/es/hakkimizda" hreflang="es">ES</a><a href="/fr/hakkimizda" hreflang="fr">FR</a><a href="/pt/hakkimizda" hreflang="pt">PT</a><a href="/it/hakkimizda" hreflang="it">IT</a><a href="/pl/hakkimizda" hreflang="pl">PL</a></div>
-</div></header>
-<main><div class="wrap">
+<body class="ic">
+<div class="spot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a class="brand" href="/en"><img src="/img/simge.png" alt="" width="34" height="34"><span>Winway<b>Stats</b></span></a>
+  <nav class="links"><a href="/en">Home</a><a href="/en/yazilar">Articles</a><a href="/en/verilerim">My data</a><a href="/en/hesap-silme">Delete account</a></nav>
+  <div class="nav-right">
+    <a class="btn btn-sm magnet" href="/en#indir"><span class="uzun">Free download</span><span class="kisa">Download</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu" data-open="Menu" data-close="Close menu"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden><div class="menu-in">
+  <div class="menu-main"><a href="/en/yazilar"><b>Articles</b></a><a href="/en/verilerim"><b>My data</b></a><a href="/en/hesap-silme"><b>Delete account</b></a><a href="mailto:info@winway.com.tr"><b>Contact</b><span>info@winway.com.tr</span></a></div>
+  <div class="menu-cols"><div><h3>Account and content</h3><a href="/en">Home</a><a href="/en/yazilar">Articles</a><a href="/en/verilerim">My data</a><a href="/en/hesap-silme">Delete account</a></div><div><h3>Company and legal</h3><a href="/en/hakkimizda" aria-current="page">About us</a><a href="/en/yarisma-kurallari">Competition and Reward Rules</a><a href="/en/gizlilik">Privacy Policy</a><a href="/en/kvkk">KVKK Notice</a><a href="/en/kullanici-sozlesmesi">User Agreement</a></div></div>
+  <div class="menu-lang"><a href="/hakkimizda" hreflang="tr">TR</a><a href="/en/hakkimizda" hreflang="en" class="on" aria-current="true">EN</a><a href="/de/hakkimizda" hreflang="de">DE</a><a href="/ru/hakkimizda" hreflang="ru">RU</a><a href="/es/hakkimizda" hreflang="es">ES</a><a href="/fr/hakkimizda" hreflang="fr">FR</a><a href="/pt/hakkimizda" hreflang="pt">PT</a><a href="/it/hakkimizda" hreflang="it">IT</a><a href="/pl/hakkimizda" hreflang="pl">PL</a></div>
+</div></div>
+<main id="top">
+<section class="sh"><svg class="sh-pitch" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><line x1="600" y1="0" x2="600" y2="420"/><circle cx="600" cy="210" r="120"/><rect x="-10" y="60" width="200" height="300"/><rect x="1010" y="60" width="200" height="300"/><path d="M190 140 A86 86 0 0 1 190 280"/><path d="M1010 140 A86 86 0 0 0 1010 280"/></g></svg><div class="sw"><p class="eyebrow">Company</p><h1>About Us</h1><p class="updated">9 October 2026</p></div></section>
+<div class="sw legal-grid">
+<aside class="toc"><details id="toc"><summary>Contents</summary><nav><a href="#b1">WinwayStats</a><a href="#b2">What You Can Do with WinwayStats</a><a href="#b3">Our Approach</a><a href="#b4">Company Information</a></nav></details></aside>
 <article class="legal">
 
-<h1>About Us</h1>
-<div class="updated">9 October 2026</div>
-<h2>WinwayStats</h2>
+<section id="b1"><h2>WinwayStats</h2>
 <p>WinwayStats is a platform focused on awareness and behaviour tracking that helps users explore their betting behaviour through their own data.</p>
 <p>The platform lets you clearly see under which conditions you change your decisions, how you behave after losing and winning streaks, your balance usage habits, and how your decisions vary at different times of day.</p>
-<p>Our aim is not to make you bet more or to teach you to bet better. Our goal is to let you see your own decisions through a neutral mirror, without any outside guidance, and to support your self-control.</p>
-<h2>What You Can Do with WinwayStats</h2>
-<p class="item">• Review your own data: See your past decision processes and behaviour as a whole.</p>
-<p class="item">• Track your balance management: Follow your balance usage rates and risk changes over time.</p>
-<p class="item">• Notice your emotional reactions: Discover how your decisions take shape after losing and winning streaks.</p>
-<p class="item">• Analyse timing: See on which days and at which hours your decision profile differs.</p>
-<p class="item">• Safe simulation: Analyse your own behaviour patterns with virtual coins, without any real-money risk.</p>
-<h2>Our Approach</h2>
+<p>Our aim is not to make you bet more or to teach you to bet better. Our goal is to let you see your own decisions through a neutral mirror, without any outside guidance, and to support your self-control.</p></section>
+<section id="b2"><h2>What You Can Do with WinwayStats</h2>
+<p class="item">Review your own data: See your past decision processes and behaviour as a whole.</p>
+<p class="item">Track your balance management: Follow your balance usage rates and risk changes over time.</p>
+<p class="item">Notice your emotional reactions: Discover how your decisions take shape after losing and winning streaks.</p>
+<p class="item">Analyse timing: See on which days and at which hours your decision profile differs.</p>
+<p class="item">Safe simulation: Analyse your own behaviour patterns with virtual coins, without any real-money risk.</p></section>
+<section id="b3"><h2>Our Approach</h2>
 <p>WinwayStats's approach is to hold up a mirror to the user's behaviour rather than judge it.</p>
 <p>The platform does not provide a psychological or medical diagnosis and does not make decisions on your behalf. It helps you understand your own data and develop your awareness.</p>
-<p>No real-money betting takes place on WinwayStats; coins and points have no monetary value.</p>
-<h2>Company Information</h2>
+<p>No real-money betting takes place on WinwayStats; coins and points have no monetary value.</p></section>
+<section id="b4"><h2>Company Information</h2>
 <p>WinwayStats is developed and operated by Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi.</p>
 <p>Trade name: Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</p>
 <p>Address: Kınıklı Mah. 6021 Sok. No:59/7 Pamukkale / Denizli, Türkiye</p>
 <p>Tax office and number: Pamukkale Tax Office, 8131516608</p>
 <p>MERSİS number: 0813151660800001</p>
 <p>Registered e-mail (KEP): winway@hs01.kep.tr</p>
-<p>E-mail: info@winway.com.tr</p>
+<p>E-mail: info@winway.com.tr</p></section>
 </article>
-</div></main>
-<footer class="site"><div class="wrap">
-  <nav><a href="/en/gizlilik">Privacy Policy</a><a href="/en/kullanici-sozlesmesi">User Agreement</a><a href="/en/kvkk">KVKK Notice</a><a href="/en/hakkimizda">About us</a><a href="/en/on-bilgilendirme">Preliminary Information Form</a><a href="/en/mesafeli-satis">Distance Sales Contract</a><a href="/en/yarisma-kurallari">Competition and Reward Rules</a><a href="#" data-cerez="ayar">Cookie preferences</a><a href="mailto:info@winway.com.tr">Contact: info@winway.com.tr</a></nav>
-  <div>© 2026 Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi · MERSİS 0813151660800001 · KEP winway@hs01.kep.tr</div>
-</div></footer>
+</div>
+</main>
+<footer class="foot">
+  <div class="foot-brand"><b>WinwayStats</b><span>Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</span><span>MERSİS 0813151660800001</span><span>KEP winway@hs01.kep.tr</span><span>© 2026 · 18+ · No Real Money</span></div>
+  <nav aria-label="Account and content"><h3>Account and content</h3><a href="/en/yazilar">Articles</a><a href="/en/verilerim">My data</a><a href="/en/hesap-silme">Delete account</a><a href="mailto:info@winway.com.tr">Contact</a></nav>
+  <nav aria-label="Company"><h3>Company</h3><a href="/en/hakkimizda">About us</a><a href="/en/yarisma-kurallari">Competition and Reward Rules</a><a href="/en/mesafeli-satis">Distance Sales Contract</a><a href="/en/on-bilgilendirme">Preliminary Information Form</a></nav>
+  <nav aria-label="Legal"><h3>Legal</h3><a href="/en/gizlilik">Privacy Policy</a><a href="/en/kvkk">KVKK Notice</a><a href="/en/kullanici-sozlesmesi">User Agreement</a><a href="#" data-cerez="ayar">Cookie preferences</a></nav>
+</footer>
+<link rel="stylesheet" href="/cerez.css?v=844dd70211">
 <div id="cerez-bant" class="cerez" role="region" aria-label="Cookie preferences" hidden><div class="wrap"><p>We use cookies to measure how our ads perform. If you don't accept, these cookies are not loaded. <a href="/en/gizlilik">Privacy Policy</a></p><div class="cerez-btns"><button type="button" class="secondary" data-cerez="red">Reject</button><button type="button" class="secondary" data-cerez="kabul">Accept</button></div></div></div>
 <script src="/cerez.js?v=80df89eff5" data-pixel="1210208118245576" defer></script>
+<script src="/site.js?v=2fccc3d2f5" defer></script>
 
 </body>
 </html>

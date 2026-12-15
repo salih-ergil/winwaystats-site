@@ -5,10 +5,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Cyg1qhKVyS1XvSyd+hQMhN5/E6YljDWuiMbT4Kj6vO4=' https://challenges.cloudflare.com https://connect.facebook.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://gvpyzzcbcvlwrqhcnrqf.supabase.co https://www.facebook.com; connect-src 'self' https://gvpyzzcbcvlwrqhcnrqf.supabase.co wss://gvpyzzcbcvlwrqhcnrqf.supabase.co https://challenges.cloudflare.com https://connect.facebook.net https://www.facebook.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>if(top!==self){document.documentElement.style.display='none';top.location=self.location.href;}</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>WinwayStats · Узнайте свои решения через данные.</title>
 <meta name="description" content="WinwayStats: прогнозы на футбол без реальных денег и осознанность поведения.">
-<meta name="theme-color" content="#1d211d">
+<meta name="theme-color" content="#0b110c">
 <meta name="facebook-domain-verification" content="mmcepxg8l0q2dr0wh0cwvobyrvut7m">
 <link rel="icon" href="/favicon.png">
 <link rel="canonical" href="https://winwaystats.com/ru">
@@ -30,32 +30,45 @@
 <meta property="og:image" content="https://winwaystats.com/icon.png">
 <meta property="og:locale" content="ru_RU">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/style.css">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/Montserrat.woff2" crossorigin>
+<link rel="stylesheet" href="/ortak.css?v=646709d2c9">
+<link rel="stylesheet" href="/sayfa.css?v=b2657ca6cf">
 </head>
-<body>
-<header class="site"><div class="wrap">
-  <a class="brand" href="/ru"><img src="/icon.png" alt="" width="32" height="32">WinwayStats</a>
-  <nav class="main"><a href="/ru" aria-current="page">Главная</a><a href="/ru/yazilar">Статьи</a><a href="/ru/verilerim">Мои данные</a><a href="/ru/hesap-silme">Удаление аккаунта</a></nav>
-  <div class="langs"><a href="/" hreflang="tr">TR</a><a href="/en" hreflang="en">EN</a><a href="/de" hreflang="de">DE</a><a href="/ru" hreflang="ru" aria-current="true">RU</a><a href="/es" hreflang="es">ES</a><a href="/fr" hreflang="fr">FR</a><a href="/pt" hreflang="pt">PT</a><a href="/it" hreflang="it">IT</a><a href="/pl" hreflang="pl">PL</a></div>
-</div></header>
-<main><div class="wrap">
-<section class="hero">
-<h1>Узнайте свои решения через данные.</h1>
-<p>WinwayStats — приложение для осознанности поведения, в котором можно делать прогнозы на футбол без реальных денег. Каждый месяц вы начинаете с 50 000 виртуальных монет; их нельзя купить, продать или обменять на деньги.</p>
-<div class="badges"><span class="badge">Без реальных денег</span><span class="badge">Неизменяемая история</span><span class="badge">Осознанность через данные</span></div>
-<div class="store-btns"><a class="store-btn" href="https://apps.apple.com/app/id6830619789" target="_blank" rel="noopener" data-magaza="app_store">Загрузить в App Store</a><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.winwaystats.app" target="_blank" rel="noopener" data-magaza="google_play">Скачать в Google Play</a></div>
-</section>
-<div class="grid"><div class="card"><h3>Виртуальный бюджет</h3><p>50 000 монет 1-го числа каждого месяца. Остаток не переносится; каждый месяц начинается заново.</p></div><div class="card"><h3>Неизменяемая история</h3><p>Подтверждённый купон нельзя изменить, проигрыши нельзя скрыть.</p></div><div class="card"><h3>Ваши данные</h3><p>Смотрите на свой бюджет, решения и привычки без ярлыков и оценок.</p></div><div class="card"><h3>Статистика</h3><p>Реальные матчи, живые результаты, статистика команд и личные встречи.</p></div></div>
+<body class="ic">
+<div class="spot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><img src="/img/simge.png" alt="" width="34" height="34"><span>Winway<b>Stats</b></span></a>
+  <nav class="links"><a href="/ru" aria-current="page">Главная</a><a href="/ru/yazilar">Статьи</a><a href="/ru/verilerim">Мои данные</a><a href="/ru/hesap-silme">Удаление аккаунта</a></nav>
+  <div class="nav-right">
+    <a class="btn btn-sm magnet" href="#indir"><span class="uzun">Скачать бесплатно</span><span class="kisa">Скачать</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Меню" data-open="Меню" data-close="Закрыть меню"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden><div class="menu-in">
+  <div class="menu-main"><a href="/ru/yazilar"><b>Статьи</b></a><a href="/ru/verilerim"><b>Мои данные</b></a><a href="/ru/hesap-silme"><b>Удаление аккаунта</b></a><a href="mailto:info@winway.com.tr"><b>Контакты</b><span>info@winway.com.tr</span></a></div>
+  <div class="menu-cols"><div><h3>Аккаунт и материалы</h3><a href="/ru" aria-current="page">Главная</a><a href="/ru/yazilar">Статьи</a><a href="/ru/verilerim">Мои данные</a><a href="/ru/hesap-silme">Удаление аккаунта</a></div><div><h3>Компания и документы</h3><a href="/ru/hakkimizda">О нас</a><a href="/ru/yarisma-kurallari">Правила соревнования и наград</a><a href="/ru/gizlilik">Политика конфиденциальности</a><a href="/ru/kvkk">Уведомление KVKK</a><a href="/ru/kullanici-sozlesmesi">Пользовательское соглашение</a></div></div>
+  <div class="menu-lang"><a href="/" hreflang="tr">TR</a><a href="/en" hreflang="en">EN</a><a href="/de" hreflang="de">DE</a><a href="/ru" hreflang="ru" class="on" aria-current="true">RU</a><a href="/es" hreflang="es">ES</a><a href="/fr" hreflang="fr">FR</a><a href="/pt" hreflang="pt">PT</a><a href="/it" hreflang="it">IT</a><a href="/pl" hreflang="pl">PL</a></div>
+</div></div>
+<main id="top">
+<section class="sh sh-home"><svg class="sh-pitch" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><line x1="600" y1="0" x2="600" y2="420"/><circle cx="600" cy="210" r="120"/><rect x="-10" y="60" width="200" height="300"/><rect x="1010" y="60" width="200" height="300"/><path d="M190 140 A86 86 0 0 1 190 280"/><path d="M1010 140 A86 86 0 0 0 1010 280"/></g></svg><div class="sw"><h1>Узнайте свои решения через данные.</h1><p class="sh-lead">WinwayStats — приложение для осознанности поведения, в котором можно делать прогнозы на футбол без реальных денег. Каждый месяц вы начинаете с 50 000 виртуальных монет; их нельзя купить, продать или обменять на деньги.</p><div class="badges"><span class="badge">Без реальных денег</span><span class="badge">Неизменяемая история</span><span class="badge">Осознанность через данные</span></div><div id="indir"><div class="store-btns"><a class="store-btn" href="https://apps.apple.com/app/id6830619789" target="_blank" rel="noopener" data-magaza="app_store">Загрузить в App Store</a><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.winwaystats.app" target="_blank" rel="noopener" data-magaza="google_play">Скачать в Google Play</a></div></div></div></section>
+<div class="sw">
+<div class="grid"><div class="card reveal"><h3>Виртуальный бюджет</h3><p>50 000 монет 1-го числа каждого месяца. Остаток не переносится; каждый месяц начинается заново.</p></div><div class="card reveal"><h3>Неизменяемая история</h3><p>Подтверждённый купон нельзя изменить, проигрыши нельзя скрыть.</p></div><div class="card reveal"><h3>Ваши данные</h3><p>Смотрите на свой бюджет, решения и привычки без ярлыков и оценок.</p></div><div class="card reveal"><h3>Статистика</h3><p>Реальные матчи, живые результаты, статистика команд и личные встречи.</p></div></div>
 <h2>Приложение доступно в App Store и Google Play.</h2>
 <p class="muted">WinwayStats не является приложением для ставок. Здесь нет пополнения счёта, вывода средств и игры на реальные деньги. Приложение предназначено для пользователей от 18 лет.</p>
 <p class="muted">Если вам нужна поддержка, служба помощи вашей страны указана в приложении.</p>
-</div></main>
-<footer class="site"><div class="wrap">
-  <nav><a href="/ru/gizlilik">Политика конфиденциальности</a><a href="/ru/kullanici-sozlesmesi">Пользовательское соглашение</a><a href="/ru/kvkk">Уведомление KVKK</a><a href="/ru/hakkimizda">О нас</a><a href="/ru/on-bilgilendirme">Предварительная информация</a><a href="/ru/mesafeli-satis">Договор дистанционной продажи</a><a href="/ru/yarisma-kurallari">Правила соревнования и наград</a><a href="#" data-cerez="ayar">Настройки cookie</a><a href="mailto:info@winway.com.tr">Контакты: info@winway.com.tr</a></nav>
-  <div>© 2026 Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi · MERSİS 0813151660800001 · KEP winway@hs01.kep.tr</div>
-</div></footer>
+</div>
+</main>
+<footer class="foot">
+  <div class="foot-brand"><b>WinwayStats</b><span>Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</span><span>MERSİS 0813151660800001</span><span>KEP winway@hs01.kep.tr</span><span>© 2026 · 18+ · Без реальных денег</span></div>
+  <nav aria-label="Аккаунт и материалы"><h3>Аккаунт и материалы</h3><a href="/ru/yazilar">Статьи</a><a href="/ru/verilerim">Мои данные</a><a href="/ru/hesap-silme">Удаление аккаунта</a><a href="mailto:info@winway.com.tr">Контакты</a></nav>
+  <nav aria-label="Компания"><h3>Компания</h3><a href="/ru/hakkimizda">О нас</a><a href="/ru/yarisma-kurallari">Правила соревнования и наград</a><a href="/ru/mesafeli-satis">Договор дистанционной продажи</a><a href="/ru/on-bilgilendirme">Предварительная информация</a></nav>
+  <nav aria-label="Документы"><h3>Документы</h3><a href="/ru/gizlilik">Политика конфиденциальности</a><a href="/ru/kvkk">Уведомление KVKK</a><a href="/ru/kullanici-sozlesmesi">Пользовательское соглашение</a><a href="#" data-cerez="ayar">Настройки cookie</a></nav>
+</footer>
+<link rel="stylesheet" href="/cerez.css?v=844dd70211">
 <div id="cerez-bant" class="cerez" role="region" aria-label="Настройки cookie" hidden><div class="wrap"><p>Мы используем файлы cookie, чтобы измерять эффективность нашей рекламы. Если вы не примете, эти файлы cookie не загружаются. <a href="/ru/gizlilik">Политика конфиденциальности</a></p><div class="cerez-btns"><button type="button" class="secondary" data-cerez="red">Отклонить</button><button type="button" class="secondary" data-cerez="kabul">Принять</button></div></div></div>
 <script src="/cerez.js?v=80df89eff5" data-pixel="1210208118245576" defer></script>
+<script src="/site.js?v=2fccc3d2f5" defer></script>
 
 </body>
 </html>

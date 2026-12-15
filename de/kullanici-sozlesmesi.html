@@ -5,10 +5,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Cyg1qhKVyS1XvSyd+hQMhN5/E6YljDWuiMbT4Kj6vO4=' https://challenges.cloudflare.com https://connect.facebook.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://gvpyzzcbcvlwrqhcnrqf.supabase.co https://www.facebook.com; connect-src 'self' https://gvpyzzcbcvlwrqhcnrqf.supabase.co wss://gvpyzzcbcvlwrqhcnrqf.supabase.co https://challenges.cloudflare.com https://connect.facebook.net https://www.facebook.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>if(top!==self){document.documentElement.style.display='none';top.location=self.location.href;}</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Nutzungsvereinbarung · WinwayStats</title>
 <meta name="description" content="WinwayStats: Fußball-Tipps ohne echtes Geld und Verhaltensbewusstsein.">
-<meta name="theme-color" content="#1d211d">
+<meta name="theme-color" content="#0b110c">
 <meta name="facebook-domain-verification" content="mmcepxg8l0q2dr0wh0cwvobyrvut7m">
 <link rel="icon" href="/favicon.png">
 <link rel="canonical" href="https://winwaystats.com/de/kullanici-sozlesmesi">
@@ -30,70 +30,83 @@
 <meta property="og:image" content="https://winwaystats.com/icon.png">
 <meta property="og:locale" content="de_DE">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/style.css">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/Montserrat.woff2" crossorigin>
+<link rel="stylesheet" href="/ortak.css?v=646709d2c9">
+<link rel="stylesheet" href="/sayfa.css?v=b2657ca6cf">
 </head>
-<body>
-<header class="site"><div class="wrap">
-  <a class="brand" href="/de"><img src="/icon.png" alt="" width="32" height="32">WinwayStats</a>
-  <nav class="main"><a href="/de">Start</a><a href="/de/yazilar">Artikel</a><a href="/de/verilerim">Meine Daten</a><a href="/de/hesap-silme">Konto löschen</a></nav>
-  <div class="langs"><a href="/kullanici-sozlesmesi" hreflang="tr">TR</a><a href="/en/kullanici-sozlesmesi" hreflang="en">EN</a><a href="/de/kullanici-sozlesmesi" hreflang="de" aria-current="true">DE</a><a href="/ru/kullanici-sozlesmesi" hreflang="ru">RU</a><a href="/es/kullanici-sozlesmesi" hreflang="es">ES</a><a href="/fr/kullanici-sozlesmesi" hreflang="fr">FR</a><a href="/pt/kullanici-sozlesmesi" hreflang="pt">PT</a><a href="/it/kullanici-sozlesmesi" hreflang="it">IT</a><a href="/pl/kullanici-sozlesmesi" hreflang="pl">PL</a></div>
-</div></header>
-<main><div class="wrap">
+<body class="ic">
+<div class="spot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a class="brand" href="/de"><img src="/img/simge.png" alt="" width="34" height="34"><span>Winway<b>Stats</b></span></a>
+  <nav class="links"><a href="/de">Start</a><a href="/de/yazilar">Artikel</a><a href="/de/verilerim">Meine Daten</a><a href="/de/hesap-silme">Konto löschen</a></nav>
+  <div class="nav-right">
+    <a class="btn btn-sm magnet" href="/de#indir"><span class="uzun">Kostenlos laden</span><span class="kisa">Laden</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü" data-open="Menü" data-close="Menü schließen"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden><div class="menu-in">
+  <div class="menu-main"><a href="/de/yazilar"><b>Artikel</b></a><a href="/de/verilerim"><b>Meine Daten</b></a><a href="/de/hesap-silme"><b>Konto löschen</b></a><a href="mailto:info@winway.com.tr"><b>Kontakt</b><span>info@winway.com.tr</span></a></div>
+  <div class="menu-cols"><div><h3>Konto und Inhalte</h3><a href="/de">Start</a><a href="/de/yazilar">Artikel</a><a href="/de/verilerim">Meine Daten</a><a href="/de/hesap-silme">Konto löschen</a></div><div><h3>Unternehmen und Rechtliches</h3><a href="/de/hakkimizda">Über uns</a><a href="/de/yarisma-kurallari">Wettbewerbs- und Prämienregeln</a><a href="/de/gizlilik">Datenschutzerklärung</a><a href="/de/kvkk">KVKK-Hinweis</a><a href="/de/kullanici-sozlesmesi" aria-current="page">Nutzungsvereinbarung</a></div></div>
+  <div class="menu-lang"><a href="/kullanici-sozlesmesi" hreflang="tr">TR</a><a href="/en/kullanici-sozlesmesi" hreflang="en">EN</a><a href="/de/kullanici-sozlesmesi" hreflang="de" class="on" aria-current="true">DE</a><a href="/ru/kullanici-sozlesmesi" hreflang="ru">RU</a><a href="/es/kullanici-sozlesmesi" hreflang="es">ES</a><a href="/fr/kullanici-sozlesmesi" hreflang="fr">FR</a><a href="/pt/kullanici-sozlesmesi" hreflang="pt">PT</a><a href="/it/kullanici-sozlesmesi" hreflang="it">IT</a><a href="/pl/kullanici-sozlesmesi" hreflang="pl">PL</a></div>
+</div></div>
+<main id="top">
+<section class="sh"><svg class="sh-pitch" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><line x1="600" y1="0" x2="600" y2="420"/><circle cx="600" cy="210" r="120"/><rect x="-10" y="60" width="200" height="300"/><rect x="1010" y="60" width="200" height="300"/><path d="M190 140 A86 86 0 0 1 190 280"/><path d="M1010 140 A86 86 0 0 0 1010 280"/></g></svg><div class="sw"><p class="eyebrow">Rechtliches</p><h1>Nutzungsvereinbarung</h1><p class="updated">28. November 2026</p></div></section>
+<div class="sw legal-grid">
+<aside class="toc"><details id="toc"><summary>Inhalt</summary><nav><a href="#b1">1. Parteien und Angaben zum Anbieter</a><a href="#b2">2. Begriffe</a><a href="#b3">3. Art der Leistung</a><a href="#b4">4. Mitgliedschaft und Kontosicherheit</a><a href="#b5">5. Pflichten des Nutzers</a><a href="#b6">6. Community-Regeln und Kommentare</a><a href="#b7">7. Virtuelle Coins und Punkte</a><a href="#b8">8. Spieldaten und Abrechnung</a><a href="#b9">9. Ranglisten und Prämien</a><a href="#b10">10. Kostenpflichtige Pakete</a><a href="#b11">11. Benachrichtigungen und Kommunikation</a><a href="#b12">12. Änderungen und Unterbrechungen des Dienstes</a><a href="#b13">13. Haftungsbeschränkung</a><a href="#b14">14. Geistiges Eigentum</a><a href="#b15">15. Kontolöschung, Sperrung und Beendigung</a><a href="#b16">16. Personenbezogene Daten</a><a href="#b17">17. Änderungen der Vereinbarung</a><a href="#b18">18. Anwendbares Recht und Streitbeilegung</a><a href="#b19">19. Beweis und Inkrafttreten</a></nav></details></aside>
 <article class="legal">
 <div class="notice">Diese Übersetzung dient nur zur Information. Rechtlich verbindlich ist der türkische Text.</div>
-<h1>Nutzungsvereinbarung</h1>
-<div class="updated">28. November 2026</div>
-<h2>1. Parteien und Angaben zum Anbieter</h2>
+<section id="b1"><h2>1. Parteien und Angaben zum Anbieter</h2>
 <p>Diese Nutzungsvereinbarung („Vereinbarung“) kommt zwischen der Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi („WinwayStats“), Inhaberin der mobilen App WinwayStats, ihrer Webversion und der Website winwaystats.com (zusammen die „Anwendung“), und der natürlichen Person, die sich bei der Anwendung registriert („Nutzer“), zustande, indem der Nutzer die Vereinbarung bei der Registrierung elektronisch annimmt.</p>
 <p>Firma: Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</p>
 <p>Anschrift: Kınıklı Mah. 6021 Sok. No:59/7 Pamukkale / Denizli, Türkei</p>
 <p>Finanzamt und Steuernummer: Finanzamt Pamukkale, 8131516608</p>
 <p>MERSİS-Nummer: 0813151660800001</p>
 <p>Registrierte E-Mail (KEP): winway@hs01.kep.tr</p>
-<p>E-Mail: info@winway.com.tr</p>
-<h2>2. Begriffe</h2>
-<p class="item">• Coin: Die virtuelle Einheit zum Erstellen von Tippscheinen in der Anwendung; am 1. jedes Monats werden dem Konto 50.000 gutgeschrieben. Sie ist weder Geld noch ein Recht mit Geldwert.</p>
-<p class="item">• Punkte: Das aus den Ergebnissen der Tippscheine berechnete virtuelle Maß, das die Rangliste bestimmt.</p>
-<p class="item">• Tippschein: Ein virtueller Tipp aus Spielausgängen, die der Nutzer mit Coins auswählt.</p>
-<p class="item">• Pisagol: Beispieltipps, die das statistische Modell von WinwayStats in der Anwendung teilt.</p>
-<p class="item">• Persönlicher Pisagol: Ein Werkzeug, das der Nutzer mit selbst gewählten Ligen, Teams und Regeln einrichtet, dessen Tipps nur der Nutzer sehen kann und das mit einem eigenen, getrennten virtuellen Coin-Guthaben Beispieltipps in der Anwendung erstellt.</p>
-<p class="item">• Paket (Winway Plus): Mitgliedschaft, die für einen bestimmten Zeitraum Zugang zu zusätzlichen Analysewerkzeugen und zu den in der Paketbeschreibung genannten zusätzlichen Ansichten gibt. Ein Paket kann gekauft oder als Testphase, Aktion oder Prämie vergeben werden.</p>
-<h2>3. Art der Leistung</h2>
+<p>E-Mail: info@winway.com.tr</p></section>
+<section id="b2"><h2>2. Begriffe</h2>
+<p class="item">Coin: Die virtuelle Einheit zum Erstellen von Tippscheinen in der Anwendung; am 1. jedes Monats werden dem Konto 50.000 gutgeschrieben. Sie ist weder Geld noch ein Recht mit Geldwert.</p>
+<p class="item">Punkte: Das aus den Ergebnissen der Tippscheine berechnete virtuelle Maß, das die Rangliste bestimmt.</p>
+<p class="item">Tippschein: Ein virtueller Tipp aus Spielausgängen, die der Nutzer mit Coins auswählt.</p>
+<p class="item">Pisagol: Beispieltipps, die das statistische Modell von WinwayStats in der Anwendung teilt.</p>
+<p class="item">Persönlicher Pisagol: Ein Werkzeug, das der Nutzer mit selbst gewählten Ligen, Teams und Regeln einrichtet, dessen Tipps nur der Nutzer sehen kann und das mit einem eigenen, getrennten virtuellen Coin-Guthaben Beispieltipps in der Anwendung erstellt.</p>
+<p class="item">Paket (Winway Plus): Mitgliedschaft, die für einen bestimmten Zeitraum Zugang zu zusätzlichen Analysewerkzeugen und zu den in der Paketbeschreibung genannten zusätzlichen Ansichten gibt. Ein Paket kann gekauft oder als Testphase, Aktion oder Prämie vergeben werden.</p></section>
+<section id="b3"><h2>3. Art der Leistung</h2>
 <p>Die Anwendung ist eine Plattform für Verhaltensbewusstsein mit Fußballstatistiken, Tipps mit virtuellen Coins, Ranglisten und Analysewerkzeugen, mit denen der Nutzer sein eigenes Entscheidungsverhalten sehen kann.</p>
 <p>In der Anwendung finden keine Wetten mit echtem Geld, Glücksspiele oder Spiele um Geld statt; es wird kein Geld eingezahlt und kein Geld gewonnen. Coins können in keiner Weise in Geld, Waren oder einen anderen Wert umgewandelt werden. Punkte haben keinen Geldwert; sie können nicht verkauft, übertragen oder in Geld umgewandelt werden. Punkte können nur für die in den Wettbewerbs- und Prämienregeln festgelegten Prämien (z. B. In-App-Paketzeit, Geschenkgutscheine und Produkte) zu den dort genannten Bedingungen eingesetzt werden.</p>
 <p>Die in der Anwendung gezeigten Quoten stammen von unabhängigen Datenanbietern und dienen nur der Berechnung virtueller Punkte. WinwayStats ist weder Vertreter noch Partner eines Wettanbieters und leitet den Nutzer zu keiner Wettseite weiter.</p>
 <p>Statistiken, Quoten und Tipps (einschließlich Pisagol) dienen nur der Information; sie sind keine Wett-, Anlage- oder Finanzberatung, und ihre Richtigkeit wird nicht garantiert. Für Handlungen außerhalb der Anwendung auf Grundlage dieser Informationen ist allein der Nutzer verantwortlich.</p>
-<p>Die Anwendung erbringt keine psychologischen, medizinischen oder therapeutischen Leistungen, stellt keine Diagnosen und trifft keine Entscheidungen für den Nutzer. Fühlt sich der Nutzer belastet, kann er sich an die in der Anwendung genannten Hilfsorganisationen wenden.</p>
-<h2>4. Mitgliedschaft und Kontosicherheit</h2>
-<p class="item">• Für die Registrierung muss man mindestens 18 Jahre alt sein. Der Nutzer bestätigt, dass seine Angaben bei der Registrierung richtig und aktuell sind.</p>
-<p class="item">• Jede Person darf nur ein Konto eröffnen. Das Konto ist persönlich; es darf nicht übertragen, verkauft oder Dritten überlassen werden.</p>
-<p class="item">• Der Nutzer ist für die Geheimhaltung seines Passworts verantwortlich. Bemerkt er eine unbefugte Nutzung seines Kontos, meldet er dies unverzüglich an info@winway.com.tr.</p>
-<p class="item">• Benutzernamen dürfen keine Rechte Dritter verletzen und keine Beleidigungen, Hassrede, Obszönitäten oder Werbung enthalten. WinwayStats kann solche Benutzernamen nach Benachrichtigung des Nutzers ändern.</p>
-<h2>5. Pflichten des Nutzers</h2>
+<p>Die Anwendung erbringt keine psychologischen, medizinischen oder therapeutischen Leistungen, stellt keine Diagnosen und trifft keine Entscheidungen für den Nutzer. Fühlt sich der Nutzer belastet, kann er sich an die in der Anwendung genannten Hilfsorganisationen wenden.</p></section>
+<section id="b4"><h2>4. Mitgliedschaft und Kontosicherheit</h2>
+<p class="item">Für die Registrierung muss man mindestens 18 Jahre alt sein. Der Nutzer bestätigt, dass seine Angaben bei der Registrierung richtig und aktuell sind.</p>
+<p class="item">Jede Person darf nur ein Konto eröffnen. Das Konto ist persönlich; es darf nicht übertragen, verkauft oder Dritten überlassen werden.</p>
+<p class="item">Der Nutzer ist für die Geheimhaltung seines Passworts verantwortlich. Bemerkt er eine unbefugte Nutzung seines Kontos, meldet er dies unverzüglich an info@winway.com.tr.</p>
+<p class="item">Benutzernamen dürfen keine Rechte Dritter verletzen und keine Beleidigungen, Hassrede, Obszönitäten oder Werbung enthalten. WinwayStats kann solche Benutzernamen nach Benachrichtigung des Nutzers ändern.</p></section>
+<section id="b5"><h2>5. Pflichten des Nutzers</h2>
 <p>Der Nutzer verpflichtet sich,</p>
-<p class="item">• die Anwendung im Einklang mit dem geltenden Recht und dieser Vereinbarung zu nutzen,</p>
-<p class="item">• keine fremden Konten zu nutzen, nicht mehr als ein Konto zu eröffnen und nicht mit anderen Konten zusammenzuwirken, um Ranglisten oder Punkte zu beeinflussen,</p>
-<p class="item">• keine Bots, automatisierte Software oder Scraping-Werkzeuge einzusetzen und nicht zu versuchen, die Anwendung zu dekompilieren, zu kopieren oder ihre Sicherheitsmaßnahmen zu umgehen,</p>
-<p class="item">• Daten und Inhalte der Anwendung nicht ohne Erlaubnis zu kommerziellen Zwecken zu vervielfältigen oder zu veröffentlichen,</p>
-<p class="item">• bemerkte Fehler (Quoten, Ergebnisse, Guthaben usw.) nicht zu seinem Vorteil auszunutzen und WinwayStats zu melden,</p>
-<p class="item">• nichts zu unternehmen, was der Anwendung oder anderen Nutzern schadet.</p>
-<h2>6. Community-Regeln und Kommentare</h2>
+<p class="item">die Anwendung im Einklang mit dem geltenden Recht und dieser Vereinbarung zu nutzen,</p>
+<p class="item">keine fremden Konten zu nutzen, nicht mehr als ein Konto zu eröffnen und nicht mit anderen Konten zusammenzuwirken, um Ranglisten oder Punkte zu beeinflussen,</p>
+<p class="item">keine Bots, automatisierte Software oder Scraping-Werkzeuge einzusetzen und nicht zu versuchen, die Anwendung zu dekompilieren, zu kopieren oder ihre Sicherheitsmaßnahmen zu umgehen,</p>
+<p class="item">Daten und Inhalte der Anwendung nicht ohne Erlaubnis zu kommerziellen Zwecken zu vervielfältigen oder zu veröffentlichen,</p>
+<p class="item">bemerkte Fehler (Quoten, Ergebnisse, Guthaben usw.) nicht zu seinem Vorteil auszunutzen und WinwayStats zu melden,</p>
+<p class="item">nichts zu unternehmen, was der Anwendung oder anderen Nutzern schadet.</p></section>
+<section id="b6"><h2>6. Community-Regeln und Kommentare</h2>
 <p>Nutzer können Spiele sowie die Statistiken auf den Seiten Teamstatistik und Teamvergleich kommentieren, auf Kommentare antworten, Tippscheine und Kommentare liken und Nutzer, mit denen eine Folge-Beziehung besteht, in Spielkommentaren mit @Nutzername markieren. Ein Statistikkommentar wird mit einer vom Nutzer gewählten Statistik verknüpft und zusammen mit deren Wert zum Zeitpunkt des Schreibens angezeigt; diese Kommentare dienen statistikbasierten Beobachtungen und dürfen keine Tipps, Behauptungen sicherer Ergebnisse oder geteilte Tippscheine enthalten. Nutzer können ihre Kommentare nicht löschen; sie können die Löschung beantragen, die von einem Moderator geprüft wird. Nutzer können ihre Kommentare bearbeiten; bei einem bearbeiteten Kommentar sehen alle, wann und wie lange nach dem Schreiben er bearbeitet wurde, und ein vor oder während des Spiels geschriebener, aber nach Spielende bearbeiteter Kommentar wird gesondert gekennzeichnet. Der frühere Text wird nur für die Moderation aufbewahrt. Vor dem ersten Kommentar müssen diese Regeln akzeptiert werden.</p>
 <p>In Kommentaren ist Folgendes verboten: Beleidigungen, Schimpfwörter, Hassrede und Diskriminierung; Belästigung, Drohungen und Mobbing; sexuelle Inhalte; Spam, Werbung und das Teilen von Links; das Teilen eigener oder fremder personenbezogener Daten (Telefon, E-Mail, Adresse usw.); Werbung für oder Verweise auf Wett- und Glücksspielseiten; jegliche rechtswidrige Inhalte.</p>
 <p>Kommentare durchlaufen vor der Veröffentlichung einen automatischen Filter; regelwidrige Kommentare werden nicht veröffentlicht. Jeder Nutzer kann einen Kommentar melden und einen Nutzer blockieren; Kommentare eines blockierten Nutzers werden dem Blockierenden nicht angezeigt, und der blockierte Nutzer kann ihn nicht markieren. Ein von mehreren Nutzern gemeldeter Kommentar kann bis zur Prüfung ausgeblendet werden.</p>
 <p>WinwayStats und von WinwayStats beauftragte ehrenamtliche Moderatoren können regelwidrige Kommentare ausblenden; WinwayStats kann sie löschen. Einem Nutzer, der gegen die Regeln verstößt, kann das Kommentarrecht befristet oder unbefristet entzogen werden; bei schweren oder wiederholten Verstößen gelten die Bestimmungen über die Sperrung und Schließung des Kontos. Das Ausblenden eines Kommentars oder eine Kommentarsperre wird dem Nutzer in der Anwendung mitgeteilt; der Nutzer kann über die Feedback-Karte in der Anwendung oder an info@winway.com.tr widersprechen.</p>
 <p>Für den Inhalt eines Kommentars ist der Nutzer verantwortlich, der ihn verfasst; Kommentare geben nicht die Meinung von WinwayStats wieder. Der Nutzer räumt WinwayStats ein unentgeltliches, bis zur Löschung des Kontos gültiges Nutzungsrecht ein, seine Kommentare anderen Nutzern in der Anwendung anzuzeigen.</p>
-<p>Profilfoto: Für das als Profilfoto hochgeladene Bild ist allein der Nutzer verantwortlich. Bilder, die einer anderen Person gehören oder eine andere Person ohne deren Erlaubnis zeigen, sowie Bilder mit Nacktheit, Beleidigungen, Hass, Gewalt, Wetten oder Werbung oder sonst rechtswidrige Bilder dürfen nicht hochgeladen werden. Das hochgeladene Foto ist für andere Nutzer sichtbar. WinwayStats prüft Fotos nicht im Voraus; ein gemeldetes oder gegen diese Klausel verstoßendes Foto kann ohne Benachrichtigung ausgeblendet oder entfernt werden. Bei wiederholten Verstößen kann das Recht zum Hochladen von Fotos entzogen werden.</p>
-<h2>7. Virtuelle Coins und Punkte</h2>
+<p>Profilfoto: Für das als Profilfoto hochgeladene Bild ist allein der Nutzer verantwortlich. Bilder, die einer anderen Person gehören oder eine andere Person ohne deren Erlaubnis zeigen, sowie Bilder mit Nacktheit, Beleidigungen, Hass, Gewalt, Wetten oder Werbung oder sonst rechtswidrige Bilder dürfen nicht hochgeladen werden. Das hochgeladene Foto ist für andere Nutzer sichtbar. WinwayStats prüft Fotos nicht im Voraus; ein gemeldetes oder gegen diese Klausel verstoßendes Foto kann ohne Benachrichtigung ausgeblendet oder entfernt werden. Bei wiederholten Verstößen kann das Recht zum Hochladen von Fotos entzogen werden.</p></section>
+<section id="b7"><h2>7. Virtuelle Coins und Punkte</h2>
 <p>Coins und Punkte sind rein virtuell und haben keinen Echtgeldwert. Sie können nicht gekauft, verkauft, übertragen, in Geld umgetauscht oder vererbt werden und stellen keinen Vermögenswert des Nutzers dar; sie ermöglichen nur die Nutzung innerhalb der Anwendung.</p>
 <p>Ein bestätigter Tippschein kann weder geändert noch gelöscht werden, und der Verlauf kann nicht verborgen werden. Diese Regel ist Teil des Zwecks der Anwendung, das Verhaltensbewusstsein zu fördern.</p>
 <p>Bei einem technischen Fehler, einem Fehler des Datenanbieters oder einer nachträglichen Ergebniskorrektur kann WinwayStats die betroffenen Tippscheine nach den offiziellen Ergebnissen neu abrechnen und Coins und Punkte entsprechend korrigieren.</p>
-<p>Ein Persönlicher Pisagol ist ein eigenes virtuelles Konto: Er beginnt am 1. jedes Monats mit 50.000 Coins, nimmt nicht an der Spielerrangliste oder an Prämien teil, und seine Coins können nicht auf das Konto des Nutzers übertragen werden. Die Tipps des Persönlichen Pisagol werden nur dem Nutzer angezeigt; in der monatlichen Pisagol-Rangliste, die keine Prämien vergibt, werden anderen Nutzern zusammen mit dem Nutzernamen nur seine Gesamtergebnisse (Anzahl der Tipps, Anzahl gewonnen und verloren, Rendite, Netto-Coins, Punkte) angezeigt. Ein Persönlicher Pisagol erstellt Tippscheine nur mit seinem eigenen virtuellen Guthaben nach den vom Nutzer festgelegten Regeln; er spielt keine Tippscheine vom Konto des Nutzers. Endet die Paketlaufzeit, erstellt er keine neuen Tipps; Einstellungen und Verlauf bleiben gespeichert. Wird das Konto des Nutzers gelöscht, werden auch der Persönliche Pisagol und seine Tippscheine gelöscht.</p>
-<h2>8. Spieldaten und Abrechnung</h2>
+<p>Ein Persönlicher Pisagol ist ein eigenes virtuelles Konto: Er beginnt am 1. jedes Monats mit 50.000 Coins, nimmt nicht an der Spielerrangliste oder an Prämien teil, und seine Coins können nicht auf das Konto des Nutzers übertragen werden. Die Tipps des Persönlichen Pisagol werden nur dem Nutzer angezeigt; in der monatlichen Pisagol-Rangliste, die keine Prämien vergibt, werden anderen Nutzern zusammen mit dem Nutzernamen nur seine Gesamtergebnisse (Anzahl der Tipps, Anzahl gewonnen und verloren, Rendite, Netto-Coins, Punkte) angezeigt. Ein Persönlicher Pisagol erstellt Tippscheine nur mit seinem eigenen virtuellen Guthaben nach den vom Nutzer festgelegten Regeln; er spielt keine Tippscheine vom Konto des Nutzers. Endet die Paketlaufzeit, erstellt er keine neuen Tipps; Einstellungen und Verlauf bleiben gespeichert. Wird das Konto des Nutzers gelöscht, werden auch der Persönliche Pisagol und seine Tippscheine gelöscht.</p></section>
+<section id="b8"><h2>8. Spieldaten und Abrechnung</h2>
 <p>Spiel-, Quoten- und Statistikdaten stammen von Datenanbietern Dritter; Verzögerungen, Lücken oder Fehler sind möglich.</p>
 <p>Tippscheine werden nach den vom Datenanbieter gemeldeten offiziellen Ergebnissen und den im Bereich Regeln der Anwendung erläuterten Grundsätzen abgerechnet. Wird ein Spiel verschoben oder abgesagt oder sind die für die Abrechnung nötigen Daten nicht verfügbar, wird die betreffende Auswahl erstattet.</p>
-<p>Prämienantragsdaten und Lieferangaben werden gemäß Steuer- und Handelsrecht 10 Jahre ab dem Lieferdatum aufbewahrt; Lieferadresse und Telefon werden nach abgeschlossener Lieferung und Ablauf der Einspruchsfrist (3 Monate nach Lieferung) gelöscht.</p>
-<h2>9. Ranglisten und Prämien</h2>
+<p>Prämienantragsdaten und Lieferangaben werden gemäß Steuer- und Handelsrecht 10 Jahre ab dem Lieferdatum aufbewahrt; Lieferadresse und Telefon werden nach abgeschlossener Lieferung und Ablauf der Einspruchsfrist (3 Monate nach Lieferung) gelöscht.</p></section>
+<section id="b9"><h2>9. Ranglisten und Prämien</h2>
 <p>Die Rangliste richtet sich ausschließlich nach Punkten und wird am 1. jedes Monats zurückgesetzt. Die Monatsrangliste ist ein Geschicklichkeitswettbewerb auf Grundlage des Gesamtergebnisses der Tippentscheidungen eines Monats; die ausführlichen Regeln stehen in den Wettbewerbs- und Prämienregeln, die Bestandteil dieser Vereinbarung sind (in der Anwendung unter Einstellungen → Wettbewerbs- und Prämienregeln; winwaystats.com/de/yarisma-kurallari).</p>
 <p>In der Rangliste gibt es zwei Arten von Prämien: die monatliche Paketprämie (In-App-PRO-Paketzeit für Nutzer, die die Bedingungen erfüllen und die vorderen Plätze der Monatsrangliste erreichen) und Sachprämien (die Punkte von Monaten, die die Bedingungen erfüllen, werden einem separaten Guthaben an einlösbaren Punkten gutgeschrieben und in einer Prämienperiode für Prämien wie Geschenkgutscheine und Produkte eingesetzt). Für die beiden Prämienarten gelten unterschiedliche Bedingungen. Die Bedingungen (Guthaben, Punkte, Kontoalter, Teilnahmetage), die Reihenfolge- und Gleichstandsregeln, der Kalender sowie die Liefer- und Länderregeln sind ausschließlich in den Wettbewerbs- und Prämienregeln festgelegt; weichen dieser Vertrag und die Wettbewerbs- und Prämienregeln voneinander ab, gelten die Wettbewerbs- und Prämienregeln. WinwayStats kann die Bedingungen für spätere Monate ändern und kündigt jede Änderung vor ihrem Inkrafttreten in der Anwendung an; die Bedingungen eines begonnenen Monats ändern sich in diesem Monat nicht.</p>
 <p>Als Prämie wird kein Geld vergeben; WinwayStats wandelt eine Prämie nicht in Bargeld, Coins oder Punkte um. Die Paketprämie ist ausschließlich ein In-App-Paketzugang und kostenlos; sie kann nicht in Bargeld, Coins oder eine andere Prämie umgewandelt, nicht auf ein anderes Konto übertragen werden und ist nicht Gegenstand von Erstattungen oder des Widerrufsrechts. Welche Angaben für die Lieferung von einem Nutzer mit genehmigtem Antrag verlangt werden, steht in den Wettbewerbs- und Prämienregeln, ihre Verarbeitung in der Datenschutzerklärung. Mitarbeiter-, Test- und Prüfkonten von WinwayStats erhalten keine Prämien.</p>
@@ -102,8 +115,8 @@
 <p>Die Monatsrangliste und die Prämien werden ausschließlich von WinwayStats organisiert und vergeben; die Teilnahme ist kostenlos. Jeder Prämienmonat ist ein Kalendermonat (Zeit der Türkei) und endet am letzten Tag dieses Monats.</p>
 <p>Für die Teilnahme am Wettbewerb, das Sammeln von Punkten und das Einfordern einer Prämie bei Erfüllung der Bedingungen ist kein kostenpflichtiges Abo und keine andere Zahlung erforderlich. Die Art der Mitgliedschaft ändert weder das monatliche Coin-Budget noch die Bewertung der Tippscheine, die Ranglisten- und Gleichstandsregeln oder die Prämienbedingungen. Ein kostenpflichtiges Abo berechtigt allein nicht zu einer Prämie und garantiert keinen Prämiengewinn.</p>
 <p>Grundlegende Ranglisteninformationen (Nutzername, Platz, Punkte und die Kennzahlen der Ranglistentabelle) sowie der eigene Tippschein-Verlauf, die Punkte, der Platz, das Guthaben und der Prämienstatus des Nutzers sind mit jeder Mitgliedschaft sichtbar. Der Zugang zum detaillierten Tippschein-Verlauf anderer Nutzer und zu ihren zum Teilen freigegebenen offenen Tippscheinen kann je nach Paket unterschiedlich sein; auf dem Bildschirm Pakete steht, in welchem Paket er enthalten ist. Die für Prämien maßgebliche endgültige Rangliste und die nach den Wettbewerbs- und Prämienregeln offenzulegenden Angaben (z. B. die 20 Nutzer mit vorrangigem Anspruchsrecht) werden allen Nutzern angezeigt.</p>
-<p>Apple Inc. und Google LLC sind weder Sponsoren dieser Rangliste und der Prämien noch in irgendeiner Weise daran beteiligt.</p>
-<h2>10. Kostenpflichtige Pakete</h2>
+<p>Apple Inc. und Google LLC sind weder Sponsoren dieser Rangliste und der Prämien noch in irgendeiner Weise daran beteiligt.</p></section>
+<section id="b10"><h2>10. Kostenpflichtige Pakete</h2>
 <p>Inhalt, Laufzeit und Preis einschließlich Steuern jedes Pakets werden vor dem Kauf in der Anwendung angezeigt. Pakete bieten zusätzliche Analysewerkzeuge, ein Treueabzeichen und Gestaltungsoptionen für die Profilkarte.</p>
 <p>Sofern in der Paketbeschreibung angegeben, gibt ein Paket auch Zugang zu zusätzlichen Ansichten wie dem detaillierten Tippschein-Verlauf anderer Nutzer und ihren zum Teilen freigegebenen offenen Tippscheinen. Dieser Zugang erweitert nicht die Datenschutz- und Freigabeeinstellungen anderer Nutzer; er umfasst nur Angaben, die nach der Datenschutzerklärung anderen Nutzern gezeigt werden dürfen.</p>
 <p>Käufe erfolgen über einen App-Store (Google Play, App Store) oder ein von WinwayStats beauftragtes lizenziertes Zahlungsinstitut; Kartendaten erreichen WinwayStats nie. Bei Käufen über einen App-Store gelten für Zahlung, Erstattung und Kündigung zusätzlich die Regeln des jeweiligen Stores.</p>
@@ -114,44 +127,49 @@
 <p>Wechselt der Nutzer bei Google Play das Paket, endet das alte Paket sofort und der Wert der verbleibenden Laufzeit wird dem neuen Paket nach den Regeln von Google Play als Zeit gutgeschrieben. Im App Store gelten die Regeln von Apple: Ein Wechsel zu einem höheren Paket beginnt sofort, ein Wechsel zu einem niedrigeren Paket mit der nächsten Verlängerung. In einem Konto kann jeweils nur ein Paket aktiv sein.</p>
 <p>Über Preisänderungen wird der Nutzer nach den Regeln des App-Stores vorab informiert. Zur Prüfung der Käufe und zur Übermittlung von Verlängerungs- und Kündigungsinformationen an WinwayStats wird der Dienst RevenueCat Inc. genutzt.</p>
 <p>Neue Mitglieder erhalten eine kostenlose Testphase von 11 Tagen (264 Stunden). Die Testphase wird nicht von selbst zu einem kostenpflichtigen Abonnement; wer nach ihrem Ende kein Paket kauft, nutzt die App kostenlos weiter. Die Testphase wird auf jedem Gerät nur dem ersten auf diesem Gerät erstellten Konto gewährt.</p>
-<p>Während der Testphase und für die Dauer eines als Aktion oder Prämie vergebenen Pakets ist der Zugang dieses Pakets offen. Nach Ablauf gilt der Zugang der kostenlosen Nutzung; das berührt weder den eigenen Tippschein-Verlauf des Nutzers noch bereits gespielte Tippscheine, erzielte Punkte, die Rangliste oder Prämienansprüche.</p>
-<h2>11. Benachrichtigungen und Kommunikation</h2>
+<p>Während der Testphase und für die Dauer eines als Aktion oder Prämie vergebenen Pakets ist der Zugang dieses Pakets offen. Nach Ablauf gilt der Zugang der kostenlosen Nutzung; das berührt weder den eigenen Tippschein-Verlauf des Nutzers noch bereits gespielte Tippscheine, erzielte Punkte, die Rangliste oder Prämienansprüche.</p></section>
+<section id="b11"><h2>11. Benachrichtigungen und Kommunikation</h2>
 <p>WinwayStats sendet notwendige Informationen zu Konto, Sicherheit und Dienst per E-Mail oder innerhalb der Anwendung.</p>
-<p>Push-Benachrichtigungen sind standardmäßig aus; sie werden nur zu Themen gesendet, die der Nutzer aktiviert, und können jederzeit deaktiviert werden. Ohne gesonderte Einwilligung des Nutzers werden keine kommerziellen elektronischen Nachrichten (Werbung, Kampagnen) gesendet.</p>
-<h2>12. Änderungen und Unterbrechungen des Dienstes</h2>
+<p>Push-Benachrichtigungen sind standardmäßig aus; sie werden nur zu Themen gesendet, die der Nutzer aktiviert, und können jederzeit deaktiviert werden. Ohne gesonderte Einwilligung des Nutzers werden keine kommerziellen elektronischen Nachrichten (Werbung, Kampagnen) gesendet.</p></section>
+<section id="b12"><h2>12. Änderungen und Unterbrechungen des Dienstes</h2>
 <p>WinwayStats kann Funktionen der Anwendung verbessern, ändern oder entfernen. Unterbrechungen durch Wartung, Updates, Datenanbieter oder Infrastruktur sind möglich; ein unterbrechungs- und fehlerfreier Betrieb wird nicht garantiert.</p>
-<p>Wird während der Laufzeit eines kostenpflichtigen Pakets eine darin enthaltene Funktion entfernt, bleiben die gesetzlichen Rechte des Nutzers unberührt.</p>
-<h2>13. Haftungsbeschränkung</h2>
+<p>Wird während der Laufzeit eines kostenpflichtigen Pakets eine darin enthaltene Funktion entfernt, bleiben die gesetzlichen Rechte des Nutzers unberührt.</p></section>
+<section id="b13"><h2>13. Haftungsbeschränkung</h2>
 <p>WinwayStats haftet nicht für Fehler und Verzögerungen der Datenanbieter, für Entscheidungen und Handlungen des Nutzers außerhalb der Anwendung oder für Schäden, die durch das Gerät oder die Internetverbindung des Nutzers oder durch unzureichenden Schutz seiner Kontodaten entstehen.</p>
-<p>Diese Beschränkung gilt nicht für Schäden aus Vorsatz oder grober Fahrlässigkeit von WinwayStats sowie für gesetzlich nicht beschränkbare Haftung.</p>
-<h2>14. Geistiges Eigentum</h2>
+<p>Diese Beschränkung gilt nicht für Schäden aus Vorsatz oder grober Fahrlässigkeit von WinwayStats sowie für gesetzlich nicht beschränkbare Haftung.</p></section>
+<section id="b14"><h2>14. Geistiges Eigentum</h2>
 <p>Software, Design, Texte, Datensammlungen, das Pisagol-Modell, Logo und der Name „WinwayStats“ gehören WinwayStats oder ihren Lizenzgebern. Dem Nutzer wird nur das Recht eingeräumt, die Anwendung für persönliche, nicht kommerzielle Zwecke zu nutzen.</p>
-<p>Namen und Logos von Mannschaften, Ligen und Vereinen gehören den jeweiligen Rechteinhabern und werden in der Anwendung nur zur Kennzeichnung der Spiele gezeigt.</p>
-<h2>15. Kontolöschung, Sperrung und Beendigung</h2>
+<p>Namen und Logos von Mannschaften, Ligen und Vereinen gehören den jeweiligen Rechteinhabern und werden in der Anwendung nur zur Kennzeichnung der Spiele gezeigt.</p></section>
+<section id="b15"><h2>15. Kontolöschung, Sperrung und Beendigung</h2>
 <p>Der Nutzer kann sein Konto jederzeit in der Anwendung oder auf winwaystats.com löschen. Nach dem Löschantrag wartet das Konto 30 Tage; eine Anmeldung in dieser Zeit hebt den Antrag auf. Einzelheiten stehen in der Datenschutzerklärung.</p>
 <p>Verstößt der Nutzer gegen diese Vereinbarung, kann WinwayStats je nach Schwere des Verstoßes den Nutzer verwarnen, betroffene Tippscheine und Punkte für ungültig erklären, das Konto vorübergehend sperren oder schließen. Dies wird dem Nutzer mit Begründung mitgeteilt; er kann bei info@winway.com.tr widersprechen.</p>
-<p>Das Löschen des Kontos kündigt ein über einen App-Store abgeschlossenes Abonnement nicht automatisch; damit keine weiteren Kosten entstehen, muss der Nutzer das Abonnement vor dem Löschen des Kontos im App Store oder bei Google Play kündigen.</p>
-<h2>16. Personenbezogene Daten</h2>
-<p>Die personenbezogenen Daten des Nutzers werden gemäß dem türkischen Datenschutzgesetz Nr. 6698 so verarbeitet, wie in der Datenschutzerklärung und dem KVKK-Informationstext beschrieben.</p>
-<h2>17. Änderungen der Vereinbarung</h2>
+<p>Das Löschen des Kontos kündigt ein über einen App-Store abgeschlossenes Abonnement nicht automatisch; damit keine weiteren Kosten entstehen, muss der Nutzer das Abonnement vor dem Löschen des Kontos im App Store oder bei Google Play kündigen.</p></section>
+<section id="b16"><h2>16. Personenbezogene Daten</h2>
+<p>Die personenbezogenen Daten des Nutzers werden gemäß dem türkischen Datenschutzgesetz Nr. 6698 so verarbeitet, wie in der Datenschutzerklärung und dem KVKK-Informationstext beschrieben.</p></section>
+<section id="b17"><h2>17. Änderungen der Vereinbarung</h2>
 <p>WinwayStats kann diese Vereinbarung aufgrund von Gesetzes- oder Leistungsänderungen aktualisieren. Wesentliche Änderungen zum Nachteil des Nutzers werden mindestens 15 Tage vor Inkrafttreten in der Anwendung oder per E-Mail mitgeteilt.</p>
-<p>Ein Nutzer, der einer Änderung nicht zustimmt, kann die Vereinbarung durch Löschen seines Kontos beenden; hat er ein kostenpflichtiges Paket, bleiben seine gesetzlichen Rechte für die Restlaufzeit unberührt. Der aktuelle Text und sein Aktualisierungsdatum werden in der Anwendung und auf winwaystats.com veröffentlicht.</p>
-<h2>18. Anwendbares Recht und Streitbeilegung</h2>
+<p>Ein Nutzer, der einer Änderung nicht zustimmt, kann die Vereinbarung durch Löschen seines Kontos beenden; hat er ein kostenpflichtiges Paket, bleiben seine gesetzlichen Rechte für die Restlaufzeit unberührt. Der aktuelle Text und sein Aktualisierungsdatum werden in der Anwendung und auf winwaystats.com veröffentlicht.</p></section>
+<section id="b18"><h2>18. Anwendbares Recht und Streitbeilegung</h2>
 <p>Diese Vereinbarung unterliegt türkischem Recht.</p>
 <p>Nutzer, die als Verbraucher handeln, können sich innerhalb der jährlich vom türkischen Handelsministerium festgelegten Wertgrenzen an die Verbraucherschiedsstelle an ihrem Wohnort oder am Ort des Geschäfts und bei Streitigkeiten oberhalb dieser Grenzen an die Verbrauchergerichte wenden.</p>
-<p>Für Streitigkeiten mit Nutzern, die keine Verbraucher sind, sind die Gerichte und Vollstreckungsämter von Denizli zuständig.</p>
-<h2>19. Beweis und Inkrafttreten</h2>
+<p>Für Streitigkeiten mit Nutzern, die keine Verbraucher sind, sind die Gerichte und Vollstreckungsämter von Denizli zuständig.</p></section>
+<section id="b19"><h2>19. Beweis und Inkrafttreten</h2>
 <p>Bei Streitigkeiten können die elektronischen Aufzeichnungen von WinwayStats (Server-, Tippschein- und Transaktionsaufzeichnungen) vorbehaltlich des Gegenbeweises als Beweis verwendet werden.</p>
 <p>Die Vereinbarung tritt mit der elektronischen Annahme bei der Registrierung in Kraft und gilt bis zur Löschung des Kontos. Der Nutzer kann die aktuelle Fassung jederzeit in den Einstellungen der Anwendung und auf winwaystats.com abrufen.</p>
-<p>Maßgeblich ist der türkische Text der Vereinbarung; Texte in anderen Sprachen dienen nur der Information.</p>
+<p>Maßgeblich ist der türkische Text der Vereinbarung; Texte in anderen Sprachen dienen nur der Information.</p></section>
 </article>
-</div></main>
-<footer class="site"><div class="wrap">
-  <nav><a href="/de/gizlilik">Datenschutzerklärung</a><a href="/de/kullanici-sozlesmesi">Nutzungsvereinbarung</a><a href="/de/kvkk">KVKK-Hinweis</a><a href="/de/hakkimizda">Über uns</a><a href="/de/on-bilgilendirme">Vorabinformationen</a><a href="/de/mesafeli-satis">Fernabsatzvertrag</a><a href="/de/yarisma-kurallari">Wettbewerbs- und Prämienregeln</a><a href="#" data-cerez="ayar">Cookie-Einstellungen</a><a href="mailto:info@winway.com.tr">Kontakt: info@winway.com.tr</a></nav>
-  <div>© 2026 Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi · MERSİS 0813151660800001 · KEP winway@hs01.kep.tr</div>
-</div></footer>
+</div>
+</main>
+<footer class="foot">
+  <div class="foot-brand"><b>WinwayStats</b><span>Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</span><span>MERSİS 0813151660800001</span><span>KEP winway@hs01.kep.tr</span><span>© 2026 · 18+ · Kein echtes Geld</span></div>
+  <nav aria-label="Konto und Inhalte"><h3>Konto und Inhalte</h3><a href="/de/yazilar">Artikel</a><a href="/de/verilerim">Meine Daten</a><a href="/de/hesap-silme">Konto löschen</a><a href="mailto:info@winway.com.tr">Kontakt</a></nav>
+  <nav aria-label="Unternehmen"><h3>Unternehmen</h3><a href="/de/hakkimizda">Über uns</a><a href="/de/yarisma-kurallari">Wettbewerbs- und Prämienregeln</a><a href="/de/mesafeli-satis">Fernabsatzvertrag</a><a href="/de/on-bilgilendirme">Vorabinformationen</a></nav>
+  <nav aria-label="Rechtliches"><h3>Rechtliches</h3><a href="/de/gizlilik">Datenschutzerklärung</a><a href="/de/kvkk">KVKK-Hinweis</a><a href="/de/kullanici-sozlesmesi">Nutzungsvereinbarung</a><a href="#" data-cerez="ayar">Cookie-Einstellungen</a></nav>
+</footer>
+<link rel="stylesheet" href="/cerez.css?v=844dd70211">
 <div id="cerez-bant" class="cerez" role="region" aria-label="Cookie-Einstellungen" hidden><div class="wrap"><p>Wir verwenden Cookies, um die Wirkung unserer Werbung zu messen. Wenn du nicht zustimmst, werden diese Cookies nicht geladen. <a href="/de/gizlilik">Datenschutzerklärung</a></p><div class="cerez-btns"><button type="button" class="secondary" data-cerez="red">Ablehnen</button><button type="button" class="secondary" data-cerez="kabul">Akzeptieren</button></div></div></div>
 <script src="/cerez.js?v=80df89eff5" data-pixel="1210208118245576" defer></script>
+<script src="/site.js?v=2fccc3d2f5" defer></script>
 
 </body>
 </html>

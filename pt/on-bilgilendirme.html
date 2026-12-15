@@ -5,10 +5,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Cyg1qhKVyS1XvSyd+hQMhN5/E6YljDWuiMbT4Kj6vO4=' https://challenges.cloudflare.com https://connect.facebook.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://gvpyzzcbcvlwrqhcnrqf.supabase.co https://www.facebook.com; connect-src 'self' https://gvpyzzcbcvlwrqhcnrqf.supabase.co wss://gvpyzzcbcvlwrqhcnrqf.supabase.co https://challenges.cloudflare.com https://connect.facebook.net https://www.facebook.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>if(top!==self){document.documentElement.style.display='none';top.location=self.location.href;}</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Formulário de Informações Prévias · WinwayStats</title>
 <meta name="description" content="WinwayStats: previsões de futebol sem dinheiro real e consciência sobre o seu comportamento.">
-<meta name="theme-color" content="#1d211d">
+<meta name="theme-color" content="#0b110c">
 <meta name="facebook-domain-verification" content="mmcepxg8l0q2dr0wh0cwvobyrvut7m">
 <link rel="icon" href="/favicon.png">
 <link rel="canonical" href="https://winwaystats.com/pt/on-bilgilendirme">
@@ -30,55 +30,73 @@
 <meta property="og:image" content="https://winwaystats.com/icon.png">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/style.css">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/Montserrat.woff2" crossorigin>
+<link rel="stylesheet" href="/ortak.css?v=646709d2c9">
+<link rel="stylesheet" href="/sayfa.css?v=b2657ca6cf">
 </head>
-<body>
-<header class="site"><div class="wrap">
-  <a class="brand" href="/pt"><img src="/icon.png" alt="" width="32" height="32">WinwayStats</a>
-  <nav class="main"><a href="/pt">Início</a><a href="/pt/yazilar">Artigos</a><a href="/pt/verilerim">Meus dados</a><a href="/pt/hesap-silme">Excluir conta</a></nav>
-  <div class="langs"><a href="/on-bilgilendirme" hreflang="tr">TR</a><a href="/en/on-bilgilendirme" hreflang="en">EN</a><a href="/de/on-bilgilendirme" hreflang="de">DE</a><a href="/ru/on-bilgilendirme" hreflang="ru">RU</a><a href="/es/on-bilgilendirme" hreflang="es">ES</a><a href="/fr/on-bilgilendirme" hreflang="fr">FR</a><a href="/pt/on-bilgilendirme" hreflang="pt" aria-current="true">PT</a><a href="/it/on-bilgilendirme" hreflang="it">IT</a><a href="/pl/on-bilgilendirme" hreflang="pl">PL</a></div>
-</div></header>
-<main><div class="wrap">
+<body class="ic">
+<div class="spot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a class="brand" href="/pt"><img src="/img/simge.png" alt="" width="34" height="34"><span>Winway<b>Stats</b></span></a>
+  <nav class="links"><a href="/pt">Início</a><a href="/pt/yazilar">Artigos</a><a href="/pt/verilerim">Meus dados</a><a href="/pt/hesap-silme">Excluir conta</a></nav>
+  <div class="nav-right">
+    <a class="btn btn-sm magnet" href="/pt#indir"><span class="uzun">Baixar grátis</span><span class="kisa">Baixar</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu" data-open="Menu" data-close="Fechar menu"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden><div class="menu-in">
+  <div class="menu-main"><a href="/pt/yazilar"><b>Artigos</b></a><a href="/pt/verilerim"><b>Meus dados</b></a><a href="/pt/hesap-silme"><b>Excluir conta</b></a><a href="mailto:info@winway.com.tr"><b>Contato</b><span>info@winway.com.tr</span></a></div>
+  <div class="menu-cols"><div><h3>Conta e conteúdo</h3><a href="/pt">Início</a><a href="/pt/yazilar">Artigos</a><a href="/pt/verilerim">Meus dados</a><a href="/pt/hesap-silme">Excluir conta</a></div><div><h3>Empresa e jurídico</h3><a href="/pt/hakkimizda">Sobre nós</a><a href="/pt/yarisma-kurallari">Regras da competição e dos prêmios</a><a href="/pt/gizlilik">Política de Privacidade</a><a href="/pt/kvkk">Aviso de Informação KVKK</a><a href="/pt/kullanici-sozlesmesi">Termos de Uso</a></div></div>
+  <div class="menu-lang"><a href="/on-bilgilendirme" hreflang="tr">TR</a><a href="/en/on-bilgilendirme" hreflang="en">EN</a><a href="/de/on-bilgilendirme" hreflang="de">DE</a><a href="/ru/on-bilgilendirme" hreflang="ru">RU</a><a href="/es/on-bilgilendirme" hreflang="es">ES</a><a href="/fr/on-bilgilendirme" hreflang="fr">FR</a><a href="/pt/on-bilgilendirme" hreflang="pt" class="on" aria-current="true">PT</a><a href="/it/on-bilgilendirme" hreflang="it">IT</a><a href="/pl/on-bilgilendirme" hreflang="pl">PL</a></div>
+</div></div>
+<main id="top">
+<section class="sh"><svg class="sh-pitch" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><line x1="600" y1="0" x2="600" y2="420"/><circle cx="600" cy="210" r="120"/><rect x="-10" y="60" width="200" height="300"/><rect x="1010" y="60" width="200" height="300"/><path d="M190 140 A86 86 0 0 1 190 280"/><path d="M1010 140 A86 86 0 0 0 1010 280"/></g></svg><div class="sw"><p class="eyebrow">Empresa</p><h1>Formulário de Informações Prévias</h1><p class="updated">14 de dezembro de 2026</p></div></section>
+<div class="sw legal-grid">
+<aside class="toc"><details id="toc"><summary>Índice</summary><nav><a href="#b1">1. Vendedor</a><a href="#b2">2. Características principais do serviço</a><a href="#b3">3. Preço e pagamento</a><a href="#b4">4. Prazo, renovação e cancelamento</a><a href="#b5">5. Prestação</a><a href="#b6">6. Direito de arrependimento</a><a href="#b7">7. Reembolsos e serviço com defeito</a><a href="#b8">8. Reclamações e conflitos</a><a href="#b9">9. Aceite</a></nav></details></aside>
 <article class="legal">
 <div class="notice">Esta tradução é fornecida apenas para fins informativos. O texto em turco é o juridicamente vinculante.</div>
-<h1>Formulário de Informações Prévias</h1>
-<div class="updated">14 de dezembro de 2026</div>
-<h2>1. Vendedor</h2>
+<section id="b1"><h2>1. Vendedor</h2>
 <p>O vendedor e prestador do serviço é:</p>
 <p>Razão social: Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</p>
 <p>Endereço: Kınıklı Mah. 6021 Sok. No:59/7 Pamukkale / Denizli, Türkiye</p>
 <p>Repartição fiscal e número: Pamukkale Vergi Dairesi, 8131516608</p>
 <p>Número MERSİS: 0813151660800001</p>
 <p>E-mail registrado (KEP): winway@hs01.kep.tr</p>
-<p>E-mail: info@winway.com.tr</p>
-<h2>2. Características principais do serviço</h2>
+<p>E-mail: info@winway.com.tr</p></section>
+<section id="b2"><h2>2. Características principais do serviço</h2>
 <p>Winway Plus é uma assinatura que libera ferramentas adicionais de análise e conscientização no app WinwayStats. O conteúdo de cada pacote é exibido na tela Assinaturas antes da compra.</p>
 <p>O Winway Plus não é condição para participar da competição: participar, ganhar pontos e solicitar um prêmio cumprindo as condições é grátis. A assinatura não muda o orçamento mensal de moedas, o cálculo de pontos, o ranking nem as condições dos prêmios e, sozinha, não dá direito a prêmio. Quando a descrição do pacote indicar, o pacote também dá acesso a visualizações adicionais, como o histórico detalhado de bilhetes de outros usuários.</p>
-<p>A WinwayStats não envolve dinheiro real: moedas e pontos não têm valor monetário e não podem ser comprados, vendidos nem transferidos.</p>
-<h2>3. Preço e pagamento</h2>
+<p>A WinwayStats não envolve dinheiro real: moedas e pontos não têm valor monetário e não podem ser comprados, vendidos nem transferidos.</p></section>
+<section id="b3"><h2>3. Preço e pagamento</h2>
 <p>Preços dos pacotes na Turquia (liras turcas, impostos incluídos): PRO mensal ₺449, PREMIUM semestral ₺2.399,99, MASTER anual ₺4.449,99 (Google Play, App Store). Em outros países, o preço é exibido na moeda local. Vale o preço mostrado pela loja de aplicativos (Google Play ou App Store) na tela de compra. O banco do Usuário pode cobrar uma tarifa por transação internacional.</p>
-<p>O pagamento é feito pela loja de onde o app foi baixado (Google Play ou App Store), com a forma de pagamento da conta Google ou Apple do Usuário. Os dados do cartão não chegam à WinwayStats. A WinwayStats não cobra nenhuma taxa adicional.</p>
-<h2>4. Prazo, renovação e cancelamento</h2>
+<p>O pagamento é feito pela loja de onde o app foi baixado (Google Play ou App Store), com a forma de pagamento da conta Google ou Apple do Usuário. Os dados do cartão não chegam à WinwayStats. A WinwayStats não cobra nenhuma taxa adicional.</p></section>
+<section id="b4"><h2>4. Prazo, renovação e cancelamento</h2>
 <p>Ao fim do período escolhido (mês, 6 meses ou ano), a assinatura é renovada automaticamente pelo mesmo período, salvo cancelamento, e o valor é cobrado na conta da loja correspondente (Google Play ou Apple).</p>
-<p>O Usuário pode cancelar a qualquer momento em Google Play &gt; Assinaturas ou, no iPhone, em Ajustes &gt; Conta Apple &gt; Assinaturas; o cancelamento vale ao fim do período atual e o pacote continua ativo até lá.</p>
-<h2>5. Prestação</h2>
-<p>O pacote é ativado na conta do Usuário logo após a confirmação da compra e é fornecido em meio eletrônico.</p>
-<h2>6. Direito de arrependimento</h2>
-<p>Nos termos do artigo 15, inciso 1, alínea (ğ) do Regulamento de Contratos à Distância, o direito de arrependimento não se aplica a serviços prestados imediatamente em meio eletrônico. Ao concluir a compra, o Usuário concorda que o serviço comece imediatamente e, portanto, que o direito de arrependimento não se aplica.</p>
-<h2>7. Reembolsos e serviço com defeito</h2>
-<p>Pedidos de reembolso de compras feitas pelo Google Play ou pela App Store seguem as regras de reembolso da loja correspondente. Ficam preservados os direitos legais do Usuário sobre serviço com defeito previstos na Lei nº 6502; solicitações podem ser enviadas a info@winway.com.tr.</p>
-<h2>8. Reclamações e conflitos</h2>
-<p>Reclamações podem ser enviadas a info@winway.com.tr ou ao e-mail registrado winway@hs01.kep.tr. Em caso de conflito, o Usuário pode recorrer às Comissões de Arbitragem do Consumidor ou aos Tribunais do Consumidor, dentro dos limites de valor divulgados pelo Ministério do Comércio.</p>
-<h2>9. Aceite</h2>
-<p>O Usuário que conclui a compra de uma assinatura é considerado como tendo lido e aceitado este Formulário de Informações Prévias.</p>
+<p>O Usuário pode cancelar a qualquer momento em Google Play &gt; Assinaturas ou, no iPhone, em Ajustes &gt; Conta Apple &gt; Assinaturas; o cancelamento vale ao fim do período atual e o pacote continua ativo até lá.</p></section>
+<section id="b5"><h2>5. Prestação</h2>
+<p>O pacote é ativado na conta do Usuário logo após a confirmação da compra e é fornecido em meio eletrônico.</p></section>
+<section id="b6"><h2>6. Direito de arrependimento</h2>
+<p>Nos termos do artigo 15, inciso 1, alínea (ğ) do Regulamento de Contratos à Distância, o direito de arrependimento não se aplica a serviços prestados imediatamente em meio eletrônico. Ao concluir a compra, o Usuário concorda que o serviço comece imediatamente e, portanto, que o direito de arrependimento não se aplica.</p></section>
+<section id="b7"><h2>7. Reembolsos e serviço com defeito</h2>
+<p>Pedidos de reembolso de compras feitas pelo Google Play ou pela App Store seguem as regras de reembolso da loja correspondente. Ficam preservados os direitos legais do Usuário sobre serviço com defeito previstos na Lei nº 6502; solicitações podem ser enviadas a info@winway.com.tr.</p></section>
+<section id="b8"><h2>8. Reclamações e conflitos</h2>
+<p>Reclamações podem ser enviadas a info@winway.com.tr ou ao e-mail registrado winway@hs01.kep.tr. Em caso de conflito, o Usuário pode recorrer às Comissões de Arbitragem do Consumidor ou aos Tribunais do Consumidor, dentro dos limites de valor divulgados pelo Ministério do Comércio.</p></section>
+<section id="b9"><h2>9. Aceite</h2>
+<p>O Usuário que conclui a compra de uma assinatura é considerado como tendo lido e aceitado este Formulário de Informações Prévias.</p></section>
 </article>
-</div></main>
-<footer class="site"><div class="wrap">
-  <nav><a href="/pt/gizlilik">Política de Privacidade</a><a href="/pt/kullanici-sozlesmesi">Termos de Uso</a><a href="/pt/kvkk">Aviso de Informação KVKK</a><a href="/pt/hakkimizda">Sobre nós</a><a href="/pt/on-bilgilendirme">Formulário de Informações Prévias</a><a href="/pt/mesafeli-satis">Contrato de Venda à Distância</a><a href="/pt/yarisma-kurallari">Regras da competição e dos prêmios</a><a href="#" data-cerez="ayar">Preferências de cookies</a><a href="mailto:info@winway.com.tr">Contato: info@winway.com.tr</a></nav>
-  <div>© 2026 Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi · MERSİS 0813151660800001 · KEP winway@hs01.kep.tr</div>
-</div></footer>
+</div>
+</main>
+<footer class="foot">
+  <div class="foot-brand"><b>WinwayStats</b><span>Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</span><span>MERSİS 0813151660800001</span><span>KEP winway@hs01.kep.tr</span><span>© 2026 · 18+ · Sem dinheiro real</span></div>
+  <nav aria-label="Conta e conteúdo"><h3>Conta e conteúdo</h3><a href="/pt/yazilar">Artigos</a><a href="/pt/verilerim">Meus dados</a><a href="/pt/hesap-silme">Excluir conta</a><a href="mailto:info@winway.com.tr">Contato</a></nav>
+  <nav aria-label="Empresa"><h3>Empresa</h3><a href="/pt/hakkimizda">Sobre nós</a><a href="/pt/yarisma-kurallari">Regras da competição e dos prêmios</a><a href="/pt/mesafeli-satis">Contrato de Venda à Distância</a><a href="/pt/on-bilgilendirme">Formulário de Informações Prévias</a></nav>
+  <nav aria-label="Jurídico"><h3>Jurídico</h3><a href="/pt/gizlilik">Política de Privacidade</a><a href="/pt/kvkk">Aviso de Informação KVKK</a><a href="/pt/kullanici-sozlesmesi">Termos de Uso</a><a href="#" data-cerez="ayar">Preferências de cookies</a></nav>
+</footer>
+<link rel="stylesheet" href="/cerez.css?v=844dd70211">
 <div id="cerez-bant" class="cerez" role="region" aria-label="Preferências de cookies" hidden><div class="wrap"><p>Usamos cookies para medir o desempenho dos nossos anúncios. Se você não aceitar, esses cookies não são carregados. <a href="/pt/gizlilik">Política de Privacidade</a></p><div class="cerez-btns"><button type="button" class="secondary" data-cerez="red">Recusar</button><button type="button" class="secondary" data-cerez="kabul">Aceitar</button></div></div></div>
 <script src="/cerez.js?v=80df89eff5" data-pixel="1210208118245576" defer></script>
+<script src="/site.js?v=2fccc3d2f5" defer></script>
 
 </body>
 </html>

@@ -1,0 +1,10 @@
+/* Çerez bandı: "Kabul et" ve "Reddet" aynı görünümde (2026-12-12) */
+.cerez{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:60;max-width:860px;margin:0 auto;background:#0f1811;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:16px 18px;box-shadow:0 30px 80px -10px #000}
+.cerez[hidden]{display:none}
+.cerez .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;max-width:none;margin:0;padding:0}
+.cerez p{flex:1 1 380px;margin:0;font-size:14px;line-height:1.5;color:var(--muted)}
+.cerez p a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.cerez-btns{display:flex;gap:10px;flex:0 0 auto}
+.cerez-btns button{min-width:120px;padding:11px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:var(--text);font:700 15px RH,sans-serif;cursor:pointer}
+.cerez-btns button:hover{border-color:var(--green)}
+@media (max-width:520px){.cerez-btns{flex:1 1 100%}.cerez-btns button{flex:1;min-width:0}}

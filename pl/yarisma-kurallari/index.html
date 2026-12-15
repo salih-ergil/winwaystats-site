@@ -5,10 +5,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Cyg1qhKVyS1XvSyd+hQMhN5/E6YljDWuiMbT4Kj6vO4=' https://challenges.cloudflare.com https://connect.facebook.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://gvpyzzcbcvlwrqhcnrqf.supabase.co https://www.facebook.com; connect-src 'self' https://gvpyzzcbcvlwrqhcnrqf.supabase.co wss://gvpyzzcbcvlwrqhcnrqf.supabase.co https://challenges.cloudflare.com https://connect.facebook.net https://www.facebook.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>if(top!==self){document.documentElement.style.display='none';top.location=self.location.href;}</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Regulamin rywalizacji i nagród · WinwayStats</title>
 <meta name="description" content="WinwayStats: przewidywanie wyników meczów bez prawdziwych pieniędzy i świadomość własnych zachowań.">
-<meta name="theme-color" content="#1d211d">
+<meta name="theme-color" content="#0b110c">
 <meta name="facebook-domain-verification" content="mmcepxg8l0q2dr0wh0cwvobyrvut7m">
 <link rel="icon" href="/favicon.png">
 <link rel="canonical" href="https://winwaystats.com/pl/yarisma-kurallari">
@@ -30,71 +30,84 @@
 <meta property="og:image" content="https://winwaystats.com/icon.png">
 <meta property="og:locale" content="pl_PL">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/style.css">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/Montserrat.woff2" crossorigin>
+<link rel="stylesheet" href="/ortak.css?v=646709d2c9">
+<link rel="stylesheet" href="/sayfa.css?v=b2657ca6cf">
 </head>
-<body>
-<header class="site"><div class="wrap">
-  <a class="brand" href="/pl"><img src="/icon.png" alt="" width="32" height="32">WinwayStats</a>
-  <nav class="main"><a href="/pl">Strona główna</a><a href="/pl/yazilar">Artykuły</a><a href="/pl/verilerim">Moje dane</a><a href="/pl/hesap-silme">Usuń konto</a></nav>
-  <div class="langs"><a href="/yarisma-kurallari" hreflang="tr">TR</a><a href="/en/yarisma-kurallari" hreflang="en">EN</a><a href="/de/yarisma-kurallari" hreflang="de">DE</a><a href="/ru/yarisma-kurallari" hreflang="ru">RU</a><a href="/es/yarisma-kurallari" hreflang="es">ES</a><a href="/fr/yarisma-kurallari" hreflang="fr">FR</a><a href="/pt/yarisma-kurallari" hreflang="pt">PT</a><a href="/it/yarisma-kurallari" hreflang="it">IT</a><a href="/pl/yarisma-kurallari" hreflang="pl" aria-current="true">PL</a></div>
-</div></header>
-<main><div class="wrap">
+<body class="ic">
+<div class="spot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a class="brand" href="/pl"><img src="/img/simge.png" alt="" width="34" height="34"><span>Winway<b>Stats</b></span></a>
+  <nav class="links"><a href="/pl">Strona główna</a><a href="/pl/yazilar">Artykuły</a><a href="/pl/verilerim">Moje dane</a><a href="/pl/hesap-silme">Usuń konto</a></nav>
+  <div class="nav-right">
+    <a class="btn btn-sm magnet" href="/pl#indir"><span class="uzun">Pobierz za darmo</span><span class="kisa">Pobierz</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu" data-open="Menu" data-close="Zamknij menu"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden><div class="menu-in">
+  <div class="menu-main"><a href="/pl/yazilar"><b>Artykuły</b></a><a href="/pl/verilerim"><b>Moje dane</b></a><a href="/pl/hesap-silme"><b>Usuń konto</b></a><a href="mailto:info@winway.com.tr"><b>Kontakt</b><span>info@winway.com.tr</span></a></div>
+  <div class="menu-cols"><div><h3>Konto i treści</h3><a href="/pl">Strona główna</a><a href="/pl/yazilar">Artykuły</a><a href="/pl/verilerim">Moje dane</a><a href="/pl/hesap-silme">Usuń konto</a></div><div><h3>Firma i dokumenty prawne</h3><a href="/pl/hakkimizda">O nas</a><a href="/pl/yarisma-kurallari" aria-current="page">Regulamin rywalizacji i nagród</a><a href="/pl/gizlilik">Polityka prywatności</a><a href="/pl/kvkk">Klauzula informacyjna KVKK</a><a href="/pl/kullanici-sozlesmesi">Regulamin</a></div></div>
+  <div class="menu-lang"><a href="/yarisma-kurallari" hreflang="tr">TR</a><a href="/en/yarisma-kurallari" hreflang="en">EN</a><a href="/de/yarisma-kurallari" hreflang="de">DE</a><a href="/ru/yarisma-kurallari" hreflang="ru">RU</a><a href="/es/yarisma-kurallari" hreflang="es">ES</a><a href="/fr/yarisma-kurallari" hreflang="fr">FR</a><a href="/pt/yarisma-kurallari" hreflang="pt">PT</a><a href="/it/yarisma-kurallari" hreflang="it">IT</a><a href="/pl/yarisma-kurallari" hreflang="pl" class="on" aria-current="true">PL</a></div>
+</div></div>
+<main id="top">
+<section class="sh"><svg class="sh-pitch" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><line x1="600" y1="0" x2="600" y2="420"/><circle cx="600" cy="210" r="120"/><rect x="-10" y="60" width="200" height="300"/><rect x="1010" y="60" width="200" height="300"/><path d="M190 140 A86 86 0 0 1 190 280"/><path d="M1010 140 A86 86 0 0 0 1010 280"/></g></svg><div class="sw"><p class="eyebrow">Firma</p><h1>Regulamin rywalizacji i nagród</h1><p class="updated">15 grudnia 2026 (obowiązuje od: 1 grudnia 2026)</p></div></section>
+<div class="sw legal-grid">
+<aside class="toc"><details id="toc"><summary>Spis treści</summary><nav><a href="#b1">1. Charakter rywalizacji</a><a href="#b2">2. Punkty i ranking</a><a href="#b3">3. Warunki udziału w nagrodach</a><a href="#b4">4. Miesięczna nagroda pakietowa (czas PRO)</a><a href="#b5">5. Punkty do wykorzystania</a><a href="#b6">6. Okres Nagród i nagrody rzeczowe</a><a href="#b7">7. Zmiany regulaminu i ogłoszenia</a><a href="#b8">8. Skrót kalendarza (sezon 2026/27)</a></nav></details></aside>
 <article class="legal">
 <div class="notice">To tłumaczenie ma charakter wyłącznie informacyjny. Wiążący prawnie jest tekst turecki.</div>
-<h1>Regulamin rywalizacji i nagród</h1>
-<div class="updated">15 grudnia 2026 (obowiązuje od: 1 grudnia 2026)</div>
-<h2>1. Charakter rywalizacji</h2>
+<section id="b1"><h2>1. Charakter rywalizacji</h2>
 <p>Miesięczny ranking WinwayStats to rywalizacja oparta na umiejętnościach, wiedzy i jakości decyzji, rozstrzygana na podstawie skumulowanego w miesiącu kalendarzowym wyniku decyzji typerskich dotyczących meczów piłkarskich. O rankingu nie decyduje wynik pojedynczego kuponu, lecz suma punktów zdobytych i straconych na wszystkich kuponach w miesiącu.</p>
 <p>Udział jest bezpłatny. Do udziału, zdobywania punktów ani otrzymania nagrody po spełnieniu warunków tych zasad nie jest potrzebna płatna subskrypcja ani żadna inna płatność; monet nie można kupić. Każdy użytkownik otrzymuje pierwszego dnia każdego miesiąca miesięczny budżet 50 000 ₵.</p>
 <p>Dostęp do funkcji aplikacji może się różnić w zależności od pakietu członkostwa oraz ewentualnego okresu próbnego lub promocyjnego. Rodzaj członkostwa nie zmienia jednak miesięcznego budżetu monet, punktacji kuponów, zasad rankingu i rozstrzygania remisów, warunków zdobywania punktów do wykorzystania ani wartości punktowej nagród. Płatna subskrypcja nie daje dodatkowych monet, dodatkowych punktów, mnożnika punktów, pierwszeństwa w rankingu ani przywilejów przy odbiorze nagród.</p>
 <p>Warunki dotyczące wieku konta, udziału w różnych dniach, punktów, salda, rankingu i Okresów Nagród stosuje się jednakowo do wszystkich uczestników, niezależnie od rodzaju członkostwa. Płatna subskrypcja nie znosi ani nie łagodzi żadnego z tych warunków; sama w sobie nie daje prawa do nagrody i nie gwarantuje jej zdobycia.</p>
 <p>Monety i punkty nie mają wartości pieniężnej; nie można ich sprzedać, przekazać ani zamienić na gotówkę lub inną wartość. Punkty można wykorzystać wyłącznie na nagrody określone w tym regulaminie.</p>
-<p>Rywalizację organizuje wyłącznie Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi („WinwayStats”). Apple Inc. i Google LLC nie są sponsorami tej rywalizacji ani nagród i nie są w żaden sposób z nimi związane.</p>
-<h2>2. Punkty i ranking</h2>
+<p>Rywalizację organizuje wyłącznie Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi („WinwayStats”). Apple Inc. i Google LLC nie są sponsorami tej rywalizacji ani nagród i nie są w żaden sposób z nimi związane.</p></section>
+<section id="b2"><h2>2. Punkty i ranking</h2>
 <p>Punkty zdobywa się lub traci zależnie od wyniku każdego kuponu. Punkty zależą od wyniku decyzji, a nie od liczby typów.</p>
 <p>Punkty kuponu liczy się tak (kupony zagrane od 1 grudnia 2026):</p>
-<p class="item">• Wygrany kupon: w pojedynczym kursie kurs × mnożnik punktów. W kuponie łączonym (dwa lub więcej meczów) kurs łączny × mnożnik; kurs łączny to iloczyn kursów, a powyżej 100 liczy się jako 100. Przykład (mnożnik 1,47): pojedynczy kurs 2,40 daje 3,53 punktu; kupon łączony 2,29 i 1,48 (kurs łączny 3,39) daje 4,98 punktu.</p>
-<p class="item">• Przegrany kupon: w pojedynczym kursie odejmuje się (kurs × 1,47) ÷ (kurs − 1). W kuponie łączonym odejmuje się kurs łączny − liczba meczów, nie mniej jednak niż (kurs łączny × 1,47) ÷ (kurs łączny − 1); powyżej 100 kurs łączny liczy się jako 100. Przykłady: pojedynczy 1,50: +2,21 lub −4,42; pojedynczy 3,00: +4,41 lub −2,21; kupon z 7 meczów o kursie łącznym 21,24: +31,22 lub −14,24; kupon z 5 meczów o kursie łącznym powyżej 100: +147 lub −95 punktów.</p>
-<p class="item">• Mnożnik punktów i okres startowy: mnożnik wynosi 1,47. Pierwsze 30 dni kalendarzowych każdego konta to okres startowy: 1. dnia mnożnik wynosi 1,47 i rośnie o 0,02 dziennie (30. dnia 2,05); od 31. dnia wynosi 1,47. Okres zaczyna się w dniu założenia konta; dla kont założonych przed 1 grudnia 2026 – 1 grudnia 2026. Kupon otrzymuje mnożnik dnia, w którym został zagrany (czas turecki). Mnożnik okresu startowego dotyczy tylko wygranych punktów; utracone punkty zawsze liczone są z 1,47. Dni płyną niezależnie od gry. Okres startowy obowiązuje wszystkich tak samo, bez względu na członkostwo.</p>
-<p class="item">• Tygodniowe punkty dodatkowe: w każdym pełnym tygodniu okresu startowego (dni 1–7, 8–14, 15–21 i 22–28), jeśli w każdym z siedmiu dni tygodnia punkty kuponów zagranych i rozliczonych tego dnia, obliczone z mnożnikiem okresu startowego, są wyższe niż punkty tych samych kuponów obliczone z 1,47 (dzienna różnica jest dodatnia), jedna trzecia sumy dziennych różnic z tego tygodnia jest dodawana jako punkty dodatkowe. Dzień bez zagranych kuponów lub z zerową dzienną różnicą wyklucza ten tydzień z punktów dodatkowych. Punkty dodatkowe są zapisywane, gdy wszystkie kupony tygodnia zostaną rozliczone, w miesiącu, do którego należy ostatni dzień tygodnia (czas turecki). Dni 29 i 30 nie liczą się do punktów dodatkowych.</p>
-<p class="item">• Kwota kuponu: pełne punkty wymagają kwoty co najmniej 500 ₵ (1% miesięcznego budżetu). Przy niższej kwocie punkty maleją proporcjonalnie do kwoty (kupon za 250 ₵ dostaje połowę punktów). Kwota powyżej 500 ₵ nie daje dodatkowych punktów. Ta zasada dotyczy także punktów ujemnych przegranego kuponu.</p>
-<p class="item">• Kurs używany do punktów: punkty oblicza się według kursu pokazanego w aplikacji w chwili zagrania kuponu, czyli kursu, po którym kupon został zagrany; późniejsze zmiany kursu meczu nie zmieniają punktów kuponu.</p>
-<p class="item">• Odwołany mecz i zwrot: odwołany mecz na kuponie łączonym usuwa się z obliczeń, a punkty liczy się z pozostałych meczów. Kupon ze zwrotem i kupon jeszcze nierozliczony dostają 0 punktów.</p>
-<p class="item">• Powtórzony kupon: kupon z tymi samymi typami zagrany ponownie w ciągu 3 minut od wcześniejszego kuponu, który dostał punkty, nie dostaje punktów; liczy się tylko w coinach.</p>
-<p class="item">• Punkty zaokrągla się do dwóch miejsc po przecinku. Punkty kuponu zalicza się do miesiąca, w którym kupon został zagrany. Suma punktów z miesiąca może być ujemna. Jeśli kupon zostanie rozliczony po zakończeniu miesiąca, jego wygrana lub zwrot w coinach także wlicza się do salda na koniec miesiąca, w którym kupon zagrano; nie jest dodawana do budżetu 50 000 ₵ nowego miesiąca. Kupon nierozliczony do 8. dnia następnego miesiąca nie jest uwzględniany przy miesięcznej nagrodzie w postaci pakietu.</p>
-<p class="item">• Kupony zagrane przed 1 grudnia 2026 zachowują punkty policzone według zasady obowiązującej w chwili gry.</p>
+<p class="item">Wygrany kupon: w pojedynczym kursie kurs × mnożnik punktów. W kuponie łączonym (dwa lub więcej meczów) kurs łączny × mnożnik; kurs łączny to iloczyn kursów, a powyżej 100 liczy się jako 100. Przykład (mnożnik 1,47): pojedynczy kurs 2,40 daje 3,53 punktu; kupon łączony 2,29 i 1,48 (kurs łączny 3,39) daje 4,98 punktu.</p>
+<p class="item">Przegrany kupon: w pojedynczym kursie odejmuje się (kurs × 1,47) ÷ (kurs − 1). W kuponie łączonym odejmuje się kurs łączny − liczba meczów, nie mniej jednak niż (kurs łączny × 1,47) ÷ (kurs łączny − 1); powyżej 100 kurs łączny liczy się jako 100. Przykłady: pojedynczy 1,50: +2,21 lub −4,42; pojedynczy 3,00: +4,41 lub −2,21; kupon z 7 meczów o kursie łącznym 21,24: +31,22 lub −14,24; kupon z 5 meczów o kursie łącznym powyżej 100: +147 lub −95 punktów.</p>
+<p class="item">Mnożnik punktów i okres startowy: mnożnik wynosi 1,47. Pierwsze 30 dni kalendarzowych każdego konta to okres startowy: 1. dnia mnożnik wynosi 1,47 i rośnie o 0,02 dziennie (30. dnia 2,05); od 31. dnia wynosi 1,47. Okres zaczyna się w dniu założenia konta; dla kont założonych przed 1 grudnia 2026 – 1 grudnia 2026. Kupon otrzymuje mnożnik dnia, w którym został zagrany (czas turecki). Mnożnik okresu startowego dotyczy tylko wygranych punktów; utracone punkty zawsze liczone są z 1,47. Dni płyną niezależnie od gry. Okres startowy obowiązuje wszystkich tak samo, bez względu na członkostwo.</p>
+<p class="item">Tygodniowe punkty dodatkowe: w każdym pełnym tygodniu okresu startowego (dni 1–7, 8–14, 15–21 i 22–28), jeśli w każdym z siedmiu dni tygodnia punkty kuponów zagranych i rozliczonych tego dnia, obliczone z mnożnikiem okresu startowego, są wyższe niż punkty tych samych kuponów obliczone z 1,47 (dzienna różnica jest dodatnia), jedna trzecia sumy dziennych różnic z tego tygodnia jest dodawana jako punkty dodatkowe. Dzień bez zagranych kuponów lub z zerową dzienną różnicą wyklucza ten tydzień z punktów dodatkowych. Punkty dodatkowe są zapisywane, gdy wszystkie kupony tygodnia zostaną rozliczone, w miesiącu, do którego należy ostatni dzień tygodnia (czas turecki). Dni 29 i 30 nie liczą się do punktów dodatkowych.</p>
+<p class="item">Kwota kuponu: pełne punkty wymagają kwoty co najmniej 500 ₵ (1% miesięcznego budżetu). Przy niższej kwocie punkty maleją proporcjonalnie do kwoty (kupon za 250 ₵ dostaje połowę punktów). Kwota powyżej 500 ₵ nie daje dodatkowych punktów. Ta zasada dotyczy także punktów ujemnych przegranego kuponu.</p>
+<p class="item">Kurs używany do punktów: punkty oblicza się według kursu pokazanego w aplikacji w chwili zagrania kuponu, czyli kursu, po którym kupon został zagrany; późniejsze zmiany kursu meczu nie zmieniają punktów kuponu.</p>
+<p class="item">Odwołany mecz i zwrot: odwołany mecz na kuponie łączonym usuwa się z obliczeń, a punkty liczy się z pozostałych meczów. Kupon ze zwrotem i kupon jeszcze nierozliczony dostają 0 punktów.</p>
+<p class="item">Powtórzony kupon: kupon z tymi samymi typami zagrany ponownie w ciągu 3 minut od wcześniejszego kuponu, który dostał punkty, nie dostaje punktów; liczy się tylko w coinach.</p>
+<p class="item">Punkty zaokrągla się do dwóch miejsc po przecinku. Punkty kuponu zalicza się do miesiąca, w którym kupon został zagrany. Suma punktów z miesiąca może być ujemna. Jeśli kupon zostanie rozliczony po zakończeniu miesiąca, jego wygrana lub zwrot w coinach także wlicza się do salda na koniec miesiąca, w którym kupon zagrano; nie jest dodawana do budżetu 50 000 ₵ nowego miesiąca. Kupon nierozliczony do 8. dnia następnego miesiąca nie jest uwzględniany przy miesięcznej nagrodzie w postaci pakietu.</p>
+<p class="item">Kupony zagrane przed 1 grudnia 2026 zachowują punkty policzone według zasady obowiązującej w chwili gry.</p>
 <p>Ranking miesięczny opiera się na sumie punktów z danego miesiąca i jest zerowany pierwszego dnia każdego miesiąca (czas turecki). Ranking jest jeden dla wszystkich użytkowników; nie ma osobnych rankingów według krajów.</p>
 <p>Przy równej liczbie punktów wyżej jest ten, kto ma wyższy odsetek wygranych w danym miesiącu (udział wygranych kuponów wśród kuponów rozliczonych w tym miesiącu); jeśli i on jest równy, ten, kto jest pierwszy w kolejności nazw użytkowników.</p>
 <p>Żadna operacja związana z nagrodami nie dotyka punktów rankingowych: otrzymanie nagrody nie zmienia punktów w rankingu ani dawnych tabel.</p>
-<p>Podstawowe informacje rankingu i własne dane użytkownika dotyczące rywalizacji są widoczne w każdym rodzaju członkostwa. Dostęp do szczegółowej historii kuponów innych użytkowników, ich oczekujących kuponów otwartych do udostępniania i funkcji analizy kuponów może się różnić w zależności od pakietu. Te różnice w dostępie nie zmieniają sposobu liczenia punktów, zasad rankingu ani warunków uzyskania prawa do nagrody.</p>
-<h2>3. Warunki udziału w nagrodach</h2>
+<p>Podstawowe informacje rankingu i własne dane użytkownika dotyczące rywalizacji są widoczne w każdym rodzaju członkostwa. Dostęp do szczegółowej historii kuponów innych użytkowników, ich oczekujących kuponów otwartych do udostępniania i funkcji analizy kuponów może się różnić w zależności od pakietu. Te różnice w dostępie nie zmieniają sposobu liczenia punktów, zasad rankingu ani warunków uzyskania prawa do nagrody.</p></section>
+<section id="b3"><h2>3. Warunki udziału w nagrodach</h2>
 <p>Aby wziąć udział w nagrodach danego miesiąca, na koniec tego miesiąca muszą być spełnione wszystkie poniższe warunki:</p>
-<p class="item">• Konto musi mieć co najmniej 30 dni. Użytkownik, którego konto na koniec miesiąca nie ma jeszcze 30 dni, nie traci jednak z tego powodu nagrody ani punktów: jeśli spełnił pozostałe warunki miesiąca, wygrywa miesięczną nagrodę w pakiecie (sekcja 4), a czas PRO zaczyna się 31. dnia konta; punkty miesiąca są wstrzymane i automatycznie dodawane do punktów do wykorzystania (sekcja 5) 31. dnia konta. Przykład: dla konta założonego 5 grudnia, które spełniło pozostałe warunki grudnia, punkty z grudnia zostaną dodane 4 stycznia; jeśli było w pierwszej 20 grudnia, czas PRO też zacznie się 4 stycznia.</p>
-<p class="item">• W tym miesiącu kupony muszą być zagrane w co najmniej 14 różnych dniach. Nagradzany jest proces decyzyjny trwający przez cały miesiąc, a nie krótki zryw.</p>
-<p class="item">• Muszą być przestrzegane Umowa użytkownika i ten regulamin. Punkty i pozycje uzyskane przez wiele kont, automatyzację, udostępnianie konta lub oszustwo są nieważne. Każdy wniosek o nagrodę jest sprawdzany przed zatwierdzeniem; wniosek bez naruszeń jest zatwierdzany, wniosek z naruszeniem jest odrzucany, a odpowiednie punkty unieważniane.</p>
-<p>Konta, które nie otrzymują nagród: konta pracownicze, testowe i kontrolne WinwayStats. Mogą pojawiać się w rankingu, ale nie otrzymują nagród. Użytkownicy programu partnerskiego mogą otrzymywać nagrody na tych samych zasadach co pozostali.</p>
-<h2>4. Miesięczna nagroda pakietowa (czas PRO)</h2>
+<p class="item">Konto musi mieć co najmniej 30 dni. Użytkownik, którego konto na koniec miesiąca nie ma jeszcze 30 dni, nie traci jednak z tego powodu nagrody ani punktów: jeśli spełnił pozostałe warunki miesiąca, wygrywa miesięczną nagrodę w pakiecie (sekcja 4), a czas PRO zaczyna się 31. dnia konta; punkty miesiąca są wstrzymane i automatycznie dodawane do punktów do wykorzystania (sekcja 5) 31. dnia konta. Przykład: dla konta założonego 5 grudnia, które spełniło pozostałe warunki grudnia, punkty z grudnia zostaną dodane 4 stycznia; jeśli było w pierwszej 20 grudnia, czas PRO też zacznie się 4 stycznia.</p>
+<p class="item">W tym miesiącu kupony muszą być zagrane w co najmniej 14 różnych dniach. Nagradzany jest proces decyzyjny trwający przez cały miesiąc, a nie krótki zryw.</p>
+<p class="item">Muszą być przestrzegane Umowa użytkownika i ten regulamin. Punkty i pozycje uzyskane przez wiele kont, automatyzację, udostępnianie konta lub oszustwo są nieważne. Każdy wniosek o nagrodę jest sprawdzany przed zatwierdzeniem; wniosek bez naruszeń jest zatwierdzany, wniosek z naruszeniem jest odrzucany, a odpowiednie punkty unieważniane.</p>
+<p>Konta, które nie otrzymują nagród: konta pracownicze, testowe i kontrolne WinwayStats. Mogą pojawiać się w rankingu, ale nie otrzymują nagród. Użytkownicy programu partnerskiego mogą otrzymywać nagrody na tych samych zasadach co pozostali.</p></section>
+<section id="b4"><h2>4. Miesięczna nagroda pakietowa (czas PRO)</h2>
 <p>Co miesiąc spośród użytkowników spełniających warunki z sekcji 3, których saldo na koniec miesiąca przekracza 50 000 ₵, ci, którzy zajęli pierwsze 20 miejsc według punktów i zdobyli w tym miesiącu co najmniej 120 punktów, otrzymują dostęp do pakietu Winway Plus w aplikacji. Są to nagrody promocyjne, odrębne od nagród rzeczowych.</p>
-<p class="item">• Miejsca 1–13: 1 miesiąc PRO</p>
-<p class="item">• Miejsca 14–20: 15 dni PRO</p>
+<p class="item">Miejsca 1–13: 1 miesiąc PRO</p>
+<p class="item">Miejsca 14–20: 15 dni PRO</p>
 <p>U użytkownika z aktywnym pakietem wygrany czas zaczyna się po zakończeniu obecnego pakietu. Pakiet-nagroda jest bezpłatny; nie można go zamienić na gotówkę, monety ani inną nagrodę, nie można go przekazać i nie podlega zwrotowi ani odstąpieniu.</p>
 <p>Przez czas nagrody w postaci pakietu dostęp PRO jest otwarty; po jego zakończeniu obowiązuje dostęp FREE. Koniec okresu nie zmienia już zdobytych punktów, rankingu ani praw do nagród.</p>
 <p>Pakiet-nagroda jest przyznawany na konto automatycznie po rozliczeniu wszystkich kuponów danego miesiąca, najpóźniej 8. dnia następnego miesiąca.</p>
-<p>Pakiet-nagroda obowiązuje we wszystkich krajach i jest niezależny od nagród rzeczowych; w tym samym miesiącu można wygrać zarówno pakiet, jak i nagrodę rzeczową.</p>
-<h2>5. Punkty do wykorzystania</h2>
+<p>Pakiet-nagroda obowiązuje we wszystkich krajach i jest niezależny od nagród rzeczowych; w tym samym miesiącu można wygrać zarówno pakiet, jak i nagrodę rzeczową.</p></section>
+<section id="b5"><h2>5. Punkty do wykorzystania</h2>
 <p>Oprócz punktów rankingowych każdy użytkownik ma saldo punktów do wykorzystania. Saldo to służy wyłącznie do wnioskowania o nagrody w Okresie Nagród (sekcja 6); nie wpływa na ranking.</p>
 <p>Punkty miesiąca są dodawane do punktów do wykorzystania na koniec miesiąca, jeśli spełniono warunki z sekcji 3, saldo na koniec miesiąca wynosi co najmniej 35 000 ₵ i w miesiącu zdobyto co najmniej 150 punktów. Punkty miesiąca, który tego nie spełnia, zostają w rankingu, nie są dodawane ani przenoszone. Wyjątkiem jest wiek konta: jeśli na koniec miesiąca konto nie ma jeszcze 30 dni, punkty nie przepadają i są dodawane, gdy konto skończy 30 dni (sekcja 3).</p>
 <p>Punkty do wykorzystania maleją w miarę ich użycia we wnioskach o nagrody. Niewykorzystane punkty wygasają z końcem ostatniego Okresu Nagród sezonu, w którym zostały zdobyte (31 lipca); nie przechodzą na nowy sezon.</p>
 <p>Od sezonu 2027/28 moment, w którym punkty do wykorzystania mogą być użyte, określają dwa poziomy:</p>
-<p class="item">• A (Natychmiast): saldo na koniec miesiąca co najmniej 50 000 ₵, co najmniej 200 punktów w miesiącu i miejsce w pierwszej 20 rankingu miesięcznego → Okres Nagród bezpośrednio następnego miesiąca (przykład: punkty z września → październik).</p>
-<p class="item">• B (Kumulacja): saldo na koniec miesiąca co najmniej 35 000 ₵, co najmniej 150 punktów w miesiącu, niezależnie od miejsca → nie następny, lecz kolejny po nim Okres Nagród (przykład: punkty z września → listopad).</p>
+<p class="item">A (Natychmiast): saldo na koniec miesiąca co najmniej 50 000 ₵, co najmniej 200 punktów w miesiącu i miejsce w pierwszej 20 rankingu miesięcznego → Okres Nagród bezpośrednio następnego miesiąca (przykład: punkty z września → październik).</p>
+<p class="item">B (Kumulacja): saldo na koniec miesiąca co najmniej 35 000 ₵, co najmniej 150 punktów w miesiącu, niezależnie od miejsca → nie następny, lecz kolejny po nim Okres Nagród (przykład: punkty z września → listopad).</p>
 <p>Poziom A nagradza sukces zarówno w rankingu, jak i w utrzymaniu salda w tym samym miesiącu; poziom B nagradza trwały, regularny sukces i cierpliwość.</p>
-<p>Zasada przejściowa sezonu 2026/27: ponieważ w tym sezonie są dwa Okresy Nagród, rozróżnienie A/B nie jest stosowane; punkty z każdego miesiąca spełniającego warunek można wykorzystać w najbliższym Okresie Nagród. Punkty z grudnia 2026 – marca 2027 wykorzystuje się w okresie kwietnia 2027, punkty z kwietnia – czerwca 2027 w okresie lipca 2027. Punkty zgromadzone w październiku i listopadzie 2026 według obowiązującej wówczas zasady (saldo co najmniej 40 000 ₵ i co najmniej 100 punktów) liczą się jako punkty do wykorzystania i można je użyć w okresie kwietnia 2027; nikomu nie odbiera się zdobytych punktów z mocą wsteczną. Rozróżnienie poziomów zaczyna się od punktów z września 2027.</p>
-<h2>6. Okres Nagród i nagrody rzeczowe</h2>
+<p>Zasada przejściowa sezonu 2026/27: ponieważ w tym sezonie są dwa Okresy Nagród, rozróżnienie A/B nie jest stosowane; punkty z każdego miesiąca spełniającego warunek można wykorzystać w najbliższym Okresie Nagród. Punkty z grudnia 2026 – marca 2027 wykorzystuje się w okresie kwietnia 2027, punkty z kwietnia – czerwca 2027 w okresie lipca 2027. Punkty zgromadzone w październiku i listopadzie 2026 według obowiązującej wówczas zasady (saldo co najmniej 40 000 ₵ i co najmniej 100 punktów) liczą się jako punkty do wykorzystania i można je użyć w okresie kwietnia 2027; nikomu nie odbiera się zdobytych punktów z mocą wsteczną. Rozróżnienie poziomów zaczyna się od punktów z września 2027.</p></section>
+<section id="b6"><h2>6. Okres Nagród i nagrody rzeczowe</h2>
 <p>Okres Nagród to czas, w którym można wnioskować o nagrody za punkty do wykorzystania. Nagrodami są bony podarunkowe, produkty i inne nagrody ogłoszone na liście nagród WinwayStats. Jako nagroda nie są wydawane pieniądze; WinwayStats nie zamienia nagrody na gotówkę, monety ani punkty i nie wypłaca pieniędzy zamiast nagrody. Dalsze wykorzystanie dostarczonej nagrody należy do użytkownika.</p>
 <p>Kalendarz sezonu 2026/27:</p>
-<p class="item">• 1. Okres Nagród: wnioski 1–15 kwietnia 2027, dostawa 16–30 kwietnia 2027.</p>
-<p class="item">• 2. Okres Nagród: wnioski 1–15 lipca 2027, dostawa 16–30 lipca 2027.</p>
+<p class="item">1. Okres Nagród: wnioski 1–15 kwietnia 2027, dostawa 16–30 kwietnia 2027.</p>
+<p class="item">2. Okres Nagród: wnioski 1–15 lipca 2027, dostawa 16–30 lipca 2027.</p>
 <p>Od sezonu 2027/28 Okres Nagród otwiera się co miesiąc; pierwszy to październik 2027 (za punkty z września 2027). Dni okresu miesięcznego są ogłaszane przed rozpoczęciem sezonu.</p>
 <p>Lista nagród i wartość w punktach: lista nagród każdego Okresu oraz wartość nagród w punktach są ogłaszane w aplikacji i na winwaystats.com co najmniej 20 dni przed rozpoczęciem okresu składania wniosków. Wartość nagród w punktach jest ogłaszana razem z listą nagród.</p>
 <p>Kolejność wniosków i zapasy: przez pierwsze 5 dni okresu składania wniosków mogą je składać tylko 20 użytkownicy z największą liczbą punktów do wykorzystania; od 6. dnia wszyscy spełniający warunki. Dla przejrzystości tych 20 użytkowników jest pokazywanych w aplikacji z nazwą użytkownika przed rozpoczęciem okresu składania wniosków. Tych 20 użytkowników ustala się według punktów do wykorzystania o 00:00 (czasu tureckiego) pierwszego dnia okresu składania wniosków. Zapas każdej nagrody jest ograniczony. Użytkownik może wnioskować o tę samą nagrodę raz w okresie; o różne nagrody w granicach swoich punktów do wykorzystania. Jeśli nagroda się wyczerpie, za zgodą użytkownika wydawany jest bon podarunkowy o tej samej wartości w punktach; w razie odmowy punkty są zwracane.</p>
@@ -102,28 +115,33 @@
 <p>Dostawa: nagrody są wysyłane przez WinwayStats w okresie dostawy kurierem, a bony podarunkowe e-mailem. Jeśli nagrody nie uda się dostarczyć, do końca okresu podejmowana jest druga próba; jeśli i ona się nie powiedzie, punkty są zwracane. Koszty wysyłki i dostawy nie są pobierane od użytkownika.</p>
 <p>Dane wymagane do dostawy: od użytkownika, który wnioskuje o nagrodę rzeczową lub doświadczenie, w chwili złożenia wniosku i tylko do dostawy (usuwane, jeśli wniosek zostanie odrzucony lub anulowany): imię i nazwisko, adres dostawy, telefon, oświadczenie o pełnoletności; turecki numer identyfikacyjny; zależnie od nagrody drużyna, mecz i preferowany termin, rozmiar; przy biletach, wyjazdach i doświadczeniach dla dwojga imię i nazwisko, turecki numer identyfikacyjny, data urodzenia i telefon uczestników oraz oświadczenia o karcie Passolig i paszporcie (dane drugiej osoby są zbierane na podstawie oświadczenia wnioskującego, że udostępnia je za jej zgodą). Dane te nie są wykorzystywane do niczego poza dostawą i obowiązkami prawnymi; okres przechowywania podano w Polityce prywatności. Jeśli użytkownik nie poda danych, wniosek jest anulowany, a punkty zwracane.</p>
 <p>Podatki i obowiązki prawne: podatki i podobne obowiązki prawne związane z nagrodami wypełnia WinwayStats; od użytkownika nie pobiera się żadnych opłat pod żadnym tytułem.</p>
-<p>Nagroda jest dostarczana właścicielowi konta, które złożyło wniosek; prawa do wniosku nie można przenieść na inne konto, a WinwayStats nie zamienia nagrody na gotówkę ani inną nagrodę.</p>
-<h2>7. Zmiany regulaminu i ogłoszenia</h2>
+<p>Nagroda jest dostarczana właścicielowi konta, które złożyło wniosek; prawa do wniosku nie można przenieść na inne konto, a WinwayStats nie zamienia nagrody na gotówkę ani inną nagrodę.</p></section>
+<section id="b7"><h2>7. Zmiany regulaminu i ogłoszenia</h2>
 <p>Regulamin obowiązuje dla miesięcy po dacie publikacji; zasady rozpoczętego już miesiąca nie są zmieniane w jego trakcie. Nagrody za listopad 2026 i wcześniejsze miesiące są przyznawane według zasad obowiązujących w tych miesiącach.</p>
 <p>Zmiany regulaminu są ogłaszane w aplikacji i na winwaystats.com przed wejściem w życie; dla listy nagród i wartości w punktach obowiązuje termin z sekcji 6.</p>
 <p>Udział w rywalizacji jest bezpłatny i dobrowolny. Aby pojawić się w rankingu i zdobywać nagrody, regulamin należy zaakceptować w aplikacji na końcu strony Regulamin rywalizacji i nagród; data akceptacji jest zapisywana. Użytkownik, który nie zaakceptuje regulaminu, od 1 grudnia 2026 r. nie pojawia się w miesięcznym rankingu i nie może zdobywać nagród; nadal korzysta z pozostałych części aplikacji i może zaakceptować regulamin w każdej chwili. Po aktualizacji regulaminu akceptacja jest wymagana ponownie.</p>
-<p>Wiążący jest tekst turecki; tłumaczenia na inne języki mają charakter informacyjny.</p>
-<h2>8. Skrót kalendarza (sezon 2026/27)</h2>
-<p class="item">• 1 grudnia 2026: nowy regulamin obowiązuje; nagrody za listopad według poprzednich zasad.</p>
-<p class="item">• Najpóźniej 12 marca 2027: ogłoszenie listy nagród i wartości w punktach 1. Okresu Nagród.</p>
-<p class="item">• 1–15 kwietnia 2027: wnioski 1. Okresu Nagród (pierwsze 5 dni: 20 użytkowników z największą liczbą punktów do wykorzystania); dostawa 16–30 kwietnia.</p>
-<p class="item">• Najpóźniej 11 czerwca 2027: ogłoszenie listy nagród 2. Okresu Nagród.</p>
-<p class="item">• 1–15 lipca 2027: wnioski 2. Okresu Nagród; dostawa 16–30 lipca.</p>
-<p class="item">• 31 lipca 2027: wygasają punkty do wykorzystania z sezonu.</p>
-<p class="item">• Wrzesień 2027: nowy sezon; startują poziomy A / B, pierwszy miesięczny Okres Nagród w październiku 2027.</p>
+<p>Wiążący jest tekst turecki; tłumaczenia na inne języki mają charakter informacyjny.</p></section>
+<section id="b8"><h2>8. Skrót kalendarza (sezon 2026/27)</h2>
+<p class="item">1 grudnia 2026: nowy regulamin obowiązuje; nagrody za listopad według poprzednich zasad.</p>
+<p class="item">Najpóźniej 12 marca 2027: ogłoszenie listy nagród i wartości w punktach 1. Okresu Nagród.</p>
+<p class="item">1–15 kwietnia 2027: wnioski 1. Okresu Nagród (pierwsze 5 dni: 20 użytkowników z największą liczbą punktów do wykorzystania); dostawa 16–30 kwietnia.</p>
+<p class="item">Najpóźniej 11 czerwca 2027: ogłoszenie listy nagród 2. Okresu Nagród.</p>
+<p class="item">1–15 lipca 2027: wnioski 2. Okresu Nagród; dostawa 16–30 lipca.</p>
+<p class="item">31 lipca 2027: wygasają punkty do wykorzystania z sezonu.</p>
+<p class="item">Wrzesień 2027: nowy sezon; startują poziomy A / B, pierwszy miesięczny Okres Nagród w październiku 2027.</p></section>
 </article>
-</div></main>
-<footer class="site"><div class="wrap">
-  <nav><a href="/pl/gizlilik">Polityka prywatności</a><a href="/pl/kullanici-sozlesmesi">Regulamin</a><a href="/pl/kvkk">Klauzula informacyjna KVKK</a><a href="/pl/hakkimizda">O nas</a><a href="/pl/on-bilgilendirme">Formularz informacji przedumownych</a><a href="/pl/mesafeli-satis">Umowa sprzedaży na odległość</a><a href="/pl/yarisma-kurallari">Regulamin rywalizacji i nagród</a><a href="#" data-cerez="ayar">Ustawienia cookie</a><a href="mailto:info@winway.com.tr">Kontakt: info@winway.com.tr</a></nav>
-  <div>© 2026 Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi · MERSİS 0813151660800001 · KEP winway@hs01.kep.tr</div>
-</div></footer>
+</div>
+</main>
+<footer class="foot">
+  <div class="foot-brand"><b>WinwayStats</b><span>Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</span><span>MERSİS 0813151660800001</span><span>KEP winway@hs01.kep.tr</span><span>© 2026 · 18+ · Bez prawdziwych pieniędzy</span></div>
+  <nav aria-label="Konto i treści"><h3>Konto i treści</h3><a href="/pl/yazilar">Artykuły</a><a href="/pl/verilerim">Moje dane</a><a href="/pl/hesap-silme">Usuń konto</a><a href="mailto:info@winway.com.tr">Kontakt</a></nav>
+  <nav aria-label="Firma"><h3>Firma</h3><a href="/pl/hakkimizda">O nas</a><a href="/pl/yarisma-kurallari">Regulamin rywalizacji i nagród</a><a href="/pl/mesafeli-satis">Umowa sprzedaży na odległość</a><a href="/pl/on-bilgilendirme">Formularz informacji przedumownych</a></nav>
+  <nav aria-label="Dokumenty prawne"><h3>Dokumenty prawne</h3><a href="/pl/gizlilik">Polityka prywatności</a><a href="/pl/kvkk">Klauzula informacyjna KVKK</a><a href="/pl/kullanici-sozlesmesi">Regulamin</a><a href="#" data-cerez="ayar">Ustawienia cookie</a></nav>
+</footer>
+<link rel="stylesheet" href="/cerez.css?v=844dd70211">
 <div id="cerez-bant" class="cerez" role="region" aria-label="Ustawienia cookie" hidden><div class="wrap"><p>Używamy plików cookie do mierzenia skuteczności naszych reklam. Jeśli nie zaakceptujesz, te pliki cookie nie zostaną załadowane. <a href="/pl/gizlilik">Polityka prywatności</a></p><div class="cerez-btns"><button type="button" class="secondary" data-cerez="red">Odrzucam</button><button type="button" class="secondary" data-cerez="kabul">Akceptuję</button></div></div></div>
 <script src="/cerez.js?v=80df89eff5" data-pixel="1210208118245576" defer></script>
+<script src="/site.js?v=2fccc3d2f5" defer></script>
 
 </body>
 </html>

@@ -5,10 +5,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Cyg1qhKVyS1XvSyd+hQMhN5/E6YljDWuiMbT4Kj6vO4=' 'sha256-6A2muvF1fFrZ+NozWw/BcLaEWhQTzESJNhwwgW1q70w=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://gvpyzzcbcvlwrqhcnrqf.supabase.co; connect-src 'self' https://gvpyzzcbcvlwrqhcnrqf.supabase.co wss://gvpyzzcbcvlwrqhcnrqf.supabase.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>if(top!==self){document.documentElement.style.display='none';top.location=self.location.href;}</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mis datos · WinwayStats</title>
 <meta name="description" content="WinwayStats: pronósticos de fútbol sin dinero real y conciencia del comportamiento.">
-<meta name="theme-color" content="#1d211d">
+<meta name="theme-color" content="#0b110c">
 <meta name="facebook-domain-verification" content="mmcepxg8l0q2dr0wh0cwvobyrvut7m">
 <link rel="icon" href="/favicon.png">
 <link rel="canonical" href="https://winwaystats.com/es/verilerim">
@@ -30,18 +30,30 @@
 <meta property="og:image" content="https://winwaystats.com/icon.png">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/style.css">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/Montserrat.woff2" crossorigin>
+<link rel="stylesheet" href="/ortak.css?v=646709d2c9">
+<link rel="stylesheet" href="/sayfa.css?v=b2657ca6cf">
 </head>
-<body>
-<header class="site"><div class="wrap">
-  <a class="brand" href="/es"><img src="/icon.png" alt="" width="32" height="32">WinwayStats</a>
-  <nav class="main"><a href="/es">Inicio</a><a href="/es/yazilar">Artículos</a><a href="/es/verilerim" aria-current="page">Mis datos</a><a href="/es/hesap-silme">Eliminar cuenta</a></nav>
-  <div class="langs"><a href="/verilerim" hreflang="tr">TR</a><a href="/en/verilerim" hreflang="en">EN</a><a href="/de/verilerim" hreflang="de">DE</a><a href="/ru/verilerim" hreflang="ru">RU</a><a href="/es/verilerim" hreflang="es" aria-current="true">ES</a><a href="/fr/verilerim" hreflang="fr">FR</a><a href="/pt/verilerim" hreflang="pt">PT</a><a href="/it/verilerim" hreflang="it">IT</a><a href="/pl/verilerim" hreflang="pl">PL</a></div>
-</div></header>
-<main><div class="wrap">
-<h1>Mis datos</h1>
-<p class="muted">Aquí puedes ver y descargar la información de tu cuenta. Para pronosticar, usa la aplicación.</p>
-<div id="login" hidden>
+<body class="ic">
+<div class="spot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a class="brand" href="/es"><img src="/img/simge.png" alt="" width="34" height="34"><span>Winway<b>Stats</b></span></a>
+  <nav class="links"><a href="/es">Inicio</a><a href="/es/yazilar">Artículos</a><a href="/es/verilerim" aria-current="page">Mis datos</a><a href="/es/hesap-silme">Eliminar cuenta</a></nav>
+  <div class="nav-right">
+    <a class="btn btn-sm magnet" href="/es#indir"><span class="uzun">Descargar gratis</span><span class="kisa">Descargar</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menú" data-open="Menú" data-close="Cerrar menú"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden><div class="menu-in">
+  <div class="menu-main"><a href="/es/yazilar"><b>Artículos</b></a><a href="/es/verilerim"><b>Mis datos</b></a><a href="/es/hesap-silme"><b>Eliminar cuenta</b></a><a href="mailto:info@winway.com.tr"><b>Contacto</b><span>info@winway.com.tr</span></a></div>
+  <div class="menu-cols"><div><h3>Cuenta y contenido</h3><a href="/es">Inicio</a><a href="/es/yazilar">Artículos</a><a href="/es/verilerim" aria-current="page">Mis datos</a><a href="/es/hesap-silme">Eliminar cuenta</a></div><div><h3>Empresa y legal</h3><a href="/es/hakkimizda">Quiénes somos</a><a href="/es/yarisma-kurallari">Reglas del concurso y premios</a><a href="/es/gizlilik">Política de privacidad</a><a href="/es/kvkk">Aviso KVKK</a><a href="/es/kullanici-sozlesmesi">Acuerdo de usuario</a></div></div>
+  <div class="menu-lang"><a href="/verilerim" hreflang="tr">TR</a><a href="/en/verilerim" hreflang="en">EN</a><a href="/de/verilerim" hreflang="de">DE</a><a href="/ru/verilerim" hreflang="ru">RU</a><a href="/es/verilerim" hreflang="es" class="on" aria-current="true">ES</a><a href="/fr/verilerim" hreflang="fr">FR</a><a href="/pt/verilerim" hreflang="pt">PT</a><a href="/it/verilerim" hreflang="it">IT</a><a href="/pl/verilerim" hreflang="pl">PL</a></div>
+</div></div>
+<main id="top">
+<section class="sh"><svg class="sh-pitch" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><line x1="600" y1="0" x2="600" y2="420"/><circle cx="600" cy="210" r="120"/><rect x="-10" y="60" width="200" height="300"/><rect x="1010" y="60" width="200" height="300"/><path d="M190 140 A86 86 0 0 1 190 280"/><path d="M1010 140 A86 86 0 0 0 1010 280"/></g></svg><div class="sw"><h1>Mis datos</h1><p class="sh-lead">Aquí puedes ver y descargar la información de tu cuenta. Para pronosticar, usa la aplicación.</p></div></section>
+<div class="sw">
+<div class="login-row"><div id="login" class="box login" hidden>
 <p class="muted">Inicia sesión con tu cuenta de la aplicación.</p>
 <form id="login-form">
   <label>Correo electrónico<input id="email" type="email" autocomplete="email" required></label>
@@ -50,7 +62,7 @@
   <button id="login-btn" type="submit">Iniciar sesión</button>
   <div id="login-msg" class="msg" aria-live="polite"></div>
 </form>
-</div>
+</div><img class="login-shot" src="/img/verilerim.webp" alt="" loading="lazy"></div>
 <div id="account" hidden>
   <div class="account-bar"><b id="who"></b><button id="signout" class="secondary small" type="button">Cerrar sesión</button></div>
   <div id="d-deletion" class="notice" hidden><span id="d-deletion-text"></span> <button id="d-cancel" class="secondary" type="button">Cancelar la solicitud de eliminación</button></div>
@@ -69,11 +81,15 @@
     <div class="actions"><button id="d-more" class="secondary" type="button" hidden>Mostrar más (20 cupones)</button><button id="d-download" type="button">Descargar mis datos (JSON)</button></div>
   </div>
 </div>
-</div></main>
-<footer class="site"><div class="wrap">
-  <nav><a href="/es/gizlilik">Política de privacidad</a><a href="/es/kullanici-sozlesmesi">Acuerdo de usuario</a><a href="/es/kvkk">Aviso KVKK</a><a href="/es/hakkimizda">Quiénes somos</a><a href="/es/on-bilgilendirme">Información previa</a><a href="/es/mesafeli-satis">Contrato de venta a distancia</a><a href="/es/yarisma-kurallari">Reglas del concurso y premios</a><a href="mailto:info@winway.com.tr">Contacto: info@winway.com.tr</a></nav>
-  <div>© 2026 Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi · MERSİS 0813151660800001 · KEP winway@hs01.kep.tr</div>
-</div></footer>
+</div>
+</main>
+<footer class="foot">
+  <div class="foot-brand"><b>WinwayStats</b><span>Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</span><span>MERSİS 0813151660800001</span><span>KEP winway@hs01.kep.tr</span><span>© 2026 · 18+ · Sin dinero real</span></div>
+  <nav aria-label="Cuenta y contenido"><h3>Cuenta y contenido</h3><a href="/es/yazilar">Artículos</a><a href="/es/verilerim">Mis datos</a><a href="/es/hesap-silme">Eliminar cuenta</a><a href="mailto:info@winway.com.tr">Contacto</a></nav>
+  <nav aria-label="Empresa"><h3>Empresa</h3><a href="/es/hakkimizda">Quiénes somos</a><a href="/es/yarisma-kurallari">Reglas del concurso y premios</a><a href="/es/mesafeli-satis">Contrato de venta a distancia</a><a href="/es/on-bilgilendirme">Información previa</a></nav>
+  <nav aria-label="Legal"><h3>Legal</h3><a href="/es/gizlilik">Política de privacidad</a><a href="/es/kvkk">Aviso KVKK</a><a href="/es/kullanici-sozlesmesi">Acuerdo de usuario</a></nav>
+</footer>
+<script src="/site.js?v=2fccc3d2f5" defer></script>
 <script>window.WW = {"url":"https://gvpyzzcbcvlwrqhcnrqf.supabase.co","key":"sb_publishable_IoXxY_9W4YiY8y_cW0Ztng_InPR04BO","siteKey":"0x4AAAAAAFQSM-0eSAvDTe0g","lang":"es","page":"verilerim","s":{"login":{"email":"Correo electrónico","password":"Contraseña","signIn":"Iniciar sesión","signOut":"Cerrar sesión","intro":"Inicia sesión con tu cuenta de la aplicación.","invalid":"Correo o contraseña incorrectos.","notConfirmed":"Tu correo aún no está verificado. Inicia sesión en la aplicación para verificarlo.","captcha":"La verificación anti-bots no se completó. Espera un momento e inténtalo de nuevo.","generic":"Algo salió mal. Inténtalo de nuevo."},"myData":{"title":"Mis datos","intro":"Aquí puedes ver y descargar la información de tu cuenta. Para pronosticar, usa la aplicación.","username":"Nombre de usuario","balance":"Saldo actual","monthPoints":"Puntos este mes","coupons":"Boletos totales","won":"Ganados","lost":"Perdidos","void":"Anulados","pending":"Pendientes","recent":"Últimos boletos","cols":["Fecha","Partidos","Cuota total","Importe","Estado","Devuelto","Puntos"],"empty":"Aún no hay boletos.","download":"Descargar mis datos (JSON)","pendingDeletion":"Tu cuenta está en proceso de eliminación. Se eliminará definitivamente el {{date}}.","more":"Mostrar más (20 cupones)","shown":"Mostrando {{shown}} de {{total}} cupones","tapHint":"Haz clic en un cupón para ver sus detalles.","detailCols":["Partido","Pronóstico","Cuota","Resultado"],"statsTitle":"Mis estadísticas","resultsChart":"Resultados de los cupones","loading":"Cargando tus datos…","appNote":"Los mismos datos que en la página de inicio de la app. Los análisis de comportamiento se actualizan cada 12 horas.","cancelDeletion":"Cancelar la solicitud de eliminación","cancelled":"Tu solicitud de eliminación se ha cancelado."},"del":{"title":"Eliminar cuenta","intro":"Puedes eliminar tu cuenta de WinwayStats en la aplicación (Ajustes > Eliminar cuenta) o en esta página.","rules":["Tras la solicitud, la cuenta espera 30 días. Si inicias sesión en la aplicación durante ese tiempo, la solicitud se cancela.","Pasados 30 días, tu cuenta y tus datos personales (nombre, correo, teléfono, fecha de nacimiento, favoritos, seguimientos, votos en encuestas, comentarios, me gusta, etiquetas, denuncias, bloqueos) se eliminan definitivamente.","Los registros de boletos y monedas virtuales no se eliminan; se quita su vínculo con tu cuenta y solo se usan en estadísticas anónimas.","Si tienes una suscripción activa, eliminar la cuenta no la cancela; el cobro continúa a través de la tienda de aplicaciones. Cancélala en App Store o Google Play antes de eliminar la cuenta."],"confirm":"Quiero que se elimine mi cuenta.","button":"Enviar solicitud de eliminación","done":"Hemos recibido tu solicitud. Tu cuenta se eliminará el {{date}}. Si inicias sesión en la aplicación antes, la solicitud se cancela.","already":"Tu cuenta ya está en proceso de eliminación ({{date}})."},"status":{"won":"Ganado","lost":"Perdido","void":"Anulado","pending":"Pendiente"}}};</script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTurnstileLoad" async defer></script>
 <script src="/js/supabase.js?v=16aeff365b" defer></script>

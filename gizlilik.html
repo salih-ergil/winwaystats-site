@@ -5,10 +5,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Cyg1qhKVyS1XvSyd+hQMhN5/E6YljDWuiMbT4Kj6vO4=' https://challenges.cloudflare.com https://connect.facebook.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://gvpyzzcbcvlwrqhcnrqf.supabase.co https://www.facebook.com; connect-src 'self' https://gvpyzzcbcvlwrqhcnrqf.supabase.co wss://gvpyzzcbcvlwrqhcnrqf.supabase.co https://challenges.cloudflare.com https://connect.facebook.net https://www.facebook.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>if(top!==self){document.documentElement.style.display='none';top.location=self.location.href;}</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gizlilik Politikası · WinwayStats</title>
 <meta name="description" content="WinwayStats: gerçek para olmadan futbol tahmini ve davranış farkındalığı.">
-<meta name="theme-color" content="#1d211d">
+<meta name="theme-color" content="#0b110c">
 <meta name="facebook-domain-verification" content="mmcepxg8l0q2dr0wh0cwvobyrvut7m">
 <link rel="icon" href="/favicon.png">
 <link rel="canonical" href="https://winwaystats.com/gizlilik">
@@ -30,133 +30,151 @@
 <meta property="og:image" content="https://winwaystats.com/icon.png">
 <meta property="og:locale" content="tr_TR">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/style.css">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/Montserrat.woff2" crossorigin>
+<link rel="stylesheet" href="/ortak.css?v=646709d2c9">
+<link rel="stylesheet" href="/sayfa.css?v=b2657ca6cf">
 </head>
-<body>
-<header class="site"><div class="wrap">
-  <a class="brand" href="/"><img src="/icon.png" alt="" width="32" height="32">WinwayStats</a>
-  <nav class="main"><a href="/">Anasayfa</a><a href="/yazilar">Yazılar</a><a href="/verilerim">Verilerim</a><a href="/hesap-silme">Hesap Silme</a></nav>
-  <div class="langs"><a href="/gizlilik" hreflang="tr" aria-current="true">TR</a><a href="/en/gizlilik" hreflang="en">EN</a><a href="/de/gizlilik" hreflang="de">DE</a><a href="/ru/gizlilik" hreflang="ru">RU</a><a href="/es/gizlilik" hreflang="es">ES</a><a href="/fr/gizlilik" hreflang="fr">FR</a><a href="/pt/gizlilik" hreflang="pt">PT</a><a href="/it/gizlilik" hreflang="it">IT</a><a href="/pl/gizlilik" hreflang="pl">PL</a></div>
-</div></header>
-<main><div class="wrap">
+<body class="ic">
+<div class="spot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a class="brand" href="/"><img src="/img/simge.png" alt="" width="34" height="34"><span>Winway<b>Stats</b></span></a>
+  <nav class="links"><a href="/#nasil">Nasıl çalışır</a><a href="/yazilar">Yazılar</a><a href="/verilerim">Verilerim</a><a href="/#sss">SSS</a></nav>
+  <div class="nav-right">
+    <a class="btn btn-sm magnet" href="/#indir"><span class="uzun">Ücretsiz indir</span><span class="kisa">İndir</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü" data-open="Menü" data-close="Menüyü kapat"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden><div class="menu-in">
+  <div class="menu-main"><a href="/yazilar"><b>Yazılar</b><span>WinwayStats hakkında yazılar</span></a><a href="/verilerim"><b>Verilerim</b><span>Hesabındaki verileri gör</span></a><a href="/hesap-silme"><b>Hesap Silme</b><span>Hesabını ve verilerini sil</span></a><a href="mailto:info@winway.com.tr"><b>İletişim</b><span>info@winway.com.tr</span></a></div>
+  <div class="menu-cols"><div><h3>Anasayfa</h3><a href="/#nasil">Nasıl çalışır</a><a href="/#kurallar">Değişmez kurallar</a><a href="/#pisagol">Pisagol</a><a href="/#sss">Sık sorulanlar</a></div><div><h3>Kurumsal ve yasal</h3><a href="/hakkimizda">Hakkımızda</a><a href="/yarisma-kurallari">Yarışma ve Ödül Kuralları</a><a href="/gizlilik" aria-current="page">Gizlilik Politikası</a><a href="/kvkk">KVKK Aydınlatma Metni</a><a href="/kullanici-sozlesmesi">Kullanıcı Sözleşmesi</a></div></div>
+  <div class="menu-lang"><a href="/gizlilik" hreflang="tr" class="on" aria-current="true">TR</a><a href="/en/gizlilik" hreflang="en">EN</a><a href="/de/gizlilik" hreflang="de">DE</a><a href="/ru/gizlilik" hreflang="ru">RU</a><a href="/es/gizlilik" hreflang="es">ES</a><a href="/fr/gizlilik" hreflang="fr">FR</a><a href="/pt/gizlilik" hreflang="pt">PT</a><a href="/it/gizlilik" hreflang="it">IT</a><a href="/pl/gizlilik" hreflang="pl">PL</a></div>
+</div></div>
+<main id="top">
+<section class="sh"><svg class="sh-pitch" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><line x1="600" y1="0" x2="600" y2="420"/><circle cx="600" cy="210" r="120"/><rect x="-10" y="60" width="200" height="300"/><rect x="1010" y="60" width="200" height="300"/><path d="M190 140 A86 86 0 0 1 190 280"/><path d="M1010 140 A86 86 0 0 0 1010 280"/></g></svg><div class="sw"><p class="eyebrow">Yasal</p><h1>Gizlilik Politikası</h1><p class="updated">15 Aralık 2026</p></div></section>
+<div class="sw legal-grid">
+<aside class="toc"><details id="toc"><summary>İçindekiler</summary><nav><a href="#b1">1. Veri Sorumlusu</a><a href="#b2">2. Toplanan Veriler ve Toplama Amaçları</a><a href="#b3">3. Diğer Kullanıcılara Görünen Bilgiler</a><a href="#b4">4. Verilerin Paylaşımı</a><a href="#b5">5. Yurt Dışına Aktarım</a><a href="#b6">6. Çerezler ve Yerel Depolama</a><a href="#b7">7. Hesap Silme</a><a href="#b8">8. Saklama Süresi</a><a href="#b9">9. Yaş Sınırı</a><a href="#b10">10. Güvenlik</a><a href="#b11">11. Haklarınız ve Başvuru</a><a href="#b12">12. Winway Partners ortaklık programı</a></nav></details></aside>
 <article class="legal">
 
-<h1>Gizlilik Politikası</h1>
-<div class="updated">15 Aralık 2026</div>
-<h2>1. Veri Sorumlusu</h2>
+<section id="b1"><h2>1. Veri Sorumlusu</h2>
 <p>Bu Gizlilik Politikası, WinwayStats mobil uygulaması, web sürümü ve winwaystats.com sitesinde (birlikte &quot;Uygulama&quot;) kişisel verilerin nasıl işlendiğini açıklar. Veri sorumlusu:</p>
 <p>Unvan: Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</p>
 <p>Adres: Kınıklı Mah. 6021 Sok. No:59/7 Pamukkale / Denizli</p>
 <p>Vergi dairesi ve numarası: Pamukkale Vergi Dairesi, 8131516608</p>
 <p>MERSİS numarası: 0813151660800001</p>
 <p>KEP adresi: winway@hs01.kep.tr</p>
-<p>E-posta: info@winway.com.tr</p>
-<h2>2. Toplanan Veriler ve Toplama Amaçları</h2>
+<p>E-posta: info@winway.com.tr</p></section>
+<section id="b2"><h2>2. Toplanan Veriler ve Toplama Amaçları</h2>
 <p>WinwayStats aşağıdaki verileri, yanlarında yazan amaçlarla toplar:</p>
-<p class="item">• Ad ve soyad: Hesabın sahibini tanımak, destek taleplerinde ve ileride verilebilecek ödüllerde kimliği doğrulamak.</p>
-<p class="item">• E-posta adresi: Hesap oluşturma ve giriş, doğrulama ve şifre sıfırlama kodlarının gönderilmesi, hizmetle ilgili zorunlu bilgilendirmeler.</p>
-<p class="item">• Kurtarma e-postası (isteğe bağlı): Hesabının e-posta adresini değiştirirken kimliğinin doğrulanması ve hesap güvenliği bildirimleri. Diğer kullanıcılara gösterilmez. E-posta adresini değiştirirsen eski adresin, itiraz halinde hesabı geri verebilmek için 90 gün saklanır ve sonra silinir.</p>
-<p class="item">• Kullanıcı adı: Uygulama içinde görünen adın (profil, sıralama) oluşturulması.</p>
-<p class="item">• Profil fotoğrafı (isteğe bağlı) ve fotoğrafa yapılan bildirimler (bildiren hesap ve zamanı): Fotoğrafın profilinde ve kullanıcı adının yanında gösterilmesi; uygunsuz fotoğrafların bildirilmesi ve gizlenmesi. Yüklerken yalnızca seçtiğin fotoğraf alınır ve küçültülür; galerinin geri kalanına erişilmez.</p>
-<p class="item">• Şifre: Hesaba güvenli giriş. Şifreler geri çevrilemez biçimde saklanır; WinwayStats çalışanları dahil kimse şifreni göremez.</p>
-<p class="item">• Telefon numarası: Hesap güvenliği ve iletişim; ileride telefonla giriş ve SMS doğrulaması.</p>
-<p class="item">• Doğum tarihi: Uygulama'nın 18 yaş sınırının kontrol edilmesi.</p>
-<p class="item">• Ülke ve şehir (isteğe bağlı): Bölgeye uygun içerik sunulması ve kimliği belirlenemeyen (anonim) kullanıcı istatistikleri. Ülke, hangi destek kuruluşunun gösterileceğini de belirler.</p>
-<p class="item">• Favori takım: Ana sayfanın ve bildirimlerin takımına göre kişiselleştirilmesi.</p>
-<p class="item">• Favori ve sabitlenen ülke, lig, takım ve maçlar: Bülten'de favori lig ve maçların, sabitlenen ülke ve liglerin öne çıkarılması; favori takımların (en fazla 20) maçlarının Yaklaşan Maçlar'da listelenmesi; sonuçlarının gösterilmesi. Bu bilgi hesapla birlikte saklanır; diğer kullanıcılara gösterilmez.</p>
-<p class="item">• Maç anketi oyları (&quot;Kim Kazanır?&quot;): Kullanıcı tercihlerinin toplu dağılımının gösterilmesi. Diğer kullanıcılara kimin ne oy verdiği gösterilmez, yalnızca toplu oranlar gösterilir. Hesap silindiğinde oylar da silinir.</p>
-<p class="item">• Takip edilen kullanıcılar: Tahminler sayfasında takip edilen kullanıcıların kuponlarının gösterilmesi, yorumlarda etiketleme önerileri ve &quot;seni takip etti&quot; bildirimi. Bir kullanıcıyı takip ettiğin, takip ettiğin kişiye bildirimle ve yorumlardaki etiket önerilerinde gösterilebilir; takip listen diğer kullanıcılara liste olarak gösterilmez. 18 Ekim 2026'dan önce yapılan takipler takip edilen kişiye gösterilmez.</p>
-<p class="item">• Kişisel Pisagol ayarları (seçilen lig ve takımlar, tahmin, oran ve tutar kuralları) ile kişisel Pisagol'ün kuponları: Kullanıcı'nın kurduğu kişisel Pisagol'ün çalıştırılması ve tahminlerinin yalnızca Kullanıcı'ya gösterilmesi; aylık Pisagol sıralamasında kullanıcı adıyla birlikte yalnızca toplu sonuçların (tahmin sayısı, kazanan ve kaybeden sayısı, getiri, net coin, puan) diğer kullanıcılara gösterilmesi. Tahminler diğer kullanıcılara gösterilmez; hesap silindiğinde silinir.</p>
-<p class="item">• Maç yorumları (metin, maç, yazıldığı zaman, maç öncesi / canlı / maç sonu ibaresi ve maç dakikası), yorumlardaki etiketler ve beğeniler (kupon ve yorum beğenileri): Maç yorumları ve beğeni özelliğinin sunulması, etiketlenen kişiye uygulama içinde bildirim gösterilmesi. Maç yorumu bir istatistiğe dayanıyorsa istatistiğin adı ve yazıldığı anki değeri yorumla birlikte gösterilir. Yorum puanları (verilen puan 1–10 ve zamanı): yorumların ortalama puanının gösterilmesi; diğer kullanıcılara kimin kaç puan verdiği gösterilmez, yalnızca ortalama ve puan veren sayısı gösterilir; puan istendiği zaman kaldırılabilir, hesap silindiğinde silinir. Kullanıcı yorumunu düzenleyebilir; düzenlenen yorumda düzenleme zamanı herkese gösterilir ve önceki metin yalnızca moderatör ve yetkililerin görebileceği şekilde, kötüye kullanımın incelenebilmesi için 1 yıl saklanır, sonra silinir. Kullanıcı yorumunun silinmesini isteyebilir; istek moderatör tarafından incelenir. Hesap silindiğinde yorumlar, önceki metinleri, etiketler ve beğeniler de silinir.</p>
-<p class="item">• Kupon yorumları ve paylaşma linkleri (yorum metni, yorumlanan kupon ve yazıldığı zaman; paylaşılan kupon, linkin oluşturulma zamanı ve açılma sayısı): Kupon yorumlarının ve paylaşma özelliğinin sunulması. Kupon yorumları maç yorumlarıyla aynı kurallara tabidir. Kendi kuponunu paylaştığında linki bilen herkes, uygulama kullanıcısı olmasa da, winwaystats.com'da kuponu kullanıcı adınla birlikte görebilir: maçlar, tahminler, oranlar, kupon tutarı, durum ve beğeni sayısı. Yorumlar web'de gösterilmez. Hesap silindiğinde linkler de silinir.</p>
-<p class="item">• Topluluk kurallarının kabul tarihi, şikâyetler, engellemeler, otomatik filtreye takılan yorum denemelerinin sayısı, yorum yasağı ve moderasyon işlem kayıtları (işlemi yapan, işlem türü, ilgili yorum ve kullanıcı, tarih): Topluluk kurallarının uygulanması, hakaret ve kötüye kullanımın önlenmesi, uygulama mağazası kurallarına uyulması. Engellenen kişiye engellendiği, şikâyet edilen kişiye şikâyet edenin kim olduğu bildirilmez. Moderasyon kayıtları 1 yıl saklanır; hesap silinirse kayıttaki kimlik anonim hâle getirilir ve yorum metni kayıtta tutulmaz.</p>
-<p class="item">• Uygulama içi bildirimler (etiketlenme, yeni takipçi, yorumun gizlenmesi, yorum yasağı, moderatör daveti): Kullanıcının uygulamadaki zil ekranında bilgilendirilmesi; bu bildirimler 30 gün sonra silinir.</p>
-<p class="item">• Bildirim tercihleri ve bildirim adresi (telefonun bildirim adresi, uygulama dili, açılan maç / kullanıcı / Pisagol bildirimleri, puan eşiği tercihleri, gönderilen bildirimlerin kaydı): Kullanıcının kendi açtığı bildirimlerin telefona gönderilmesi. Bildirimler varsayılan olarak kapalıdır; reklam ya da kampanya bildirimi gönderilmez. Kullanıcı bildirimleri istediği zaman kapatabilir ya da telefonun ayarlarından izni geri alabilir. Çıkış yapıldığında telefonun bildirim adresi silinir; gönderilen bildirimlerin kaydı 7 gün sonra silinir.</p>
-<p class="item">• Geri bildirim mesajları (uygulama içindeki karttan gönderilen hata, öneri ya da görüş metni, türü, uygulama sürümü ve dili, gönderim zamanı, hesap kimliği): Bildirilen hataların giderilmesi ve uygulamanın geliştirilmesi. Mesaj göndermek isteğe bağlıdır; mesajlar başka kullanıcılara gösterilmez ve hesap silindiğinde silinir. Mesaja kişisel bilgi (telefon, adres vb.) yazılmaması rica edilir.</p>
-<p class="item">• Abonelik bilgileri (paket, başlangıç ve bitiş tarihleri, deneme süresinin kullanılıp kullanılmadığı; deneme süresinin kötüye kullanımını önlemek için cihaz bilgisi): Winway Plus paketlerinin sunulması, deneme süresinin hesaplanması, satın alınan paket süresine göre sadakat rozetinin belirlenmesi, abonelik başlangıcı, yenilenmesi, iptali ve ödeme sorunu hakkında bilgilendirme e-postası gönderilmesi. Satın alma kaydı (paket, mağaza, satın alma, yenileme ve bitiş tarihleri) aboneliğin doğrulanması için tutulur. Kart bilgileri WinwayStats tarafından toplanmaz; ödeme uygulama mağazası ya da lisanslı ödeme kuruluşu aracılığıyla alınır. Sıralama ödülü kayıtları (ay, sıra, puan, verilen paket) ödülün hesaba tanımlanması ve kayıtlı tutulması için saklanır.</p>
-<p class="item">• Ödül teslim bilgileri (ad ve soyad, teslimat adresi, telefon, 18 yaşından büyük olduğuna dair beyan; T.C. kimlik numarası; ödüle göre takım, maç ve tarih tercihi, beden ya da numara; maç bileti, gezi ve iki kişilik etkinliklerde katılımcıların adı ve soyadı, T.C. kimlik numarası, doğum tarihi ve telefonu ile Passolig kartı ve pasaport beyanı (diğer katılımcının bilgileri, talep eden kullanıcının o kişinin izniyle paylaştığını beyan etmesiyle alınır)): Yalnızca ürün ya da deneyim ödülü talep eden kullanıcıdan, talep sırasında (talep reddedilir ya da iptal edilirse silinir), yalnızca fiziki ödülün teslimi ve ödüle ilişkin yasal yükümlülükler (vergi, kayıt) için alınır. Ödül talebi kayıtları (dönem, ödül, kullanılan puan, teslim durumu) ödülün verildiğinin kanıtı olarak saklanır. Takım mağazası hediye kartı listesinde olmayan bir takım için yazılan istek (takım adı ve istek) hesapla birlikte saklanır, yalnızca ödül listesini geliştirmek için kullanılır ve kulüplerle yalnızca toplu sayı olarak paylaşılır.</p>
-<p class="item">• Kupon ve tahmin geçmişi: Hizmetin sunulması; silinemez tahmin geçmişinin tutulması; kazanma oranı, ROI ve ortalama oran gibi performans göstergelerinin hesaplanması; sıralamaların oluşturulması; kupon verilerinin (oranlar, yatırılan coin, olası kazanç ve sonuç) Uygulama'nın etkisini ölçmek ve geliştirmek amacıyla istatistiksel olarak analiz edilmesi. Analiz sonuçları üçüncü kişilerle yalnızca kimliğin belirlenemeyeceği şekilde (anonim ve toplu) paylaşılır.</p>
-<p class="item">• Sanal coin hareketleri: Aylık sanal bütçenin tanımlanması ve kullanımının takibi, hile ve manipülasyonun önlenmesi. Coin'in gerçek para karşılığı yoktur.</p>
-<p class="item">• Davranış özetleri (kupon ve coin geçmişinden hesaplanan; kupon başına kullanılan bakiye oranı, kuponlar arası süre, art arda kazanç / kayıp serileri ve sonrasındaki değişim, gün ve saat dağılımı, ilk 14 güne göre değişim): Kullanıcının kendi karar davranışını görebilmesi. Bunun için ayrıca veri toplanmaz; özetler kullanıcının kendi verisinden hesaplanır, yalnızca kullanıcıya gösterilir ve kişi hakkında teşhis ya da etiket içermez.</p>
-<p class="item">• Puan geçmişi ve sıralama bilgisi: Aylık sıralamaların belirlenmesi ve puanların takibi.</p>
-<p class="item">• Onay kayıtları (sözleşme onayı ve 18 yaş beyanı, tarih ve saatiyle): Onayların verildiğinin ispatı.</p>
-<p class="item">• Teknik veriler (IP adresi, cihaz ve oturum bilgileri, giriş kayıtları): Hesap ve sistem güvenliği, hile tespiti, mevzuattan doğan kayıt yükümlülükleri.</p>
-<p class="item">• Uygulama hata kayıtları (hatanın türü ve kodda oluştuğu yer, uygulama sürümü, cihaz modeli ve işletim sistemi): Uygulamadaki hataların bulunup giderilmesi. Hesapla ilişkilendirilmez; ad, e-posta ve kupon içeriği içermez.</p>
-<p class="item">• Kullanım istatistikleri (açılan ekranlar ve ekranlarda geçen süre, ekranlarda yapılan işlemler (dokunulan sekme, kart ve düğmeler; arama, kupon oluşturma, yorum, takip ve satın alma gibi işlemlerin yapıldığı bilgisi; içerik, metin ve tutar olmadan), uygulamanın açılıp kapanması, cihaz modeli, işletim sistemi, uygulama sürümü, dil, IP adresinden çıkarılan yaklaşık ülke ve şehir, hesap kimliği): Uygulamanın hangi bölümlerinin nasıl kullanıldığını görerek geliştirilmesi. Ad, e-posta, telefon ve kupon içeriği gönderilmez; ekran kaydı alınmaz. Ayarlar'daki &quot;Kullanım verilerini paylaş&quot; seçeneğiyle istediğin zaman kapatılabilir; hata kayıtları bundan etkilenmez.</p>
-<p class="item">• Reklam ölçümü (yalnızca mobil uygulamada; uygulamanın kurulduğu ve açıldığı bilgisi, hesap oluşturulduğu bilgisi, cihazın reklam kimliği (telefon izin veriyorsa; iPhone'da kullanılmaz), cihaz modeli, işletim sistemi, uygulama sürümü, IP adresi): Meta (Facebook / Instagram) reklamlarından gelen kurulum ve kayıtların sayılması, reklamların etkisinin ölçülmesi. Ad, e-posta, telefon, kupon, coin ve puan bilgisi gönderilmez. Ayarlar'daki &quot;Kullanım verilerini paylaş&quot; seçeneği kapatılırsa uygulamanın bir sonraki açılışından itibaren gönderilmez; reklam kimliğini telefonun ayarlarından sıfırlayabilir ya da silebilirsin.</p>
-<p class="item">• Sitede reklam ölçümü (yalnızca winwaystats.com tanıtım sitesinde ve yalnızca çerez bandında &quot;Kabul et&quot;i seçersen; ziyaret edilen sayfa, tarayıcı ve cihaz bilgisi, IP adresi, Meta çerez kimlikleri): Meta (Facebook / Instagram) reklamlarından siteye gelen ziyaretlerin ölçülmesi. Kayıt, Verilerim, Hesap Silme, kupon paylaşım bağlantıları ve Partners sayfalarında kullanılmaz; formlara yazılan bilgiler gönderilmez. İznini istediğin zaman sitenin altındaki &quot;Çerez tercihleri&quot; bağlantısından geri alabilirsin.</p>
-<p class="item">• Robot doğrulaması (kayıt, giriş ve şifre işlemlerinde; IP adresi ve tarayıcı / cihaz sinyalleri): Toplu sahte hesap açılmasının ve otomatik saldırıların önlenmesi. Doğrulamayı Cloudflare yapar; WinwayStats bu bilgileri saklamaz.</p>
-<p class="item">• Dil ve görünüm tercihi: Görünüm yalnızca cihazda saklanır. Dil cihazda ve hesapla birlikte saklanır; uygulamanın, bildirimlerin ve e-postaların seçilen dilde gösterilmesi için kullanılır.</p>
+<p class="item">Ad ve soyad: Hesabın sahibini tanımak, destek taleplerinde ve ileride verilebilecek ödüllerde kimliği doğrulamak.</p>
+<p class="item">E-posta adresi: Hesap oluşturma ve giriş, doğrulama ve şifre sıfırlama kodlarının gönderilmesi, hizmetle ilgili zorunlu bilgilendirmeler.</p>
+<p class="item">Kurtarma e-postası (isteğe bağlı): Hesabının e-posta adresini değiştirirken kimliğinin doğrulanması ve hesap güvenliği bildirimleri. Diğer kullanıcılara gösterilmez. E-posta adresini değiştirirsen eski adresin, itiraz halinde hesabı geri verebilmek için 90 gün saklanır ve sonra silinir.</p>
+<p class="item">Kullanıcı adı: Uygulama içinde görünen adın (profil, sıralama) oluşturulması.</p>
+<p class="item">Profil fotoğrafı (isteğe bağlı) ve fotoğrafa yapılan bildirimler (bildiren hesap ve zamanı): Fotoğrafın profilinde ve kullanıcı adının yanında gösterilmesi; uygunsuz fotoğrafların bildirilmesi ve gizlenmesi. Yüklerken yalnızca seçtiğin fotoğraf alınır ve küçültülür; galerinin geri kalanına erişilmez.</p>
+<p class="item">Şifre: Hesaba güvenli giriş. Şifreler geri çevrilemez biçimde saklanır; WinwayStats çalışanları dahil kimse şifreni göremez.</p>
+<p class="item">Telefon numarası: Hesap güvenliği ve iletişim; ileride telefonla giriş ve SMS doğrulaması.</p>
+<p class="item">Doğum tarihi: Uygulama'nın 18 yaş sınırının kontrol edilmesi.</p>
+<p class="item">Ülke ve şehir (isteğe bağlı): Bölgeye uygun içerik sunulması ve kimliği belirlenemeyen (anonim) kullanıcı istatistikleri. Ülke, hangi destek kuruluşunun gösterileceğini de belirler.</p>
+<p class="item">Favori takım: Ana sayfanın ve bildirimlerin takımına göre kişiselleştirilmesi.</p>
+<p class="item">Favori ve sabitlenen ülke, lig, takım ve maçlar: Bülten'de favori lig ve maçların, sabitlenen ülke ve liglerin öne çıkarılması; favori takımların (en fazla 20) maçlarının Yaklaşan Maçlar'da listelenmesi; sonuçlarının gösterilmesi. Bu bilgi hesapla birlikte saklanır; diğer kullanıcılara gösterilmez.</p>
+<p class="item">Maç anketi oyları (&quot;Kim Kazanır?&quot;): Kullanıcı tercihlerinin toplu dağılımının gösterilmesi. Diğer kullanıcılara kimin ne oy verdiği gösterilmez, yalnızca toplu oranlar gösterilir. Hesap silindiğinde oylar da silinir.</p>
+<p class="item">Takip edilen kullanıcılar: Tahminler sayfasında takip edilen kullanıcıların kuponlarının gösterilmesi, yorumlarda etiketleme önerileri ve &quot;seni takip etti&quot; bildirimi. Bir kullanıcıyı takip ettiğin, takip ettiğin kişiye bildirimle ve yorumlardaki etiket önerilerinde gösterilebilir; takip listen diğer kullanıcılara liste olarak gösterilmez. 18 Ekim 2026'dan önce yapılan takipler takip edilen kişiye gösterilmez.</p>
+<p class="item">Kişisel Pisagol ayarları (seçilen lig ve takımlar, tahmin, oran ve tutar kuralları) ile kişisel Pisagol'ün kuponları: Kullanıcı'nın kurduğu kişisel Pisagol'ün çalıştırılması ve tahminlerinin yalnızca Kullanıcı'ya gösterilmesi; aylık Pisagol sıralamasında kullanıcı adıyla birlikte yalnızca toplu sonuçların (tahmin sayısı, kazanan ve kaybeden sayısı, getiri, net coin, puan) diğer kullanıcılara gösterilmesi. Tahminler diğer kullanıcılara gösterilmez; hesap silindiğinde silinir.</p>
+<p class="item">Maç yorumları (metin, maç, yazıldığı zaman, maç öncesi / canlı / maç sonu ibaresi ve maç dakikası), yorumlardaki etiketler ve beğeniler (kupon ve yorum beğenileri): Maç yorumları ve beğeni özelliğinin sunulması, etiketlenen kişiye uygulama içinde bildirim gösterilmesi. Maç yorumu bir istatistiğe dayanıyorsa istatistiğin adı ve yazıldığı anki değeri yorumla birlikte gösterilir. Yorum puanları (verilen puan 1–10 ve zamanı): yorumların ortalama puanının gösterilmesi; diğer kullanıcılara kimin kaç puan verdiği gösterilmez, yalnızca ortalama ve puan veren sayısı gösterilir; puan istendiği zaman kaldırılabilir, hesap silindiğinde silinir. Kullanıcı yorumunu düzenleyebilir; düzenlenen yorumda düzenleme zamanı herkese gösterilir ve önceki metin yalnızca moderatör ve yetkililerin görebileceği şekilde, kötüye kullanımın incelenebilmesi için 1 yıl saklanır, sonra silinir. Kullanıcı yorumunun silinmesini isteyebilir; istek moderatör tarafından incelenir. Hesap silindiğinde yorumlar, önceki metinleri, etiketler ve beğeniler de silinir.</p>
+<p class="item">Kupon yorumları ve paylaşma linkleri (yorum metni, yorumlanan kupon ve yazıldığı zaman; paylaşılan kupon, linkin oluşturulma zamanı ve açılma sayısı): Kupon yorumlarının ve paylaşma özelliğinin sunulması. Kupon yorumları maç yorumlarıyla aynı kurallara tabidir. Kendi kuponunu paylaştığında linki bilen herkes, uygulama kullanıcısı olmasa da, winwaystats.com'da kuponu kullanıcı adınla birlikte görebilir: maçlar, tahminler, oranlar, kupon tutarı, durum ve beğeni sayısı. Yorumlar web'de gösterilmez. Hesap silindiğinde linkler de silinir.</p>
+<p class="item">Topluluk kurallarının kabul tarihi, şikâyetler, engellemeler, otomatik filtreye takılan yorum denemelerinin sayısı, yorum yasağı ve moderasyon işlem kayıtları (işlemi yapan, işlem türü, ilgili yorum ve kullanıcı, tarih): Topluluk kurallarının uygulanması, hakaret ve kötüye kullanımın önlenmesi, uygulama mağazası kurallarına uyulması. Engellenen kişiye engellendiği, şikâyet edilen kişiye şikâyet edenin kim olduğu bildirilmez. Moderasyon kayıtları 1 yıl saklanır; hesap silinirse kayıttaki kimlik anonim hâle getirilir ve yorum metni kayıtta tutulmaz.</p>
+<p class="item">Uygulama içi bildirimler (etiketlenme, yeni takipçi, yorumun gizlenmesi, yorum yasağı, moderatör daveti): Kullanıcının uygulamadaki zil ekranında bilgilendirilmesi; bu bildirimler 30 gün sonra silinir.</p>
+<p class="item">Bildirim tercihleri ve bildirim adresi (telefonun bildirim adresi, uygulama dili, açılan maç / kullanıcı / Pisagol bildirimleri, puan eşiği tercihleri, gönderilen bildirimlerin kaydı): Kullanıcının kendi açtığı bildirimlerin telefona gönderilmesi. Bildirimler varsayılan olarak kapalıdır; reklam ya da kampanya bildirimi gönderilmez. Kullanıcı bildirimleri istediği zaman kapatabilir ya da telefonun ayarlarından izni geri alabilir. Çıkış yapıldığında telefonun bildirim adresi silinir; gönderilen bildirimlerin kaydı 7 gün sonra silinir.</p>
+<p class="item">Geri bildirim mesajları (uygulama içindeki karttan gönderilen hata, öneri ya da görüş metni, türü, uygulama sürümü ve dili, gönderim zamanı, hesap kimliği): Bildirilen hataların giderilmesi ve uygulamanın geliştirilmesi. Mesaj göndermek isteğe bağlıdır; mesajlar başka kullanıcılara gösterilmez ve hesap silindiğinde silinir. Mesaja kişisel bilgi (telefon, adres vb.) yazılmaması rica edilir.</p>
+<p class="item">Abonelik bilgileri (paket, başlangıç ve bitiş tarihleri, deneme süresinin kullanılıp kullanılmadığı; deneme süresinin kötüye kullanımını önlemek için cihaz bilgisi): Winway Plus paketlerinin sunulması, deneme süresinin hesaplanması, satın alınan paket süresine göre sadakat rozetinin belirlenmesi, abonelik başlangıcı, yenilenmesi, iptali ve ödeme sorunu hakkında bilgilendirme e-postası gönderilmesi. Satın alma kaydı (paket, mağaza, satın alma, yenileme ve bitiş tarihleri) aboneliğin doğrulanması için tutulur. Kart bilgileri WinwayStats tarafından toplanmaz; ödeme uygulama mağazası ya da lisanslı ödeme kuruluşu aracılığıyla alınır. Sıralama ödülü kayıtları (ay, sıra, puan, verilen paket) ödülün hesaba tanımlanması ve kayıtlı tutulması için saklanır.</p>
+<p class="item">Ödül teslim bilgileri (ad ve soyad, teslimat adresi, telefon, 18 yaşından büyük olduğuna dair beyan; T.C. kimlik numarası; ödüle göre takım, maç ve tarih tercihi, beden ya da numara; maç bileti, gezi ve iki kişilik etkinliklerde katılımcıların adı ve soyadı, T.C. kimlik numarası, doğum tarihi ve telefonu ile Passolig kartı ve pasaport beyanı (diğer katılımcının bilgileri, talep eden kullanıcının o kişinin izniyle paylaştığını beyan etmesiyle alınır)): Yalnızca ürün ya da deneyim ödülü talep eden kullanıcıdan, talep sırasında (talep reddedilir ya da iptal edilirse silinir), yalnızca fiziki ödülün teslimi ve ödüle ilişkin yasal yükümlülükler (vergi, kayıt) için alınır. Ödül talebi kayıtları (dönem, ödül, kullanılan puan, teslim durumu) ödülün verildiğinin kanıtı olarak saklanır. Takım mağazası hediye kartı listesinde olmayan bir takım için yazılan istek (takım adı ve istek) hesapla birlikte saklanır, yalnızca ödül listesini geliştirmek için kullanılır ve kulüplerle yalnızca toplu sayı olarak paylaşılır.</p>
+<p class="item">Kupon ve tahmin geçmişi: Hizmetin sunulması; silinemez tahmin geçmişinin tutulması; kazanma oranı, ROI ve ortalama oran gibi performans göstergelerinin hesaplanması; sıralamaların oluşturulması; kupon verilerinin (oranlar, yatırılan coin, olası kazanç ve sonuç) Uygulama'nın etkisini ölçmek ve geliştirmek amacıyla istatistiksel olarak analiz edilmesi. Analiz sonuçları üçüncü kişilerle yalnızca kimliğin belirlenemeyeceği şekilde (anonim ve toplu) paylaşılır.</p>
+<p class="item">Sanal coin hareketleri: Aylık sanal bütçenin tanımlanması ve kullanımının takibi, hile ve manipülasyonun önlenmesi. Coin'in gerçek para karşılığı yoktur.</p>
+<p class="item">Davranış özetleri (kupon ve coin geçmişinden hesaplanan; kupon başına kullanılan bakiye oranı, kuponlar arası süre, art arda kazanç / kayıp serileri ve sonrasındaki değişim, gün ve saat dağılımı, ilk 14 güne göre değişim): Kullanıcının kendi karar davranışını görebilmesi. Bunun için ayrıca veri toplanmaz; özetler kullanıcının kendi verisinden hesaplanır, yalnızca kullanıcıya gösterilir ve kişi hakkında teşhis ya da etiket içermez.</p>
+<p class="item">Puan geçmişi ve sıralama bilgisi: Aylık sıralamaların belirlenmesi ve puanların takibi.</p>
+<p class="item">Onay kayıtları (sözleşme onayı ve 18 yaş beyanı, tarih ve saatiyle): Onayların verildiğinin ispatı.</p>
+<p class="item">Teknik veriler (IP adresi, cihaz ve oturum bilgileri, giriş kayıtları): Hesap ve sistem güvenliği, hile tespiti, mevzuattan doğan kayıt yükümlülükleri.</p>
+<p class="item">Uygulama hata kayıtları (hatanın türü ve kodda oluştuğu yer, uygulama sürümü, cihaz modeli ve işletim sistemi): Uygulamadaki hataların bulunup giderilmesi. Hesapla ilişkilendirilmez; ad, e-posta ve kupon içeriği içermez.</p>
+<p class="item">Kullanım istatistikleri (açılan ekranlar ve ekranlarda geçen süre, ekranlarda yapılan işlemler (dokunulan sekme, kart ve düğmeler; arama, kupon oluşturma, yorum, takip ve satın alma gibi işlemlerin yapıldığı bilgisi; içerik, metin ve tutar olmadan), uygulamanın açılıp kapanması, cihaz modeli, işletim sistemi, uygulama sürümü, dil, IP adresinden çıkarılan yaklaşık ülke ve şehir, hesap kimliği): Uygulamanın hangi bölümlerinin nasıl kullanıldığını görerek geliştirilmesi. Ad, e-posta, telefon ve kupon içeriği gönderilmez; ekran kaydı alınmaz. Ayarlar'daki &quot;Kullanım verilerini paylaş&quot; seçeneğiyle istediğin zaman kapatılabilir; hata kayıtları bundan etkilenmez.</p>
+<p class="item">Reklam ölçümü (yalnızca mobil uygulamada; uygulamanın kurulduğu ve açıldığı bilgisi, hesap oluşturulduğu bilgisi, cihazın reklam kimliği (telefon izin veriyorsa; iPhone'da kullanılmaz), cihaz modeli, işletim sistemi, uygulama sürümü, IP adresi): Meta (Facebook / Instagram) reklamlarından gelen kurulum ve kayıtların sayılması, reklamların etkisinin ölçülmesi. Ad, e-posta, telefon, kupon, coin ve puan bilgisi gönderilmez. Ayarlar'daki &quot;Kullanım verilerini paylaş&quot; seçeneği kapatılırsa uygulamanın bir sonraki açılışından itibaren gönderilmez; reklam kimliğini telefonun ayarlarından sıfırlayabilir ya da silebilirsin.</p>
+<p class="item">Sitede reklam ölçümü (yalnızca winwaystats.com tanıtım sitesinde ve yalnızca çerez bandında &quot;Kabul et&quot;i seçersen; ziyaret edilen sayfa, tarayıcı ve cihaz bilgisi, IP adresi, Meta çerez kimlikleri): Meta (Facebook / Instagram) reklamlarından siteye gelen ziyaretlerin ölçülmesi. Kayıt, Verilerim, Hesap Silme, kupon paylaşım bağlantıları ve Partners sayfalarında kullanılmaz; formlara yazılan bilgiler gönderilmez. İznini istediğin zaman sitenin altındaki &quot;Çerez tercihleri&quot; bağlantısından geri alabilirsin.</p>
+<p class="item">Robot doğrulaması (kayıt, giriş ve şifre işlemlerinde; IP adresi ve tarayıcı / cihaz sinyalleri): Toplu sahte hesap açılmasının ve otomatik saldırıların önlenmesi. Doğrulamayı Cloudflare yapar; WinwayStats bu bilgileri saklamaz.</p>
+<p class="item">Dil ve görünüm tercihi: Görünüm yalnızca cihazda saklanır. Dil cihazda ve hesapla birlikte saklanır; uygulamanın, bildirimlerin ve e-postaların seçilen dilde gösterilmesi için kullanılır.</p>
 <p>WinwayStats üyeliğinde özel nitelikli kişisel veri (sağlık, biyometrik veri vb.), kimlik numarası, kart bilgisi ve adres toplanmaz. T.C. kimlik / pasaport numarası ve adres gibi bilgiler yalnızca Winway Partners ortaklık programına başvuranlardan, Partner Aydınlatma Metni uyarınca alınır.</p>
-<p>Uygulamaya yeni bir veri toplama eklendiğinde bu metin güncellenir ve güncel hali Uygulama'da yayımlanır.</p>
-<h2>3. Diğer Kullanıcılara Görünen Bilgiler</h2>
+<p>Uygulamaya yeni bir veri toplama eklendiğinde bu metin güncellenir ve güncel hali Uygulama'da yayımlanır.</p></section>
+<section id="b3"><h2>3. Diğer Kullanıcılara Görünen Bilgiler</h2>
 <p>Uygulama'nın şeffaflık ilkesi gereği kullanıcı adın, puanın ve puan gelişimin, sıralaman, kupon ve tahmin geçmişin (kuponlara yatırdığın coin ve olası kazanç dahil), performans istatistiklerin ile sanal coin bakiyen ve bütçe kullanımın (gün gün bakiye, aylık bütçeye göre net coin) profilinde ve sıralamada diğer kullanıcılar tarafından görülebilir.</p>
 <p>Kullanıcı adın, sıran, puanın ve sıralama tablosundaki özet değerlerin bütün kullanıcılara görünür. Ayrıntılı kupon ve tahmin geçmişine, bekleyen kuponlara, coin bakiyesine ve bütçe kullanımına erişim, görüntüleyen kullanıcının üyelik paketine göre sınırlandırılabilir; bu sınırlama görünen bilgilerin kapsamını genişletmez.</p>
 <p>Satın aldığın paket süresine göre sadakat rozetin (bronz, gümüş, altın, elmas) profilinde ve sıralamada diğer kullanıcılara görünür; paketin türü ve ödeme bilgisi gösterilmez.</p>
 <p>Ad-soyad, e-posta, telefon numarası, doğum tarihi, şehir ve davranış özetlerin diğer kullanıcılara gösterilmez.</p>
 <p>Maç ve istatistik yorumların (kullanıcı adın, yorum metni, yazıldığı zaman ve ibaresiyle; istatistik yorumlarında dayandığı istatistik ve değeri, yanıtlarda yanıtlanan yorum), yorumlarda etiketlediğin kullanıcılar ve kupon ve yorumlarının beğeni sayısı diğer kullanıcılara görünür; kimin beğendiği gösterilmez. Yorumlarda yalnızca aralarında takip ilişkisi olan kullanıcılar etiketlenebildiği için bir etiket, iki kullanıcı arasında takip ilişkisi olduğunu gösterebilir. Gönüllü moderatörlerin yanında &quot;Moderatör&quot; işareti görünür.</p>
 <p>Profil fotoğrafı yüklediysen bütün kullanıcılara görünür; bildirimler sonucunda gizlenen fotoğraf gösterilmez. Fotoğrafı kimin bildirdiği diğer kullanıcılara gösterilmez.</p>
-<p>Kart stili tercihlerin (tema, çerçeve, kupa ve rozet modeli) hesabına bağlı olarak saklanır ve kartının görünümünde kullanılır. Kişisel Pisagol'üne verdiğin ad ve yüklediğin fotoğraf, Pisagol sıralamasında ve bildirimlerde diğer kullanıcılara görünür; profil fotoğrafıyla aynı kurallarla saklanır ve bildirilebilir. Değiştirdiğinde ya da kaldırdığında eskisi silinir.</p>
-<h2>4. Verilerin Paylaşımı</h2>
+<p>Kart stili tercihlerin (tema, çerçeve, kupa ve rozet modeli) hesabına bağlı olarak saklanır ve kartının görünümünde kullanılır. Kişisel Pisagol'üne verdiğin ad ve yüklediğin fotoğraf, Pisagol sıralamasında ve bildirimlerde diğer kullanıcılara görünür; profil fotoğrafıyla aynı kurallarla saklanır ve bildirilebilir. Değiştirdiğinde ya da kaldırdığında eskisi silinir.</p></section>
+<section id="b4"><h2>4. Verilerin Paylaşımı</h2>
 <p>WinwayStats kullanıcı verilerini satmaz. Veriler yalnızca aşağıdaki alıcılarla, belirtilen amaçla sınırlı olarak paylaşılır; reklamla ilgili tek paylaşım, Meta'ya reklam ölçümü için gönderilen bilgilerdir:</p>
-<p class="item">• Supabase Inc.: verilerin barındırılması, veritabanı ve giriş sistemi hizmeti</p>
-<p class="item">• Resend (e-posta gönderim hizmeti): doğrulama, şifre sıfırlama ve bilgilendirme e-postalarının gönderilmesi</p>
-<p class="item">• Kargo ve teslimat şirketi (fiziki ödül teslimi için): ad ve soyad, teslimat adresi, telefon; yalnızca ödül talebi onaylanan kullanıcılar için</p>
-<p class="item">• PostHog Inc.: uygulama hata kayıtları ve kullanım istatistikleri</p>
-<p class="item">• Meta Platforms Ireland Ltd. ve Meta Platforms Inc.: mobil uygulamada reklam ölçümü (kurulum, açılış ve hesap oluşturma bilgisi, cihazın reklam kimliği, cihaz ve uygulama bilgisi, IP adresi; winwaystats.com'da çerez izni verilirse site ziyaret bilgisi (ziyaret edilen sayfa, tarayıcı ve cihaz bilgisi, IP adresi, Meta çerez kimlikleri))</p>
-<p class="item">• Cloudflare Inc.: kayıt, giriş ve şifre işlemlerinde robot doğrulaması (Turnstile)</p>
-<p class="item">• Expo (650 Industries Inc.) ve Google LLC (Firebase Cloud Messaging), iPhone'da Apple Inc. (Apple Push Notification service): kullanıcının açtığı bildirimlerin telefona iletilmesi (bildirim adresi ve bildirim metni)</p>
-<p class="item">• Web uygulamasında (iPhone'da ana ekrana eklenen uygulama dahil) tarayıcının bildirim hizmeti (Apple Inc., Google LLC ya da Mozilla): açılan bildirimlerin tarayıcıya iletilmesi (tarayıcının bildirim adresi ve şifrelenmiş bildirim metni)</p>
-<p class="item">• Google LLC (Google Play), Apple Inc. (App Store) ve RevenueCat Inc.: paket satın alımının yapılması ve doğrulanması, yenileme ve iptal bilgisinin iletilmesi (WinwayStats kullanıcı numarası, satın alınan paket, satın alma, yenileme ve bitiş tarihleri). Kart bilgileri WinwayStats'a ulaşmaz.</p>
-<p class="item">• Yetkili kamu kurum ve kuruluşları ile yargı mercileri: kanunen zorunlu hâllerde ve talep edildiğinde</p>
-<p>Bunların dışında veriler yalnızca kimliğin belirlenemeyeceği şekilde (anonim ve toplu) analiz amacıyla kullanılabilir.</p>
-<h2>5. Yurt Dışına Aktarım</h2>
+<p class="item">Supabase Inc.: verilerin barındırılması, veritabanı ve giriş sistemi hizmeti</p>
+<p class="item">Resend (e-posta gönderim hizmeti): doğrulama, şifre sıfırlama ve bilgilendirme e-postalarının gönderilmesi</p>
+<p class="item">Kargo ve teslimat şirketi (fiziki ödül teslimi için): ad ve soyad, teslimat adresi, telefon; yalnızca ödül talebi onaylanan kullanıcılar için</p>
+<p class="item">PostHog Inc.: uygulama hata kayıtları ve kullanım istatistikleri</p>
+<p class="item">Meta Platforms Ireland Ltd. ve Meta Platforms Inc.: mobil uygulamada reklam ölçümü (kurulum, açılış ve hesap oluşturma bilgisi, cihazın reklam kimliği, cihaz ve uygulama bilgisi, IP adresi; winwaystats.com'da çerez izni verilirse site ziyaret bilgisi (ziyaret edilen sayfa, tarayıcı ve cihaz bilgisi, IP adresi, Meta çerez kimlikleri))</p>
+<p class="item">Cloudflare Inc.: kayıt, giriş ve şifre işlemlerinde robot doğrulaması (Turnstile)</p>
+<p class="item">Expo (650 Industries Inc.) ve Google LLC (Firebase Cloud Messaging), iPhone'da Apple Inc. (Apple Push Notification service): kullanıcının açtığı bildirimlerin telefona iletilmesi (bildirim adresi ve bildirim metni)</p>
+<p class="item">Web uygulamasında (iPhone'da ana ekrana eklenen uygulama dahil) tarayıcının bildirim hizmeti (Apple Inc., Google LLC ya da Mozilla): açılan bildirimlerin tarayıcıya iletilmesi (tarayıcının bildirim adresi ve şifrelenmiş bildirim metni)</p>
+<p class="item">Google LLC (Google Play), Apple Inc. (App Store) ve RevenueCat Inc.: paket satın alımının yapılması ve doğrulanması, yenileme ve iptal bilgisinin iletilmesi (WinwayStats kullanıcı numarası, satın alınan paket, satın alma, yenileme ve bitiş tarihleri). Kart bilgileri WinwayStats'a ulaşmaz.</p>
+<p class="item">Yetkili kamu kurum ve kuruluşları ile yargı mercileri: kanunen zorunlu hâllerde ve talep edildiğinde</p>
+<p>Bunların dışında veriler yalnızca kimliğin belirlenemeyeceği şekilde (anonim ve toplu) analiz amacıyla kullanılabilir.</p></section>
+<section id="b5"><h2>5. Yurt Dışına Aktarım</h2>
 <p>Verilerin, altyapı hizmeti aldığımız Supabase Inc. aracılığıyla Almanya'nın Frankfurt kentindeki sunucularda saklanır. Hata kayıtları ve kullanım istatistikleri PostHog'un Avrupa Birliği'ndeki (Almanya) sunucularında tutulur. E-postalar Resend aracılığıyla İrlanda'daki sunucular üzerinden gönderilir. Robot doğrulaması Cloudflare'in küresel ağında yapılır.</p>
 <p>Bildirimler Expo ve Google (iPhone'da Apple) sunucuları üzerinden, Amerika Birleşik Devletleri dahil yurt dışında iletilir; bu sunuculara yalnızca telefonun bildirim adresi ve bildirim metni gider.</p>
 <p>Paket satın alımları Google Play, App Store ve RevenueCat Inc. sunucuları üzerinden, Amerika Birleşik Devletleri dahil yurt dışında işlenir; bu sunuculara WinwayStats kullanıcı numarası ve satın alma bilgisi gider.</p>
 <p>Reklam ölçümü bilgileri Meta'nın İrlanda ve Amerika Birleşik Devletleri dahil yurt dışındaki sunucularında işlenir; bu sunuculara ad, e-posta, telefon, kupon, coin ve puan bilgisi gitmez.</p>
-<p>Bu nedenle kişisel verilerin yurt dışına aktarılmış olur. Aktarım, 6698 sayılı KVKK'nın 9. maddesine uygun olarak, Kişisel Verileri Koruma Kurulu'nca ilan edilen standart sözleşmeler aracılığıyla yapılır.</p>
-<h2>6. Çerezler ve Yerel Depolama</h2>
+<p>Bu nedenle kişisel verilerin yurt dışına aktarılmış olur. Aktarım, 6698 sayılı KVKK'nın 9. maddesine uygun olarak, Kişisel Verileri Koruma Kurulu'nca ilan edilen standart sözleşmeler aracılığıyla yapılır.</p></section>
+<section id="b6"><h2>6. Çerezler ve Yerel Depolama</h2>
 <p>Uygulamanın web sürümünde reklam ve takip çerezi kullanılmaz. winwaystats.com tanıtım sitesinde Meta pikseli (reklam ölçüm çerezi) yalnızca çerez bandında &quot;Kabul et&quot; seçilirse yüklenir; &quot;Reddet&quot; seçilirse yüklenmez. Tercih, sitenin altındaki &quot;Çerez tercihleri&quot; bağlantısından her zaman değiştirilebilir. Mobil uygulamada Meta'nın reklam ölçüm aracı (Meta SDK) kullanılır; neleri gönderdiği ve nasıl kapatılacağı bölüm 2'de yazılıdır.</p>
 <p>Web sürümünde oturum bilgisi ve tercihler tarayıcının yerel depolamasında tutulur; bunlar Uygulama'nın çalışması için zorunludur.</p>
 <p>Uygulama hataları ve hangi ekranların ne kadar kullanıldığı PostHog ile ölçülür. Ad, e-posta, telefon ve kupon içeriği gönderilmez; oturum kaydı (ekran videosu) alınmaz. Ekranlarda yapılan işlemler (ör. sekme seçimi, kupon oluşturma, yorum) içerikleri olmadan, sadece yapıldıkları bilgisiyle sayılır.</p>
-<p>Kayıt, giriş ve şifre işlemlerinde Cloudflare Turnstile robot doğrulaması kullanılır.</p>
-<h2>7. Hesap Silme</h2>
+<p>Kayıt, giriş ve şifre işlemlerinde Cloudflare Turnstile robot doğrulaması kullanılır.</p></section>
+<section id="b7"><h2>7. Hesap Silme</h2>
 <p>Kullanıcı hesabını Uygulama'dan (Ayarlar) ya da winwaystats.com sitesindeki Hesap Silme sayfasından silebilir.</p>
-<p class="item">• Silme talebinden sonra hesap 30 gün bekleme sürecine girer.</p>
-<p class="item">• 30 gün içinde tekrar giriş yapılırsa silme talebi iptal olur.</p>
-<p class="item">• 30 gün içinde giriş yapılmazsa hesap ve hesaba bağlı kişisel veriler kalıcı olarak silinir.</p>
-<p class="item">• Kupon ve sanal coin kayıtları, hesapla bağlantısı kaldırılarak kimliği belirlenemeyecek (anonim) hâle getirilir ve yalnızca istatistiksel analizde kullanılır.</p>
-<p class="item">• Deneme süresinin kötüye kullanılmasını önlemek için cihazdan üretilen ve geri çevrilemeyen özet, hesap silindikten sonra hesapla bağlantısı olmadan en çok 2 yıl saklanır ve sonra silinir.</p>
-<p class="item">• Maç yorumları, beğeniler, etiketler, şikâyetler ve engellemeler hesapla birlikte silinir.</p>
-<p class="item">• Kanunen saklanması zorunlu kayıtlar (bölüm 8) yasal süre sonunda silinir.</p>
-<p class="item">• Hesabın silinmesi, uygulama mağazasından alınan aboneliği kendiliğinden iptal etmez; ücretin alınmaya devam etmemesi için Kullanıcı aboneliğini hesabı silmeden önce App Store ya da Google Play üzerinden iptal etmelidir.</p>
-<h2>8. Saklama Süresi</h2>
+<p class="item">Silme talebinden sonra hesap 30 gün bekleme sürecine girer.</p>
+<p class="item">30 gün içinde tekrar giriş yapılırsa silme talebi iptal olur.</p>
+<p class="item">30 gün içinde giriş yapılmazsa hesap ve hesaba bağlı kişisel veriler kalıcı olarak silinir.</p>
+<p class="item">Kupon ve sanal coin kayıtları, hesapla bağlantısı kaldırılarak kimliği belirlenemeyecek (anonim) hâle getirilir ve yalnızca istatistiksel analizde kullanılır.</p>
+<p class="item">Deneme süresinin kötüye kullanılmasını önlemek için cihazdan üretilen ve geri çevrilemeyen özet, hesap silindikten sonra hesapla bağlantısı olmadan en çok 2 yıl saklanır ve sonra silinir.</p>
+<p class="item">Maç yorumları, beğeniler, etiketler, şikâyetler ve engellemeler hesapla birlikte silinir.</p>
+<p class="item">Kanunen saklanması zorunlu kayıtlar (bölüm 8) yasal süre sonunda silinir.</p>
+<p class="item">Hesabın silinmesi, uygulama mağazasından alınan aboneliği kendiliğinden iptal etmez; ücretin alınmaya devam etmemesi için Kullanıcı aboneliğini hesabı silmeden önce App Store ya da Google Play üzerinden iptal etmelidir.</p></section>
+<section id="b8"><h2>8. Saklama Süresi</h2>
 <p>Veriler hesap açık olduğu sürece saklanır. Hesap silindiğinde kişisel veriler bölüm 7'de açıklandığı şekilde silinir ya da anonim hâle getirilir.</p>
 <p>Onay kayıtları, olası uyuşmazlıklarda ispat amacıyla ilgili zamanaşımı süreleri boyunca; teknik kayıtlar ilgili mevzuatta öngörülen süre boyunca saklanır ve süre sonunda silinir.</p>
 <p>Moderasyon işlem kayıtları 1 yıl, uygulama içi bildirimler 30 gün saklanır ve süre sonunda silinir.</p>
-<p>Profil fotoğrafı, kaldırıldığında ya da değiştirildiğinde en geç bir gün içinde silinir; hesap silme talebinden itibaren diğer kullanıcılara gösterilmez ve 30 günlük bekleme süresinin sonunda silinir.</p>
-<h2>9. Yaş Sınırı</h2>
-<p>Uygulama 18 yaş altı kişiler için uygun değildir ve bu yaş grubuna hizmet verilmez. 18 yaşından küçük birine ait olduğu anlaşılan hesaplar kapatılır ve verileri silinir.</p>
-<h2>10. Güvenlik</h2>
+<p>Profil fotoğrafı, kaldırıldığında ya da değiştirildiğinde en geç bir gün içinde silinir; hesap silme talebinden itibaren diğer kullanıcılara gösterilmez ve 30 günlük bekleme süresinin sonunda silinir.</p></section>
+<section id="b9"><h2>9. Yaş Sınırı</h2>
+<p>Uygulama 18 yaş altı kişiler için uygun değildir ve bu yaş grubuna hizmet verilmez. 18 yaşından küçük birine ait olduğu anlaşılan hesaplar kapatılır ve verileri silinir.</p></section>
+<section id="b10"><h2>10. Güvenlik</h2>
 <p>Kişisel veriler, yetkisiz erişime karşı teknik ve idari tedbirlerle korunur. Bağlantılar şifrelidir, şifreler geri çevrilemez biçimde saklanır, telefondaki oturum bilgisi şifrelenerek tutulur ve her kullanıcı yalnızca kendi kişisel verilerine erişebilir.</p>
-<p>Bir veri ihlali olması hâlinde Kişisel Verileri Koruma Kurulu ve etkilenen kullanıcılar mevzuatta öngörülen sürede bilgilendirilir.</p>
-<h2>11. Haklarınız ve Başvuru</h2>
-<p>KVKK'nın 11. maddesindeki haklarınız ve başvuru yolları KVKK Aydınlatma Metni'nde açıklanmıştır. Sorularınız için info@winway.com.tr adresine yazabilirsiniz.</p>
-<h2>12. Winway Partners ortaklık programı</h2>
+<p>Bir veri ihlali olması hâlinde Kişisel Verileri Koruma Kurulu ve etkilenen kullanıcılar mevzuatta öngörülen sürede bilgilendirilir.</p></section>
+<section id="b11"><h2>11. Haklarınız ve Başvuru</h2>
+<p>KVKK'nın 11. maddesindeki haklarınız ve başvuru yolları KVKK Aydınlatma Metni'nde açıklanmıştır. Sorularınız için info@winway.com.tr adresine yazabilirsiniz.</p></section>
+<section id="b12"><h2>12. Winway Partners ortaklık programı</h2>
 <p>Uygulamaya bir Winway Partners iş ortağının bağlantısı ya da koduyla kaydolduysanız, o iş ortağı sizi yalnızca size verilen hesap numarasıyla görür; ayrıca kayıt tarihinizi, ülkenizi, abonelik paketinizi ve durumunuzu ve aboneliğinizden doğan tutarları görür. Adınız, kullanıcı adınız, iletişim bilgileriniz ve uygulama içindeki hareketleriniz iş ortağıyla paylaşılmaz.</p>
 <p>Hizmet kalitesini geliştirmek, ortaklık programındaki ödemelerin doğruluğunu sağlamak ve kötüye kullanımı önlemek amacıyla uygulamayı kullandığınız günler ve günlük kullanım süreniz kaydedilir. Bu bilgiler en geç 100 gün sonra silinir.</p>
 <p>Aynı cihazdan açılan birden fazla hesabın ortaklık programında kötüye kullanılmasını önlemek için, cihazınızdan üretilen ve sizi doğrudan tanımlamayan bir tanımlayıcının geri çevrilemez özeti kaydedilir.</p>
 <p>Uygulamayı bir iş ortağının bağlantısından Google Play üzerinden indirdiyseniz, Google Play'in ilettiği kurulum bilgisi hesabınızı o iş ortağına bağlamak için bir kez okunur. Bu bilgiden yalnızca iş ortağı kodu kullanılır.</p>
-<p>Ortaklık programı, uygulamadaki coin, puan, sıralama ve ödül kurallarını etkilemez.</p>
+<p>Ortaklık programı, uygulamadaki coin, puan, sıralama ve ödül kurallarını etkilemez.</p></section>
 </article>
-</div></main>
-<footer class="site"><div class="wrap">
-  <nav><a href="/gizlilik">Gizlilik Politikası</a><a href="/kullanici-sozlesmesi">Kullanıcı Sözleşmesi</a><a href="/kvkk">KVKK Aydınlatma Metni</a><a href="/hakkimizda">Hakkımızda</a><a href="/on-bilgilendirme">Ön Bilgilendirme Formu</a><a href="/mesafeli-satis">Mesafeli Satış Sözleşmesi</a><a href="/yarisma-kurallari">Yarışma ve Ödül Kuralları</a><a href="#" data-cerez="ayar">Çerez tercihleri</a><a href="mailto:info@winway.com.tr">İletişim: info@winway.com.tr</a></nav>
-  <div>© 2026 Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi · MERSİS 0813151660800001 · KEP winway@hs01.kep.tr</div>
-</div></footer>
+</div>
+</main>
+<footer class="foot">
+  <div class="foot-brand"><b>WinwayStats</b><span>Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</span><span>MERSİS 0813151660800001</span><span>KEP winway@hs01.kep.tr</span><span>© 2026 · 18+ · Gerçek Para Yok</span></div>
+  <nav aria-label="Hesap ve içerik"><h3>Hesap ve içerik</h3><a href="/yazilar">Yazılar</a><a href="/verilerim">Verilerim</a><a href="/hesap-silme">Hesap Silme</a><a href="mailto:info@winway.com.tr">İletişim</a></nav>
+  <nav aria-label="Kurumsal"><h3>Kurumsal</h3><a href="/hakkimizda">Hakkımızda</a><a href="/yarisma-kurallari">Yarışma ve Ödül Kuralları</a><a href="/mesafeli-satis">Mesafeli Satış Sözleşmesi</a><a href="/on-bilgilendirme">Ön Bilgilendirme Formu</a></nav>
+  <nav aria-label="Yasal"><h3>Yasal</h3><a href="/gizlilik">Gizlilik Politikası</a><a href="/kvkk">KVKK Aydınlatma Metni</a><a href="/kullanici-sozlesmesi">Kullanıcı Sözleşmesi</a><a href="#" data-cerez="ayar">Çerez tercihleri</a></nav>
+</footer>
+<link rel="stylesheet" href="/cerez.css?v=844dd70211">
 <div id="cerez-bant" class="cerez" role="region" aria-label="Çerez tercihleri" hidden><div class="wrap"><p>Reklamlarımızın etkisini ölçmek için çerez kullanıyoruz. Kabul etmezsen bu çerezler yüklenmez. <a href="/gizlilik">Gizlilik Politikası</a></p><div class="cerez-btns"><button type="button" class="secondary" data-cerez="red">Reddet</button><button type="button" class="secondary" data-cerez="kabul">Kabul et</button></div></div></div>
 <script src="/cerez.js?v=80df89eff5" data-pixel="1210208118245576" defer></script>
+<script src="/site.js?v=2fccc3d2f5" defer></script>
 
 </body>
 </html>

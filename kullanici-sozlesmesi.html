@@ -5,10 +5,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Cyg1qhKVyS1XvSyd+hQMhN5/E6YljDWuiMbT4Kj6vO4=' https://challenges.cloudflare.com https://connect.facebook.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://gvpyzzcbcvlwrqhcnrqf.supabase.co https://www.facebook.com; connect-src 'self' https://gvpyzzcbcvlwrqhcnrqf.supabase.co wss://gvpyzzcbcvlwrqhcnrqf.supabase.co https://challenges.cloudflare.com https://connect.facebook.net https://www.facebook.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>if(top!==self){document.documentElement.style.display='none';top.location=self.location.href;}</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kullanıcı Sözleşmesi · WinwayStats</title>
 <meta name="description" content="WinwayStats: gerçek para olmadan futbol tahmini ve davranış farkındalığı.">
-<meta name="theme-color" content="#1d211d">
+<meta name="theme-color" content="#0b110c">
 <meta name="facebook-domain-verification" content="mmcepxg8l0q2dr0wh0cwvobyrvut7m">
 <link rel="icon" href="/favicon.png">
 <link rel="canonical" href="https://winwaystats.com/kullanici-sozlesmesi">
@@ -30,70 +30,83 @@
 <meta property="og:image" content="https://winwaystats.com/icon.png">
 <meta property="og:locale" content="tr_TR">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/style.css">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/Montserrat.woff2" crossorigin>
+<link rel="stylesheet" href="/ortak.css?v=646709d2c9">
+<link rel="stylesheet" href="/sayfa.css?v=b2657ca6cf">
 </head>
-<body>
-<header class="site"><div class="wrap">
-  <a class="brand" href="/"><img src="/icon.png" alt="" width="32" height="32">WinwayStats</a>
-  <nav class="main"><a href="/">Anasayfa</a><a href="/yazilar">Yazılar</a><a href="/verilerim">Verilerim</a><a href="/hesap-silme">Hesap Silme</a></nav>
-  <div class="langs"><a href="/kullanici-sozlesmesi" hreflang="tr" aria-current="true">TR</a><a href="/en/kullanici-sozlesmesi" hreflang="en">EN</a><a href="/de/kullanici-sozlesmesi" hreflang="de">DE</a><a href="/ru/kullanici-sozlesmesi" hreflang="ru">RU</a><a href="/es/kullanici-sozlesmesi" hreflang="es">ES</a><a href="/fr/kullanici-sozlesmesi" hreflang="fr">FR</a><a href="/pt/kullanici-sozlesmesi" hreflang="pt">PT</a><a href="/it/kullanici-sozlesmesi" hreflang="it">IT</a><a href="/pl/kullanici-sozlesmesi" hreflang="pl">PL</a></div>
-</div></header>
-<main><div class="wrap">
+<body class="ic">
+<div class="spot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a class="brand" href="/"><img src="/img/simge.png" alt="" width="34" height="34"><span>Winway<b>Stats</b></span></a>
+  <nav class="links"><a href="/#nasil">Nasıl çalışır</a><a href="/yazilar">Yazılar</a><a href="/verilerim">Verilerim</a><a href="/#sss">SSS</a></nav>
+  <div class="nav-right">
+    <a class="btn btn-sm magnet" href="/#indir"><span class="uzun">Ücretsiz indir</span><span class="kisa">İndir</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü" data-open="Menü" data-close="Menüyü kapat"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden><div class="menu-in">
+  <div class="menu-main"><a href="/yazilar"><b>Yazılar</b><span>WinwayStats hakkında yazılar</span></a><a href="/verilerim"><b>Verilerim</b><span>Hesabındaki verileri gör</span></a><a href="/hesap-silme"><b>Hesap Silme</b><span>Hesabını ve verilerini sil</span></a><a href="mailto:info@winway.com.tr"><b>İletişim</b><span>info@winway.com.tr</span></a></div>
+  <div class="menu-cols"><div><h3>Anasayfa</h3><a href="/#nasil">Nasıl çalışır</a><a href="/#kurallar">Değişmez kurallar</a><a href="/#pisagol">Pisagol</a><a href="/#sss">Sık sorulanlar</a></div><div><h3>Kurumsal ve yasal</h3><a href="/hakkimizda">Hakkımızda</a><a href="/yarisma-kurallari">Yarışma ve Ödül Kuralları</a><a href="/gizlilik">Gizlilik Politikası</a><a href="/kvkk">KVKK Aydınlatma Metni</a><a href="/kullanici-sozlesmesi" aria-current="page">Kullanıcı Sözleşmesi</a></div></div>
+  <div class="menu-lang"><a href="/kullanici-sozlesmesi" hreflang="tr" class="on" aria-current="true">TR</a><a href="/en/kullanici-sozlesmesi" hreflang="en">EN</a><a href="/de/kullanici-sozlesmesi" hreflang="de">DE</a><a href="/ru/kullanici-sozlesmesi" hreflang="ru">RU</a><a href="/es/kullanici-sozlesmesi" hreflang="es">ES</a><a href="/fr/kullanici-sozlesmesi" hreflang="fr">FR</a><a href="/pt/kullanici-sozlesmesi" hreflang="pt">PT</a><a href="/it/kullanici-sozlesmesi" hreflang="it">IT</a><a href="/pl/kullanici-sozlesmesi" hreflang="pl">PL</a></div>
+</div></div>
+<main id="top">
+<section class="sh"><svg class="sh-pitch" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><line x1="600" y1="0" x2="600" y2="420"/><circle cx="600" cy="210" r="120"/><rect x="-10" y="60" width="200" height="300"/><rect x="1010" y="60" width="200" height="300"/><path d="M190 140 A86 86 0 0 1 190 280"/><path d="M1010 140 A86 86 0 0 0 1010 280"/></g></svg><div class="sw"><p class="eyebrow">Yasal</p><h1>Kullanıcı Sözleşmesi</h1><p class="updated">28 Kasım 2026</p></div></section>
+<div class="sw legal-grid">
+<aside class="toc"><details id="toc"><summary>İçindekiler</summary><nav><a href="#b1">1. Taraflar ve Hizmet Sağlayıcı Bilgileri</a><a href="#b2">2. Tanımlar</a><a href="#b3">3. Hizmetin Niteliği</a><a href="#b4">4. Üyelik ve Hesap Güvenliği</a><a href="#b5">5. Kullanıcı Yükümlülükleri</a><a href="#b6">6. Topluluk Kuralları ve Yorumlar</a><a href="#b7">7. Sanal Coin ve Puan</a><a href="#b8">8. Maç Verileri ve Sonuçlandırma</a><a href="#b9">9. Sıralama ve Ödüller</a><a href="#b10">10. Ücretli Paketler</a><a href="#b11">11. Bildirimler ve İletişim</a><a href="#b12">12. Hizmetin Değiştirilmesi ve Kesintiler</a><a href="#b13">13. Sorumluluğun Sınırları</a><a href="#b14">14. Fikri Mülkiyet</a><a href="#b15">15. Hesabın Silinmesi, Askıya Alınması ve Sözleşmenin Sona Ermesi</a><a href="#b16">16. Kişisel Veriler</a><a href="#b17">17. Sözleşme Değişiklikleri</a><a href="#b18">18. Uygulanacak Hukuk ve Uyuşmazlıkların Çözümü</a><a href="#b19">19. Delil ve Yürürlük</a></nav></details></aside>
 <article class="legal">
 
-<h1>Kullanıcı Sözleşmesi</h1>
-<div class="updated">28 Kasım 2026</div>
-<h2>1. Taraflar ve Hizmet Sağlayıcı Bilgileri</h2>
+<section id="b1"><h2>1. Taraflar ve Hizmet Sağlayıcı Bilgileri</h2>
 <p>Bu Kullanıcı Sözleşmesi (&quot;Sözleşme&quot;), WinwayStats mobil uygulaması, web sürümü ve winwaystats.com sitesinin (birlikte &quot;Uygulama&quot;) sahibi Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi (&quot;WinwayStats&quot;) ile Uygulama'ya üye olan gerçek kişi (&quot;Kullanıcı&quot;) arasında, Kullanıcı'nın üyelik sırasında Sözleşme'yi elektronik ortamda onaylamasıyla kurulur.</p>
 <p>Unvan: Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</p>
 <p>Adres: Kınıklı Mah. 6021 Sok. No:59/7 Pamukkale / Denizli</p>
 <p>Vergi dairesi ve numarası: Pamukkale Vergi Dairesi, 8131516608</p>
 <p>MERSİS numarası: 0813151660800001</p>
 <p>KEP adresi: winway@hs01.kep.tr</p>
-<p>E-posta: info@winway.com.tr</p>
-<h2>2. Tanımlar</h2>
-<p class="item">• Coin: Uygulama içinde kupon oluşturmak için kullanılan, her ayın 1'inde hesaba 50.000 olarak tanımlanan sanal birim. Para ya da para değerinde bir hak değildir.</p>
-<p class="item">• Puan: Kuponların sonucuna göre hesaplanan ve sıralamayı belirleyen sanal ölçü.</p>
-<p class="item">• Kupon: Kullanıcı'nın coin kullanarak seçtiği maç sonuçlarından oluşan sanal tahmin kaydı.</p>
-<p class="item">• Pisagol: WinwayStats'ın istatistiksel modeli tarafından Uygulama'da paylaşılan örnek tahminler.</p>
-<p class="item">• Kişisel Pisagol: Kullanıcı'nın kendi seçtiği lig, takım ve kurallarla kurduğu, tahminlerini yalnızca kendisinin görebildiği ve kendine ait ayrı bir sanal coin bakiyesiyle Uygulama içinde örnek tahmin oluşturan araç.</p>
-<p class="item">• Paket (Winway Plus): Ek analiz araçlarına ve paket açıklamasında belirtilen ek görünümlere belirli bir süre erişim sağlayan üyelik. Paket ücretli satın alınabilir; deneme, promosyon ya da ödül olarak da verilebilir.</p>
-<h2>3. Hizmetin Niteliği</h2>
+<p>E-posta: info@winway.com.tr</p></section>
+<section id="b2"><h2>2. Tanımlar</h2>
+<p class="item">Coin: Uygulama içinde kupon oluşturmak için kullanılan, her ayın 1'inde hesaba 50.000 olarak tanımlanan sanal birim. Para ya da para değerinde bir hak değildir.</p>
+<p class="item">Puan: Kuponların sonucuna göre hesaplanan ve sıralamayı belirleyen sanal ölçü.</p>
+<p class="item">Kupon: Kullanıcı'nın coin kullanarak seçtiği maç sonuçlarından oluşan sanal tahmin kaydı.</p>
+<p class="item">Pisagol: WinwayStats'ın istatistiksel modeli tarafından Uygulama'da paylaşılan örnek tahminler.</p>
+<p class="item">Kişisel Pisagol: Kullanıcı'nın kendi seçtiği lig, takım ve kurallarla kurduğu, tahminlerini yalnızca kendisinin görebildiği ve kendine ait ayrı bir sanal coin bakiyesiyle Uygulama içinde örnek tahmin oluşturan araç.</p>
+<p class="item">Paket (Winway Plus): Ek analiz araçlarına ve paket açıklamasında belirtilen ek görünümlere belirli bir süre erişim sağlayan üyelik. Paket ücretli satın alınabilir; deneme, promosyon ya da ödül olarak da verilebilir.</p></section>
+<section id="b3"><h2>3. Hizmetin Niteliği</h2>
 <p>Uygulama; futbol istatistikleri, sanal coin ile tahmin yapma, sıralama ve Kullanıcı'nın kendi karar davranışını görmesini sağlayan analiz araçları sunan bir davranış farkındalığı platformudur.</p>
 <p>Uygulama'da gerçek para ile bahis, şans oyunu ya da kumar oynatılmaz; para yatırılmaz ve para kazanılmaz. Coin hiçbir şekilde paraya, mala ya da başka bir değere çevrilemez. Puanın parasal değeri yoktur; satılamaz, devredilemez ve paraya çevrilemez. Puan yalnızca Yarışma ve Ödül Kuralları'nda tanımlanan ödüllerin (Uygulama içi paket süresi, hediye çeki ve ürün gibi) talebinde, o kurallardaki şartlarla kullanılabilir.</p>
 <p>Uygulama'da gösterilen oranlar bağımsız veri sağlayıcılardan alınır ve yalnızca sanal puan hesabında kullanılır. WinwayStats herhangi bir bahis şirketinin temsilcisi ya da iş ortağı değildir ve Kullanıcı'yı herhangi bir bahis sitesine yönlendirmez.</p>
 <p>İstatistikler, oranlar ve tahminler (Pisagol dahil) yalnızca bilgi amaçlıdır; bahis, yatırım ya da finansal tavsiye değildir ve doğruluğu garanti edilmez. Kullanıcı bu bilgilere dayanarak Uygulama dışında yaptığı işlemlerden kendisi sorumludur.</p>
-<p>Uygulama psikolojik, tıbbi ya da terapötik bir hizmet sunmaz, teşhis koymaz ve Kullanıcı'nın yerine karar vermez. Kullanıcı kendini zor durumda hissettiğinde Uygulama'da gösterilen destek kuruluşlarına başvurabilir.</p>
-<h2>4. Üyelik ve Hesap Güvenliği</h2>
-<p class="item">• Üye olabilmek için 18 yaşını doldurmuş olmak gerekir. Kullanıcı üyelik sırasında verdiği bilgilerin doğru ve güncel olduğunu kabul eder.</p>
-<p class="item">• Her kişi yalnızca bir hesap açabilir. Hesap kişiseldir; devredilemez, satılamaz ve başkasına kullandırılamaz.</p>
-<p class="item">• Şifrenin gizliliğinden Kullanıcı sorumludur. Hesabın izinsiz kullanıldığını fark eden Kullanıcı durumu gecikmeden info@winway.com.tr adresine bildirir.</p>
-<p class="item">• Kullanıcı adı; başkalarının haklarını ihlal eden, hakaret, nefret söylemi, müstehcenlik ya da reklam içeren ifadelerden oluşamaz. WinwayStats bu nitelikteki kullanıcı adlarını Kullanıcı'ya bildirerek değiştirebilir.</p>
-<h2>5. Kullanıcı Yükümlülükleri</h2>
+<p>Uygulama psikolojik, tıbbi ya da terapötik bir hizmet sunmaz, teşhis koymaz ve Kullanıcı'nın yerine karar vermez. Kullanıcı kendini zor durumda hissettiğinde Uygulama'da gösterilen destek kuruluşlarına başvurabilir.</p></section>
+<section id="b4"><h2>4. Üyelik ve Hesap Güvenliği</h2>
+<p class="item">Üye olabilmek için 18 yaşını doldurmuş olmak gerekir. Kullanıcı üyelik sırasında verdiği bilgilerin doğru ve güncel olduğunu kabul eder.</p>
+<p class="item">Her kişi yalnızca bir hesap açabilir. Hesap kişiseldir; devredilemez, satılamaz ve başkasına kullandırılamaz.</p>
+<p class="item">Şifrenin gizliliğinden Kullanıcı sorumludur. Hesabın izinsiz kullanıldığını fark eden Kullanıcı durumu gecikmeden info@winway.com.tr adresine bildirir.</p>
+<p class="item">Kullanıcı adı; başkalarının haklarını ihlal eden, hakaret, nefret söylemi, müstehcenlik ya da reklam içeren ifadelerden oluşamaz. WinwayStats bu nitelikteki kullanıcı adlarını Kullanıcı'ya bildirerek değiştirebilir.</p></section>
+<section id="b5"><h2>5. Kullanıcı Yükümlülükleri</h2>
 <p>Kullanıcı;</p>
-<p class="item">• Uygulama'yı yürürlükteki mevzuata ve bu Sözleşme'ye uygun kullanmayı,</p>
-<p class="item">• Başka kullanıcıların hesaplarını kullanmamayı, birden fazla hesap açmamayı, sıralamayı ya da puanları etkilemek amacıyla başka hesaplarla iş birliği yapmamayı,</p>
-<p class="item">• Bot, otomatik yazılım ya da veri kazıma (scraping) araçları kullanmamayı; Uygulama'nın kodunu çözmeye, kopyalamaya ya da güvenlik önlemlerini aşmaya çalışmamayı,</p>
-<p class="item">• Uygulama'daki verileri ve içerikleri izin almadan ticari amaçla çoğaltmamayı, yayımlamamayı,</p>
-<p class="item">• Uygulama'da fark ettiği bir hatayı (oran, sonuç, bakiye vb.) kendi lehine kullanmamayı ve WinwayStats'a bildirmeyi,</p>
-<p class="item">• Uygulama'ya ve diğer kullanıcılara zarar verecek girişimlerde bulunmamayı kabul eder.</p>
-<h2>6. Topluluk Kuralları ve Yorumlar</h2>
+<p class="item">Uygulama'yı yürürlükteki mevzuata ve bu Sözleşme'ye uygun kullanmayı,</p>
+<p class="item">Başka kullanıcıların hesaplarını kullanmamayı, birden fazla hesap açmamayı, sıralamayı ya da puanları etkilemek amacıyla başka hesaplarla iş birliği yapmamayı,</p>
+<p class="item">Bot, otomatik yazılım ya da veri kazıma (scraping) araçları kullanmamayı; Uygulama'nın kodunu çözmeye, kopyalamaya ya da güvenlik önlemlerini aşmaya çalışmamayı,</p>
+<p class="item">Uygulama'daki verileri ve içerikleri izin almadan ticari amaçla çoğaltmamayı, yayımlamamayı,</p>
+<p class="item">Uygulama'da fark ettiği bir hatayı (oran, sonuç, bakiye vb.) kendi lehine kullanmamayı ve WinwayStats'a bildirmeyi,</p>
+<p class="item">Uygulama'ya ve diğer kullanıcılara zarar verecek girişimlerde bulunmamayı kabul eder.</p></section>
+<section id="b6"><h2>6. Topluluk Kuralları ve Yorumlar</h2>
 <p>Kullanıcılar maçlara ve takım istatistiği ile takım karşılaştırma sayfalarındaki istatistiklere yorum yazabilir, yorumlara yanıt verebilir, kuponları ve yorumları beğenebilir ve aralarında takip ilişkisi olan kullanıcıları maç yorumlarında @kullanıcıadı biçiminde etiketleyebilir. İstatistik yorumu, Kullanıcı'nın seçtiği bir istatistiğe bağlanır ve o istatistiğin yazıldığı andaki değeriyle birlikte gösterilir; bu yorumlar istatistiğe dayalı gözlem içindir, tavsiye, kesin sonuç iddiası ve kupon paylaşımı içeremez. Kullanıcı yazdığı yorumu silemez; silinmesini isteyebilir, istek moderatör tarafından incelenir. Kullanıcı yazdığı yorumu düzenleyebilir; düzenlenen yorumda düzenleme zamanı ve yorumun yazılmasından ne kadar sonra düzenlendiği herkese gösterilir, maç öncesi ya da canlı yazılıp maç bittikten sonra düzenlenen yorum ayrıca işaretlenir. Önceki metin yalnızca moderasyon için saklanır. İlk yorumdan önce bu kuralların kabulü istenir.</p>
 <p>Yorumlarda şunlar yasaktır: hakaret, küfür, nefret söylemi ve ayrımcılık; taciz, tehdit ve zorbalık; cinsel içerik; spam, reklam ve bağlantı paylaşımı; Kullanıcı'nın kendisine ya da başkasına ait kişisel bilgilerin (telefon, e-posta, adres vb.) paylaşılması; bahis ve kumar sitelerinin tanıtımı ya da bu sitelere yönlendirme; hukuka aykırı her türlü içerik.</p>
 <p>Yorumlar yayımlanmadan önce otomatik bir filtreden geçer; kurallara aykırı bulunan yorum yayımlanmaz. Her kullanıcı bir yorumu şikâyet edebilir ve bir kullanıcıyı engelleyebilir; engellenen kullanıcının yorumları engelleyene gösterilmez ve engellenen kullanıcı engelleyeni etiketleyemez. Birden fazla kullanıcının şikâyet ettiği yorum incelenene kadar gizlenebilir.</p>
 <p>WinwayStats ve WinwayStats'ın görevlendirdiği gönüllü moderatörler kurallara aykırı yorumları gizleyebilir; WinwayStats bu yorumları silebilir. Kurallara aykırı davranan Kullanıcı'nın yorum yazma hakkı süreli ya da süresiz olarak kaldırılabilir; ağır ya da tekrarlanan ihlallerde hesabın askıya alınması ve kapatılmasına ilişkin hükümler uygulanır. Yorumun gizlenmesi ya da yorum yasağı Kullanıcı'ya Uygulama içinde bildirilir; Kullanıcı Uygulama'daki geri bildirim kartından ya da info@winway.com.tr adresinden itiraz edebilir.</p>
 <p>Yorumların içeriğinden yazan Kullanıcı sorumludur; yorumlar WinwayStats'ın görüşünü yansıtmaz. Kullanıcı, yorumlarının Uygulama'da diğer kullanıcılara gösterilmesi için WinwayStats'a ücretsiz ve hesabı silinene kadar süren bir kullanım izni verir.</p>
-<p>Profil fotoğrafı: Kullanıcı, profil fotoğrafı olarak yüklediği görselden tek başına sorumludur. Başkasına ait ya da başkasını gösteren izinsiz görseller ile müstehcen, hakaret, nefret, şiddet, bahis veya reklam içeren ya da hukuka aykırı görseller yüklenemez. Yüklenen fotoğraf diğer kullanıcılara görünür. WinwayStats fotoğrafları önceden denetlemez; bildirilen ya da bu maddeye aykırı olduğu anlaşılan fotoğrafı bildirimde bulunmadan gizleyebilir veya kaldırabilir. Tekrarlayan ihlalde fotoğraf yükleme hakkı kapatılabilir.</p>
-<h2>7. Sanal Coin ve Puan</h2>
+<p>Profil fotoğrafı: Kullanıcı, profil fotoğrafı olarak yüklediği görselden tek başına sorumludur. Başkasına ait ya da başkasını gösteren izinsiz görseller ile müstehcen, hakaret, nefret, şiddet, bahis veya reklam içeren ya da hukuka aykırı görseller yüklenemez. Yüklenen fotoğraf diğer kullanıcılara görünür. WinwayStats fotoğrafları önceden denetlemez; bildirilen ya da bu maddeye aykırı olduğu anlaşılan fotoğrafı bildirimde bulunmadan gizleyebilir veya kaldırabilir. Tekrarlayan ihlalde fotoğraf yükleme hakkı kapatılabilir.</p></section>
+<section id="b7"><h2>7. Sanal Coin ve Puan</h2>
 <p>Coin ve puan tamamen sanaldır ve gerçek para karşılığı yoktur. Satın alınamaz, satılamaz, devredilemez, paraya çevrilemez, miras yoluyla geçmez ve Kullanıcı'nın mülkiyetinde bir varlık oluşturmaz; Kullanıcı'ya yalnızca Uygulama içinde kullanım imkânı verir.</p>
 <p>Onaylanan kupon değiştirilemez ve silinemez; kupon geçmişi gizlenemez. Bu kural, Uygulama'nın davranış farkındalığı amacının bir parçasıdır.</p>
 <p>Teknik bir hata, veri sağlayıcı hatası ya da sonucun sonradan düzeltilmesi hâlinde WinwayStats, ilgili kuponları resmi sonuçlara göre yeniden sonuçlandırabilir ve coin ile puanı buna göre düzeltebilir.</p>
-<p>Kişisel Pisagol ayrı bir sanal hesaptır: her ayın 1'inde 50.000 coin ile başlar, oyuncu sıralamasına ve ödüllere katılmaz, coin'i Kullanıcı'nın hesabına aktarılamaz. Kişisel Pisagol'ün tahminleri yalnızca Kullanıcı'ya gösterilir; ödülsüz aylık Pisagol sıralamasında Kullanıcı'nın kullanıcı adıyla birlikte yalnızca toplu sonuçları (tahmin sayısı, kazanan ve kaybeden sayısı, getiri, net coin, puan) diğer kullanıcılara gösterilir. Kişisel Pisagol yalnızca Kullanıcı'nın belirlediği kurallara göre kendi sanal bakiyesiyle kupon oluşturur; Kullanıcı'nın hesabından kupon oynamaz. Paket süresi sona erdiğinde yeni tahmin oluşturmaz; ayarları ve geçmişi saklanır. Kullanıcı'nın hesabı silindiğinde kişisel Pisagol ve kuponları da silinir.</p>
-<h2>8. Maç Verileri ve Sonuçlandırma</h2>
+<p>Kişisel Pisagol ayrı bir sanal hesaptır: her ayın 1'inde 50.000 coin ile başlar, oyuncu sıralamasına ve ödüllere katılmaz, coin'i Kullanıcı'nın hesabına aktarılamaz. Kişisel Pisagol'ün tahminleri yalnızca Kullanıcı'ya gösterilir; ödülsüz aylık Pisagol sıralamasında Kullanıcı'nın kullanıcı adıyla birlikte yalnızca toplu sonuçları (tahmin sayısı, kazanan ve kaybeden sayısı, getiri, net coin, puan) diğer kullanıcılara gösterilir. Kişisel Pisagol yalnızca Kullanıcı'nın belirlediği kurallara göre kendi sanal bakiyesiyle kupon oluşturur; Kullanıcı'nın hesabından kupon oynamaz. Paket süresi sona erdiğinde yeni tahmin oluşturmaz; ayarları ve geçmişi saklanır. Kullanıcı'nın hesabı silindiğinde kişisel Pisagol ve kuponları da silinir.</p></section>
+<section id="b8"><h2>8. Maç Verileri ve Sonuçlandırma</h2>
 <p>Maç, oran ve istatistik verileri üçüncü taraf veri sağlayıcılardan alınır; gecikme, eksiklik ya da hata olabilir.</p>
 <p>Kuponlar, veri sağlayıcının bildirdiği resmi sonuçlara göre ve Uygulama'daki Kurallar bölümünde açıklanan esaslarla sonuçlandırılır. Maç ertelenir ya da iptal edilirse veya sonuçlandırma için gereken veri elde edilemezse ilgili seçim iade edilir.</p>
-<p>Ödül talebi kayıtları ve teslim bilgileri, vergi ve ticari mevzuat gereği teslim tarihinden itibaren 10 yıl saklanır; teslimat adresi ve telefon, teslim tamamlanıp itiraz süresi geçince (teslimden 3 ay sonra) silinir.</p>
-<h2>9. Sıralama ve Ödüller</h2>
+<p>Ödül talebi kayıtları ve teslim bilgileri, vergi ve ticari mevzuat gereği teslim tarihinden itibaren 10 yıl saklanır; teslimat adresi ve telefon, teslim tamamlanıp itiraz süresi geçince (teslimden 3 ay sonra) silinir.</p></section>
+<section id="b9"><h2>9. Sıralama ve Ödüller</h2>
 <p>Sıralama yalnızca puana göre belirlenir ve her ayın 1'inde sıfırlanır. Aylık sıralama, bir ay boyunca verilen tahmin kararlarının toplam sonucuna dayalı bir beceri yarışmasıdır; ayrıntılı kurallar, bu Sözleşme'nin ayrılmaz parçası olan Yarışma ve Ödül Kuralları'nda yer alır (Uygulama'da Ayarlar → Yarışma ve Ödül Kuralları; winwaystats.com/yarisma-kurallari).</p>
 <p>Sıralamada iki tür ödül vardır: aylık paket ödülü (şartları sağlayıp aylık sıralamada ilk sıralara giren Kullanıcı'lara Uygulama içi PRO paket süresi) ve fiziki ödüller (şartları sağlayan ayların puanı ayrı bir harcanabilir puan bakiyesine eklenir ve Ödül Dönemi'nde hediye çeki ve ürün gibi ödüller için kullanılır). İki ödül türünün şartları birbirinden farklıdır. Şartlar (bakiye, puan, hesap yaşı, katılım günü), sıra ve eşitlik kuralları, takvim, teslim ve ülke kuralları yalnızca Yarışma ve Ödül Kuralları'nda düzenlenir; bu Sözleşme ile Yarışma ve Ödül Kuralları arasında fark olursa Yarışma ve Ödül Kuralları uygulanır. WinwayStats şartları sonraki aylar için değiştirebilir ve değişikliği yürürlüğe girmeden önce Uygulama'da duyurur; başlamış bir ayın şartları o ay içinde değişmez.</p>
 <p>Ödül olarak para verilmez; WinwayStats bir ödülü nakde, coin'e ya da puana çevirmez. Paket ödülü yalnızca Uygulama içi paket erişimidir ve ücretsizdir; nakde, coin'e ya da başka bir ödüle çevrilemez, başka bir hesaba devredilemez, ücret iadesi ya da cayma hakkı konusu olmaz. Ödül talebi onaylanan Kullanıcı'dan teslim için istenen bilgiler Yarışma ve Ödül Kuralları'nda, bu bilgilerin işlenmesi Gizlilik Politikası'nda açıklanır. WinwayStats'ın yetkili, test ve inceleme hesapları ödül almaz.</p>
@@ -102,8 +115,8 @@
 <p>Aylık sıralamayı ve ödülleri yalnızca WinwayStats düzenler ve verir; katılım ücretsizdir. Her ödül ayı bir takvim ayıdır (Türkiye saati) ve o ayın son günü sona erer.</p>
 <p>Yarışmaya katılmak, puan kazanmak ve şartları sağlayarak ödül talep etmek için ücretli abonelik ya da başka bir ödeme gerekmez. Üyelik türü; aylık coin bütçesini, kuponların puanlandırılmasını, sıralama ve eşitlik kurallarını ve ödül şartlarını değiştirmez. Ücretli abonelik tek başına ödüle hak kazandırmaz ve ödül kazanmayı garanti etmez.</p>
 <p>Temel sıralama bilgileri (kullanıcı adı, sıra, puan ve sıralama tablosundaki özet değerler) ile Kullanıcı'nın kendi kupon geçmişi, puanı, sırası, bakiyesi ve ödül durumu bütün üyelik türlerinde görüntülenebilir. Diğer kullanıcıların ayrıntılı kupon geçmişine ve paylaşıma açık bekleyen kuponlarına erişim üyelik paketine göre farklılık gösterebilir; hangi pakette açık olduğu Paketler ekranında gösterilir. Ödüle esas kesinleşmiş sıralama ile Yarışma ve Ödül Kuralları gereği açıklanan bilgiler (ör. öncelikli talep hakkı bulunan 20 kullanıcı) bütün kullanıcılara gösterilir.</p>
-<p>Apple Inc. ve Google LLC bu sıralamanın ve ödüllerin sponsoru değildir ve bunlarla hiçbir şekilde ilgili değildir.</p>
-<h2>10. Ücretli Paketler</h2>
+<p>Apple Inc. ve Google LLC bu sıralamanın ve ödüllerin sponsoru değildir ve bunlarla hiçbir şekilde ilgili değildir.</p></section>
+<section id="b10"><h2>10. Ücretli Paketler</h2>
 <p>Paketlerin içeriği, süresi ve vergiler dahil fiyatı satın almadan önce Uygulama'da gösterilir. Paketler ek analiz araçları, sadakat rozeti ve profil kartı görünüm seçenekleri sağlar.</p>
 <p>Paket açıklamasında belirtilmişse paket, diğer kullanıcıların ayrıntılı kupon geçmişi ve paylaşıma açık bekleyen kuponları gibi ek görünümlere de erişim sağlar. Bu erişim diğer kullanıcıların gizlilik ve paylaşım tercihlerini genişletmez; yalnızca Gizlilik Politikası'na göre diğer kullanıcılara gösterilebilen bilgileri kapsar.</p>
 <p>Satın alma, uygulama mağazası (Google Play, App Store) ya da WinwayStats'ın anlaştığı lisanslı ödeme kuruluşu aracılığıyla yapılır; kart bilgileri WinwayStats'a ulaşmaz. Uygulama mağazası üzerinden yapılan satın almalarda ödeme, iade ve iptal işlemleri ayrıca ilgili mağazanın kurallarına tabidir.</p>
@@ -114,44 +127,49 @@
 <p>Google Play'de Kullanıcı paketini değiştirdiğinde eski paket hemen sona erer ve kalan süresinin değeri, Google Play'in kurallarına göre yeni pakete süre olarak eklenir. App Store'da Apple'ın kuralları geçerlidir: üst pakete geçiş hemen, alt pakete geçiş bir sonraki yenilemede başlar. Aynı hesapta aynı anda yalnızca bir paket etkin olabilir.</p>
 <p>Fiyat değişikliklerinde Kullanıcı, uygulama mağazasının kurallarına uygun olarak önceden bilgilendirilir. Satın almanın doğrulanması ve yenileme ile iptal bilgisinin WinwayStats'a iletilmesi için RevenueCat Inc. hizmeti kullanılır.</p>
 <p>Yeni üyelere 11 günlük (264 saat) ücretsiz deneme süresi tanınır. Deneme süresi ücretli aboneliğe kendiliğinden dönüşmez; süre sonunda paket satın almayan Kullanıcı ücretsiz kullanımla devam eder. Deneme süresi her cihazda yalnızca o cihazda ilk açılan hesaba tanımlanır.</p>
-<p>Deneme süresinde ve promosyon ya da ödül olarak verilen paket süresince ilgili paketin erişimleri açıktır. Süre bitince ücretsiz kullanımın erişimleri geçerli olur; bu, Kullanıcı'nın kendi kupon geçmişini, oynanmış kuponlarını, kazanılmış puanını, sıralamasını ve ödül haklarını etkilemez.</p>
-<h2>11. Bildirimler ve İletişim</h2>
+<p>Deneme süresinde ve promosyon ya da ödül olarak verilen paket süresince ilgili paketin erişimleri açıktır. Süre bitince ücretsiz kullanımın erişimleri geçerli olur; bu, Kullanıcı'nın kendi kupon geçmişini, oynanmış kuponlarını, kazanılmış puanını, sıralamasını ve ödül haklarını etkilemez.</p></section>
+<section id="b11"><h2>11. Bildirimler ve İletişim</h2>
 <p>WinwayStats; hesap, güvenlik ve hizmetle ilgili zorunlu bilgilendirmeleri e-posta ile ya da Uygulama içinden yapar.</p>
-<p>Telefona gönderilen bildirimler varsayılan olarak kapalıdır; yalnızca Kullanıcı'nın açtığı konularda gönderilir ve her zaman kapatılabilir. Kullanıcı'nın ayrıca onayı olmadan ticari elektronik ileti (reklam, kampanya) gönderilmez.</p>
-<h2>12. Hizmetin Değiştirilmesi ve Kesintiler</h2>
+<p>Telefona gönderilen bildirimler varsayılan olarak kapalıdır; yalnızca Kullanıcı'nın açtığı konularda gönderilir ve her zaman kapatılabilir. Kullanıcı'nın ayrıca onayı olmadan ticari elektronik ileti (reklam, kampanya) gönderilmez.</p></section>
+<section id="b12"><h2>12. Hizmetin Değiştirilmesi ve Kesintiler</h2>
 <p>WinwayStats, Uygulama'nın özelliklerini geliştirebilir, değiştirebilir ya da kaldırabilir. Bakım, güncelleme, veri sağlayıcı ya da altyapı kaynaklı kesintiler olabilir; Uygulama'nın kesintisiz ve hatasız çalışacağı garanti edilmez.</p>
-<p>Ücretli paket süresi devam ederken pakete dahil bir özellik kaldırılırsa Kullanıcı'nın mevzuattan doğan hakları saklıdır.</p>
-<h2>13. Sorumluluğun Sınırları</h2>
+<p>Ücretli paket süresi devam ederken pakete dahil bir özellik kaldırılırsa Kullanıcı'nın mevzuattan doğan hakları saklıdır.</p></section>
+<section id="b13"><h2>13. Sorumluluğun Sınırları</h2>
 <p>WinwayStats; veri sağlayıcılardan kaynaklanan hata ve gecikmelerden, Kullanıcı'nın Uygulama dışında aldığı kararlardan ve yaptığı işlemlerden, Kullanıcı'nın cihazından, internet bağlantısından ya da hesap bilgilerini korumamasından kaynaklanan zararlardan sorumlu değildir.</p>
-<p>Bu sınırlama, WinwayStats'ın kastından ya da ağır ihmalinden doğan zararlar ile kanunen sınırlanamayan sorumluluklar için uygulanmaz.</p>
-<h2>14. Fikri Mülkiyet</h2>
+<p>Bu sınırlama, WinwayStats'ın kastından ya da ağır ihmalinden doğan zararlar ile kanunen sınırlanamayan sorumluluklar için uygulanmaz.</p></section>
+<section id="b14"><h2>14. Fikri Mülkiyet</h2>
 <p>Uygulama'daki yazılım, tasarım, metinler, veri derlemeleri, Pisagol modeli, logo ve &quot;WinwayStats&quot; adı WinwayStats'a ya da lisans verenlerine aittir. Kullanıcı'ya yalnızca Uygulama'yı kişisel ve ticari olmayan amaçla kullanma hakkı tanınır.</p>
-<p>Takım, lig ve kulüp adları ile logoları ilgili hak sahiplerine aittir ve Uygulama'da yalnızca maçları tanımlamak amacıyla gösterilir.</p>
-<h2>15. Hesabın Silinmesi, Askıya Alınması ve Sözleşmenin Sona Ermesi</h2>
+<p>Takım, lig ve kulüp adları ile logoları ilgili hak sahiplerine aittir ve Uygulama'da yalnızca maçları tanımlamak amacıyla gösterilir.</p></section>
+<section id="b15"><h2>15. Hesabın Silinmesi, Askıya Alınması ve Sözleşmenin Sona Ermesi</h2>
 <p>Kullanıcı hesabını istediği zaman Uygulama'dan ya da winwaystats.com sitesinden silebilir. Silme talebinden sonra hesap 30 gün bekler; bu sürede tekrar giriş yapılırsa talep iptal olur. Ayrıntılar Gizlilik Politikası'ndadır.</p>
 <p>Kullanıcı'nın bu Sözleşme'ye aykırı davranması hâlinde WinwayStats, aykırılığın ağırlığına göre Kullanıcı'yı uyarabilir, ilgili kupon ve puanları geçersiz sayabilir, hesabı geçici olarak askıya alabilir ya da kapatabilir. Bu işlem gerekçesiyle birlikte Kullanıcı'ya bildirilir; Kullanıcı info@winway.com.tr adresine itiraz edebilir.</p>
-<p>Hesabın silinmesi, uygulama mağazasından alınan aboneliği kendiliğinden iptal etmez; ücretin alınmaya devam etmemesi için Kullanıcı aboneliğini hesabı silmeden önce App Store ya da Google Play üzerinden iptal etmelidir.</p>
-<h2>16. Kişisel Veriler</h2>
-<p>Kullanıcı'nın kişisel verileri, Gizlilik Politikası ve KVKK Aydınlatma Metni'nde açıklandığı şekilde, 6698 sayılı Kişisel Verilerin Korunması Kanunu'na uygun olarak işlenir.</p>
-<h2>17. Sözleşme Değişiklikleri</h2>
+<p>Hesabın silinmesi, uygulama mağazasından alınan aboneliği kendiliğinden iptal etmez; ücretin alınmaya devam etmemesi için Kullanıcı aboneliğini hesabı silmeden önce App Store ya da Google Play üzerinden iptal etmelidir.</p></section>
+<section id="b16"><h2>16. Kişisel Veriler</h2>
+<p>Kullanıcı'nın kişisel verileri, Gizlilik Politikası ve KVKK Aydınlatma Metni'nde açıklandığı şekilde, 6698 sayılı Kişisel Verilerin Korunması Kanunu'na uygun olarak işlenir.</p></section>
+<section id="b17"><h2>17. Sözleşme Değişiklikleri</h2>
 <p>WinwayStats bu Sözleşme'yi mevzuattaki ya da hizmetteki değişiklikler nedeniyle güncelleyebilir. Kullanıcı'nın aleyhine olan önemli değişiklikler, yürürlüğe girmeden en az 15 gün önce Uygulama içinde ya da e-posta ile bildirilir.</p>
-<p>Değişikliği kabul etmeyen Kullanıcı hesabını silerek Sözleşme'yi sona erdirebilir; ücretli paketi varsa kalan süreye ilişkin mevzuattan doğan hakları saklıdır. Güncel metin ve güncelleme tarihi Uygulama'da ve winwaystats.com'da yayımlanır.</p>
-<h2>18. Uygulanacak Hukuk ve Uyuşmazlıkların Çözümü</h2>
+<p>Değişikliği kabul etmeyen Kullanıcı hesabını silerek Sözleşme'yi sona erdirebilir; ücretli paketi varsa kalan süreye ilişkin mevzuattan doğan hakları saklıdır. Güncel metin ve güncelleme tarihi Uygulama'da ve winwaystats.com'da yayımlanır.</p></section>
+<section id="b18"><h2>18. Uygulanacak Hukuk ve Uyuşmazlıkların Çözümü</h2>
 <p>Bu Sözleşme Türk hukukuna tabidir.</p>
 <p>Tüketici sıfatını taşıyan Kullanıcılar, Ticaret Bakanlığı'nca her yıl belirlenen parasal sınırlar içinde yerleşim yerlerindeki ya da işlemin yapıldığı yerdeki Tüketici Hakem Heyeti'ne, bu sınırları aşan uyuşmazlıklarda Tüketici Mahkemeleri'ne başvurabilir.</p>
-<p>Tüketici sıfatını taşımayan Kullanıcılarla doğacak uyuşmazlıklarda Denizli Mahkemeleri ve İcra Daireleri yetkilidir.</p>
-<h2>19. Delil ve Yürürlük</h2>
+<p>Tüketici sıfatını taşımayan Kullanıcılarla doğacak uyuşmazlıklarda Denizli Mahkemeleri ve İcra Daireleri yetkilidir.</p></section>
+<section id="b19"><h2>19. Delil ve Yürürlük</h2>
 <p>Uyuşmazlıklarda WinwayStats'ın elektronik kayıtları (sunucu, kupon ve işlem kayıtları), aksinin ispatı mümkün olmak üzere delil olarak kullanılabilir.</p>
 <p>Sözleşme, Kullanıcı'nın üyelik sırasında elektronik ortamda onay vermesiyle yürürlüğe girer ve hesap silininceye kadar geçerlidir. Kullanıcı Sözleşme'nin güncel haline Uygulama'nın Ayarlar bölümünden ve winwaystats.com'dan her zaman ulaşabilir.</p>
-<p>Sözleşme'nin Türkçe metni esastır; diğer dillerdeki metinler bilgi amaçlıdır.</p>
+<p>Sözleşme'nin Türkçe metni esastır; diğer dillerdeki metinler bilgi amaçlıdır.</p></section>
 </article>
-</div></main>
-<footer class="site"><div class="wrap">
-  <nav><a href="/gizlilik">Gizlilik Politikası</a><a href="/kullanici-sozlesmesi">Kullanıcı Sözleşmesi</a><a href="/kvkk">KVKK Aydınlatma Metni</a><a href="/hakkimizda">Hakkımızda</a><a href="/on-bilgilendirme">Ön Bilgilendirme Formu</a><a href="/mesafeli-satis">Mesafeli Satış Sözleşmesi</a><a href="/yarisma-kurallari">Yarışma ve Ödül Kuralları</a><a href="#" data-cerez="ayar">Çerez tercihleri</a><a href="mailto:info@winway.com.tr">İletişim: info@winway.com.tr</a></nav>
-  <div>© 2026 Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi · MERSİS 0813151660800001 · KEP winway@hs01.kep.tr</div>
-</div></footer>
+</div>
+</main>
+<footer class="foot">
+  <div class="foot-brand"><b>WinwayStats</b><span>Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</span><span>MERSİS 0813151660800001</span><span>KEP winway@hs01.kep.tr</span><span>© 2026 · 18+ · Gerçek Para Yok</span></div>
+  <nav aria-label="Hesap ve içerik"><h3>Hesap ve içerik</h3><a href="/yazilar">Yazılar</a><a href="/verilerim">Verilerim</a><a href="/hesap-silme">Hesap Silme</a><a href="mailto:info@winway.com.tr">İletişim</a></nav>
+  <nav aria-label="Kurumsal"><h3>Kurumsal</h3><a href="/hakkimizda">Hakkımızda</a><a href="/yarisma-kurallari">Yarışma ve Ödül Kuralları</a><a href="/mesafeli-satis">Mesafeli Satış Sözleşmesi</a><a href="/on-bilgilendirme">Ön Bilgilendirme Formu</a></nav>
+  <nav aria-label="Yasal"><h3>Yasal</h3><a href="/gizlilik">Gizlilik Politikası</a><a href="/kvkk">KVKK Aydınlatma Metni</a><a href="/kullanici-sozlesmesi">Kullanıcı Sözleşmesi</a><a href="#" data-cerez="ayar">Çerez tercihleri</a></nav>
+</footer>
+<link rel="stylesheet" href="/cerez.css?v=844dd70211">
 <div id="cerez-bant" class="cerez" role="region" aria-label="Çerez tercihleri" hidden><div class="wrap"><p>Reklamlarımızın etkisini ölçmek için çerez kullanıyoruz. Kabul etmezsen bu çerezler yüklenmez. <a href="/gizlilik">Gizlilik Politikası</a></p><div class="cerez-btns"><button type="button" class="secondary" data-cerez="red">Reddet</button><button type="button" class="secondary" data-cerez="kabul">Kabul et</button></div></div></div>
 <script src="/cerez.js?v=80df89eff5" data-pixel="1210208118245576" defer></script>
+<script src="/site.js?v=2fccc3d2f5" defer></script>
 
 </body>
 </html>

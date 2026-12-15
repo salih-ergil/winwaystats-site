@@ -5,10 +5,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Cyg1qhKVyS1XvSyd+hQMhN5/E6YljDWuiMbT4Kj6vO4=' https://challenges.cloudflare.com https://connect.facebook.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://gvpyzzcbcvlwrqhcnrqf.supabase.co https://www.facebook.com; connect-src 'self' https://gvpyzzcbcvlwrqhcnrqf.supabase.co wss://gvpyzzcbcvlwrqhcnrqf.supabase.co https://challenges.cloudflare.com https://connect.facebook.net https://www.facebook.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>if(top!==self){document.documentElement.style.display='none';top.location=self.location.href;}</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Condizioni d'uso · WinwayStats</title>
 <meta name="description" content="WinwayStats: previsioni sul calcio senza denaro reale e consapevolezza del proprio comportamento.">
-<meta name="theme-color" content="#1d211d">
+<meta name="theme-color" content="#0b110c">
 <meta name="facebook-domain-verification" content="mmcepxg8l0q2dr0wh0cwvobyrvut7m">
 <link rel="icon" href="/favicon.png">
 <link rel="canonical" href="https://winwaystats.com/it/kullanici-sozlesmesi">
@@ -30,70 +30,83 @@
 <meta property="og:image" content="https://winwaystats.com/icon.png">
 <meta property="og:locale" content="it_IT">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/style.css">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/Montserrat.woff2" crossorigin>
+<link rel="stylesheet" href="/ortak.css?v=646709d2c9">
+<link rel="stylesheet" href="/sayfa.css?v=b2657ca6cf">
 </head>
-<body>
-<header class="site"><div class="wrap">
-  <a class="brand" href="/it"><img src="/icon.png" alt="" width="32" height="32">WinwayStats</a>
-  <nav class="main"><a href="/it">Home</a><a href="/it/yazilar">Articoli</a><a href="/it/verilerim">I miei dati</a><a href="/it/hesap-silme">Elimina account</a></nav>
-  <div class="langs"><a href="/kullanici-sozlesmesi" hreflang="tr">TR</a><a href="/en/kullanici-sozlesmesi" hreflang="en">EN</a><a href="/de/kullanici-sozlesmesi" hreflang="de">DE</a><a href="/ru/kullanici-sozlesmesi" hreflang="ru">RU</a><a href="/es/kullanici-sozlesmesi" hreflang="es">ES</a><a href="/fr/kullanici-sozlesmesi" hreflang="fr">FR</a><a href="/pt/kullanici-sozlesmesi" hreflang="pt">PT</a><a href="/it/kullanici-sozlesmesi" hreflang="it" aria-current="true">IT</a><a href="/pl/kullanici-sozlesmesi" hreflang="pl">PL</a></div>
-</div></header>
-<main><div class="wrap">
+<body class="ic">
+<div class="spot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a class="brand" href="/it"><img src="/img/simge.png" alt="" width="34" height="34"><span>Winway<b>Stats</b></span></a>
+  <nav class="links"><a href="/it">Home</a><a href="/it/yazilar">Articoli</a><a href="/it/verilerim">I miei dati</a><a href="/it/hesap-silme">Elimina account</a></nav>
+  <div class="nav-right">
+    <a class="btn btn-sm magnet" href="/it#indir"><span class="uzun">Scarica gratis</span><span class="kisa">Scarica</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu" data-open="Menu" data-close="Chiudi menu"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden><div class="menu-in">
+  <div class="menu-main"><a href="/it/yazilar"><b>Articoli</b></a><a href="/it/verilerim"><b>I miei dati</b></a><a href="/it/hesap-silme"><b>Elimina account</b></a><a href="mailto:info@winway.com.tr"><b>Contatti</b><span>info@winway.com.tr</span></a></div>
+  <div class="menu-cols"><div><h3>Account e contenuti</h3><a href="/it">Home</a><a href="/it/yazilar">Articoli</a><a href="/it/verilerim">I miei dati</a><a href="/it/hesap-silme">Elimina account</a></div><div><h3>Azienda e note legali</h3><a href="/it/hakkimizda">Chi siamo</a><a href="/it/yarisma-kurallari">Regole del concorso e dei premi</a><a href="/it/gizlilik">Informativa sulla privacy</a><a href="/it/kvkk">Informativa KVKK</a><a href="/it/kullanici-sozlesmesi" aria-current="page">Condizioni d'uso</a></div></div>
+  <div class="menu-lang"><a href="/kullanici-sozlesmesi" hreflang="tr">TR</a><a href="/en/kullanici-sozlesmesi" hreflang="en">EN</a><a href="/de/kullanici-sozlesmesi" hreflang="de">DE</a><a href="/ru/kullanici-sozlesmesi" hreflang="ru">RU</a><a href="/es/kullanici-sozlesmesi" hreflang="es">ES</a><a href="/fr/kullanici-sozlesmesi" hreflang="fr">FR</a><a href="/pt/kullanici-sozlesmesi" hreflang="pt">PT</a><a href="/it/kullanici-sozlesmesi" hreflang="it" class="on" aria-current="true">IT</a><a href="/pl/kullanici-sozlesmesi" hreflang="pl">PL</a></div>
+</div></div>
+<main id="top">
+<section class="sh"><svg class="sh-pitch" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><line x1="600" y1="0" x2="600" y2="420"/><circle cx="600" cy="210" r="120"/><rect x="-10" y="60" width="200" height="300"/><rect x="1010" y="60" width="200" height="300"/><path d="M190 140 A86 86 0 0 1 190 280"/><path d="M1010 140 A86 86 0 0 0 1010 280"/></g></svg><div class="sw"><p class="eyebrow">Note legali</p><h1>Condizioni d'uso</h1><p class="updated">28 novembre 2026</p></div></section>
+<div class="sw legal-grid">
+<aside class="toc"><details id="toc"><summary>Indice</summary><nav><a href="#b1">1. Parti e informazioni sul fornitore</a><a href="#b2">2. Definizioni</a><a href="#b3">3. Natura del servizio</a><a href="#b4">4. Registrazione e sicurezza dell'account</a><a href="#b5">5. Obblighi dell'Utente</a><a href="#b6">6. Regole della community e commenti</a><a href="#b7">7. Monete virtuali e punti</a><a href="#b8">8. Dati delle partite ed esito delle schedine</a><a href="#b9">9. Classifiche e premi</a><a href="#b10">10. Pacchetti a pagamento</a><a href="#b11">11. Notifiche e comunicazioni</a><a href="#b12">12. Modifiche e interruzioni del servizio</a><a href="#b13">13. Limitazione di responsabilità</a><a href="#b14">14. Proprietà intellettuale</a><a href="#b15">15. Eliminazione, sospensione e chiusura dell'account</a><a href="#b16">16. Dati personali</a><a href="#b17">17. Modifiche alle Condizioni</a><a href="#b18">18. Legge applicabile e risoluzione delle controversie</a><a href="#b19">19. Prova ed entrata in vigore</a></nav></details></aside>
 <article class="legal">
 <div class="notice">Questa traduzione è fornita solo a scopo informativo. Il testo giuridicamente vincolante è quello in turco.</div>
-<h1>Condizioni d'uso</h1>
-<div class="updated">28 novembre 2026</div>
-<h2>1. Parti e informazioni sul fornitore</h2>
+<section id="b1"><h2>1. Parti e informazioni sul fornitore</h2>
 <p>Le presenti Condizioni d'uso (&quot;Condizioni&quot;) sono stipulate tra Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi (&quot;WinwayStats&quot;), titolare dell'app mobile WinwayStats, della sua versione web e del sito winwaystats.com (insieme l'&quot;Applicazione&quot;), e la persona fisica che si registra all'Applicazione (&quot;Utente&quot;), nel momento in cui l'Utente le accetta elettronicamente durante la registrazione.</p>
 <p>Ragione sociale: Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</p>
 <p>Indirizzo: Kınıklı Mah. 6021 Sok. No:59/7 Pamukkale / Denizli, Türkiye</p>
 <p>Ufficio delle imposte e codice fiscale: Pamukkale Vergi Dairesi, 8131516608</p>
 <p>Numero MERSİS: 0813151660800001</p>
 <p>Posta elettronica certificata (KEP): winway@hs01.kep.tr</p>
-<p>E-mail: info@winway.com.tr</p>
-<h2>2. Definizioni</h2>
-<p class="item">• Moneta: unità virtuale usata per creare schedine nell'Applicazione, accreditata sul conto in misura di 50.000 il 1° di ogni mese. Non è denaro né un diritto con valore monetario.</p>
-<p class="item">• Punti: misura virtuale calcolata dai risultati delle schedine, che determina la classifica.</p>
-<p class="item">• Schedina: registrazione virtuale di una previsione composta dagli esiti delle partite scelti dall'Utente usando monete.</p>
-<p class="item">• Pisagol: previsioni di esempio condivise nell'Applicazione dal modello statistico di WinwayStats.</p>
-<p class="item">• Pisagol personale: strumento che l'Utente configura con campionati, squadre e regole a sua scelta, le cui previsioni sono visibili solo all'Utente, che crea previsioni di esempio nell'Applicazione con un proprio saldo virtuale di monete, separato.</p>
-<p class="item">• Pacchetto (Winway Plus): abbonamento che dà accesso, per un periodo determinato, a strumenti di analisi aggiuntivi e alle viste aggiuntive indicate nella descrizione del pacchetto. Il pacchetto può essere acquistato o assegnato come prova, promozione o premio.</p>
-<h2>3. Natura del servizio</h2>
+<p>E-mail: info@winway.com.tr</p></section>
+<section id="b2"><h2>2. Definizioni</h2>
+<p class="item">Moneta: unità virtuale usata per creare schedine nell'Applicazione, accreditata sul conto in misura di 50.000 il 1° di ogni mese. Non è denaro né un diritto con valore monetario.</p>
+<p class="item">Punti: misura virtuale calcolata dai risultati delle schedine, che determina la classifica.</p>
+<p class="item">Schedina: registrazione virtuale di una previsione composta dagli esiti delle partite scelti dall'Utente usando monete.</p>
+<p class="item">Pisagol: previsioni di esempio condivise nell'Applicazione dal modello statistico di WinwayStats.</p>
+<p class="item">Pisagol personale: strumento che l'Utente configura con campionati, squadre e regole a sua scelta, le cui previsioni sono visibili solo all'Utente, che crea previsioni di esempio nell'Applicazione con un proprio saldo virtuale di monete, separato.</p>
+<p class="item">Pacchetto (Winway Plus): abbonamento che dà accesso, per un periodo determinato, a strumenti di analisi aggiuntivi e alle viste aggiuntive indicate nella descrizione del pacchetto. Il pacchetto può essere acquistato o assegnato come prova, promozione o premio.</p></section>
+<section id="b3"><h2>3. Natura del servizio</h2>
 <p>L'Applicazione è una piattaforma di consapevolezza comportamentale che offre statistiche sul calcio, previsioni con monete virtuali, classifiche e strumenti di analisi che permettono all'Utente di vedere il proprio comportamento decisionale.</p>
 <p>Nell'Applicazione non si effettuano scommesse con denaro reale, giochi d'azzardo o giochi a pagamento; non si deposita né si vince denaro. Le monete non possono in alcun modo essere convertite in denaro, beni o altro valore. I punti non hanno valore monetario; non possono essere venduti, trasferiti né convertiti in denaro. I punti possono essere usati solo per richiedere i premi definiti nelle Regole della competizione e dei premi (come tempo di pacchetto nell'app, buoni regalo e prodotti), alle condizioni di quelle regole.</p>
 <p>Le quote mostrate nell'Applicazione provengono da fornitori di dati indipendenti e servono solo a calcolare punti virtuali. WinwayStats non è rappresentante né partner di alcun operatore di scommesse e non indirizza l'Utente verso alcun sito di scommesse.</p>
 <p>Statistiche, quote e previsioni (compreso Pisagol) hanno solo scopo informativo; non costituiscono consulenza sulle scommesse, sugli investimenti o finanziaria e la loro esattezza non è garantita. L'Utente è l'unico responsabile delle azioni che compie fuori dall'Applicazione sulla base di queste informazioni.</p>
-<p>L'Applicazione non fornisce servizi psicologici, medici o terapeutici, non formula diagnosi e non prende decisioni al posto dell'Utente. Se l'Utente si sente in difficoltà, può rivolgersi alle organizzazioni di supporto indicate nell'Applicazione.</p>
-<h2>4. Registrazione e sicurezza dell'account</h2>
-<p class="item">• Per registrarsi occorre avere almeno 18 anni. L'Utente conferma che le informazioni fornite durante la registrazione sono corrette e aggiornate.</p>
-<p class="item">• Ogni persona può aprire un solo account. L'account è personale; non può essere ceduto, venduto né usato da altri.</p>
-<p class="item">• L'Utente è responsabile della riservatezza della propria password. L'Utente che si accorge di un uso non autorizzato del proprio account lo segnala senza ritardo a info@winway.com.tr.</p>
-<p class="item">• I nomi utente non possono ledere i diritti altrui né contenere insulti, incitamento all'odio, oscenità o pubblicità. WinwayStats può modificare tali nomi utente dopo averne informato l'Utente.</p>
-<h2>5. Obblighi dell'Utente</h2>
+<p>L'Applicazione non fornisce servizi psicologici, medici o terapeutici, non formula diagnosi e non prende decisioni al posto dell'Utente. Se l'Utente si sente in difficoltà, può rivolgersi alle organizzazioni di supporto indicate nell'Applicazione.</p></section>
+<section id="b4"><h2>4. Registrazione e sicurezza dell'account</h2>
+<p class="item">Per registrarsi occorre avere almeno 18 anni. L'Utente conferma che le informazioni fornite durante la registrazione sono corrette e aggiornate.</p>
+<p class="item">Ogni persona può aprire un solo account. L'account è personale; non può essere ceduto, venduto né usato da altri.</p>
+<p class="item">L'Utente è responsabile della riservatezza della propria password. L'Utente che si accorge di un uso non autorizzato del proprio account lo segnala senza ritardo a info@winway.com.tr.</p>
+<p class="item">I nomi utente non possono ledere i diritti altrui né contenere insulti, incitamento all'odio, oscenità o pubblicità. WinwayStats può modificare tali nomi utente dopo averne informato l'Utente.</p></section>
+<section id="b5"><h2>5. Obblighi dell'Utente</h2>
 <p>L'Utente si impegna:</p>
-<p class="item">• a usare l'Applicazione nel rispetto della legge applicabile e delle presenti Condizioni,</p>
-<p class="item">• a non usare account di altri utenti, a non aprire più di un account e a non collaborare con altri account per influenzare classifiche o punti,</p>
-<p class="item">• a non usare bot, software automatici o strumenti di estrazione dati; a non tentare di decompilare o copiare l'Applicazione né di aggirarne le misure di sicurezza,</p>
-<p class="item">• a non riprodurre né pubblicare per fini commerciali, senza autorizzazione, dati e contenuti dell'Applicazione,</p>
-<p class="item">• a non sfruttare eventuali errori che nota nell'Applicazione (quote, risultati, saldo ecc.) e a segnalarli a WinwayStats,</p>
-<p class="item">• a non tentare nulla che possa danneggiare l'Applicazione o gli altri utenti.</p>
-<h2>6. Regole della community e commenti</h2>
+<p class="item">a usare l'Applicazione nel rispetto della legge applicabile e delle presenti Condizioni,</p>
+<p class="item">a non usare account di altri utenti, a non aprire più di un account e a non collaborare con altri account per influenzare classifiche o punti,</p>
+<p class="item">a non usare bot, software automatici o strumenti di estrazione dati; a non tentare di decompilare o copiare l'Applicazione né di aggirarne le misure di sicurezza,</p>
+<p class="item">a non riprodurre né pubblicare per fini commerciali, senza autorizzazione, dati e contenuti dell'Applicazione,</p>
+<p class="item">a non sfruttare eventuali errori che nota nell'Applicazione (quote, risultati, saldo ecc.) e a segnalarli a WinwayStats,</p>
+<p class="item">a non tentare nulla che possa danneggiare l'Applicazione o gli altri utenti.</p></section>
+<section id="b6"><h2>6. Regole della community e commenti</h2>
 <p>Gli utenti possono commentare le partite e le statistiche delle pagine statistiche squadra e confronto squadre, rispondere ai commenti, mettere «Mi piace» a schedine e commenti e taggare con @nomeutente, nei commenti alle partite, gli utenti con cui hanno una relazione di follow. Un commento a una statistica è collegato a una statistica scelta dall'Utente ed è mostrato con il valore che aveva al momento della scrittura; questi commenti servono per osservazioni basate sulle statistiche e non possono contenere consigli, affermazioni di esiti certi o condivisione di schedine. L'Utente non può eliminare i propri commenti; può chiederne l'eliminazione, esaminata da un moderatore. L'Utente può modificare i propri commenti; in un commento modificato tutti vedono quando è stato modificato e quanto tempo dopo la scrittura, e un commento scritto prima o durante la partita ma modificato dopo la fine della partita è segnalato a parte. Il testo precedente è conservato solo per la moderazione. Prima del primo commento è richiesta l'accettazione di queste regole.</p>
 <p>Nei commenti sono vietati: insulti, parolacce, incitamento all'odio e discriminazione; molestie, minacce e bullismo; contenuti sessuali; spam, pubblicità e condivisione di link; condivisione di dati personali propri o altrui (telefono, e-mail, indirizzo ecc.); promozione di siti di scommesse e gioco d'azzardo o rinvii a tali siti; qualsiasi contenuto illecito.</p>
 <p>I commenti passano da un filtro automatico prima della pubblicazione; quelli che violano le regole non vengono pubblicati. Ogni utente può segnalare un commento e bloccare un utente; i commenti di un utente bloccato non vengono mostrati a chi l'ha bloccato e l'utente bloccato non può taggarlo. Un commento segnalato da più utenti può essere nascosto fino alla verifica.</p>
 <p>WinwayStats e i moderatori volontari incaricati da WinwayStats possono nascondere i commenti contrari alle regole; WinwayStats può eliminarli. All'Utente che viola le regole può essere revocato il diritto di commentare in modo temporaneo o definitivo; in caso di violazioni gravi o ripetute si applicano le disposizioni sulla sospensione e chiusura dell'account. L'oscuramento di un commento o il divieto di commentare viene notificato all'Utente nell'Applicazione; l'Utente può opporsi tramite la scheda di feedback dell'Applicazione o a info@winway.com.tr.</p>
 <p>L'Utente che scrive un commento è responsabile del suo contenuto; i commenti non riflettono l'opinione di WinwayStats. L'Utente concede a WinwayStats una licenza gratuita, valida fino alla cancellazione dell'account, per mostrare i propri commenti agli altri utenti nell'Applicazione.</p>
-<p>Foto profilo: L'Utente è l'unico responsabile dell'immagine caricata come foto profilo. Non è consentito caricare immagini che appartengono ad altre persone o le ritraggono senza permesso, né immagini con nudità, insulti, odio, violenza, scommesse o pubblicità o comunque illecite. La foto caricata è visibile agli altri utenti. WinwayStats non controlla le foto in anticipo; può nascondere o rimuovere senza preavviso una foto segnalata o ritenuta contraria a questa clausola. In caso di violazioni ripetute, il diritto di caricare foto può essere revocato.</p>
-<h2>7. Monete virtuali e punti</h2>
+<p>Foto profilo: L'Utente è l'unico responsabile dell'immagine caricata come foto profilo. Non è consentito caricare immagini che appartengono ad altre persone o le ritraggono senza permesso, né immagini con nudità, insulti, odio, violenza, scommesse o pubblicità o comunque illecite. La foto caricata è visibile agli altri utenti. WinwayStats non controlla le foto in anticipo; può nascondere o rimuovere senza preavviso una foto segnalata o ritenuta contraria a questa clausola. In caso di violazioni ripetute, il diritto di caricare foto può essere revocato.</p></section>
+<section id="b7"><h2>7. Monete virtuali e punti</h2>
 <p>Monete e punti sono interamente virtuali e non hanno valore in denaro reale. Non possono essere acquistati, venduti, ceduti, convertiti in denaro né trasmessi in eredità e non costituiscono un bene di proprietà dell'Utente; consentono solo l'utilizzo all'interno dell'Applicazione.</p>
 <p>Una schedina confermata non può essere modificata né eliminata e lo storico delle schedine non può essere nascosto. Questa regola fa parte dello scopo di consapevolezza comportamentale dell'Applicazione.</p>
 <p>In caso di errore tecnico, errore del fornitore di dati o correzione successiva di un risultato, WinwayStats può rielaborare le schedine interessate in base ai risultati ufficiali e correggere di conseguenza monete e punti.</p>
-<p>Un Pisagol personale è un conto virtuale separato: inizia con 50.000 monete il 1° di ogni mese, non partecipa alla classifica dei giocatori né ai premi e le sue monete non possono essere trasferite sul conto dell'Utente. Le previsioni del Pisagol personale sono mostrate solo all'Utente; nella classifica mensile dei Pisagol, che non prevede premi, agli altri utenti sono mostrati solo i suoi risultati complessivi (numero di previsioni, vinte e perse, rendimento, monete nette, punti) insieme al nome utente. Un Pisagol personale crea schedine solo con il proprio saldo virtuale secondo le regole stabilite dall'Utente; non gioca schedine dal conto dell'Utente. Alla scadenza del pacchetto non crea nuove previsioni; impostazioni e cronologia vengono conservate. Quando l'account dell'Utente viene eliminato, vengono eliminati anche il Pisagol personale e le sue schedine.</p>
-<h2>8. Dati delle partite ed esito delle schedine</h2>
+<p>Un Pisagol personale è un conto virtuale separato: inizia con 50.000 monete il 1° di ogni mese, non partecipa alla classifica dei giocatori né ai premi e le sue monete non possono essere trasferite sul conto dell'Utente. Le previsioni del Pisagol personale sono mostrate solo all'Utente; nella classifica mensile dei Pisagol, che non prevede premi, agli altri utenti sono mostrati solo i suoi risultati complessivi (numero di previsioni, vinte e perse, rendimento, monete nette, punti) insieme al nome utente. Un Pisagol personale crea schedine solo con il proprio saldo virtuale secondo le regole stabilite dall'Utente; non gioca schedine dal conto dell'Utente. Alla scadenza del pacchetto non crea nuove previsioni; impostazioni e cronologia vengono conservate. Quando l'account dell'Utente viene eliminato, vengono eliminati anche il Pisagol personale e le sue schedine.</p></section>
+<section id="b8"><h2>8. Dati delle partite ed esito delle schedine</h2>
 <p>I dati di partite, quote e statistiche provengono da fornitori terzi; possono verificarsi ritardi, omissioni o errori.</p>
 <p>Le schedine vengono valutate in base ai risultati ufficiali comunicati dal fornitore di dati e ai principi spiegati nella sezione Regole dell'Applicazione. Se una partita viene rinviata o annullata, o se i dati necessari alla valutazione non possono essere ottenuti, la selezione interessata viene rimborsata.</p>
-<p>Le registrazioni delle richieste di premio e i dati di consegna sono conservati per 10 anni dalla data di consegna, come richiesto dalla normativa fiscale e commerciale; indirizzo di consegna e telefono vengono cancellati una volta completata la consegna e trascorso il termine per le contestazioni (3 mesi dopo la consegna).</p>
-<h2>9. Classifiche e premi</h2>
+<p>Le registrazioni delle richieste di premio e i dati di consegna sono conservati per 10 anni dalla data di consegna, come richiesto dalla normativa fiscale e commerciale; indirizzo di consegna e telefono vengono cancellati una volta completata la consegna e trascorso il termine per le contestazioni (3 mesi dopo la consegna).</p></section>
+<section id="b9"><h2>9. Classifiche e premi</h2>
 <p>La classifica è determinata solo dai punti e si azzera il 1º di ogni mese. La classifica mensile è un concorso di abilità basato sul risultato complessivo delle decisioni di pronostico in un mese; le regole dettagliate sono nelle Regole del concorso e dei premi, parte integrante del presente Contratto (nell'Applicazione: Impostazioni → Regole del concorso e dei premi; winwaystats.com/it/yarisma-kurallari).</p>
 <p>In classifica esistono due tipi di premio: il premio mensile in pacchetto (tempo di pacchetto PRO nell'app per gli Utenti che rispettano le condizioni e raggiungono i primi posti della classifica mensile) e i premi fisici (i punti dei mesi che rispettano le condizioni vengono aggiunti a un saldo separato di punti spendibili e usati in un Periodo Premi per premi come buoni regalo e prodotti). I due tipi di premio hanno condizioni diverse. Le condizioni (saldo, punti, anzianità dell'account, giorni di partecipazione), le regole di ordine e di parità, il calendario e le regole di consegna e dei paesi sono stabiliti solo nelle Regole della competizione e dei premi; se il presente Contratto e tali Regole differiscono, si applicano le Regole della competizione e dei premi. WinwayStats può modificare le condizioni per i mesi successivi e annuncia ogni modifica nell'Applicazione prima che entri in vigore; le condizioni di un mese già iniziato non cambiano durante quel mese.</p>
 <p>Non viene dato denaro come premio; WinwayStats non converte un premio in denaro, monete o punti. Il premio in pacchetto è solo un accesso a un pacchetto nell'app ed è gratuito; non può essere convertito in denaro, monete o un altro premio, non può essere trasferito a un altro account e non è soggetto a rimborso né a diritto di recesso. Le informazioni richieste per la consegna all'Utente la cui richiesta è approvata sono descritte nelle Regole della competizione e dei premi, e il loro trattamento nell'Informativa sulla privacy. Gli account del personale, di test e di revisione di WinwayStats non ricevono premi.</p>
@@ -102,8 +115,8 @@
 <p>La classifica mensile e i premi sono organizzati e assegnati esclusivamente da WinwayStats; la partecipazione è gratuita. Ogni mese di premi è un mese di calendario (ora della Turchia) e termina l'ultimo giorno di quel mese.</p>
 <p>Per partecipare alla competizione, guadagnare punti e richiedere un premio rispettando le condizioni non serve un abbonamento a pagamento né alcun altro pagamento. Il tipo di abbonamento non cambia il budget mensile di monete, il punteggio delle schedine, le regole di classifica e di parità né le condizioni dei premi. Un abbonamento a pagamento da solo non dà diritto a un premio e non garantisce di vincerlo.</p>
 <p>Le informazioni di base della classifica (nome utente, posizione, punti e i valori di sintesi della tabella) e lo storico delle schedine, i punti, la posizione, il saldo e lo stato dei premi dell'Utente stesso sono visibili con qualsiasi tipo di abbonamento. L'accesso allo storico dettagliato delle schedine degli altri utenti e alle loro schedine in attesa aperte alla condivisione può variare in base al pacchetto; la schermata Pacchetti indica in quale pacchetto è incluso. La classifica definitiva su cui si basano i premi e le informazioni rese note secondo le Regole della competizione e dei premi (ad es. i 20 utenti con diritto di richiesta prioritario) sono mostrate a tutti gli utenti.</p>
-<p>Apple Inc. e Google LLC non sono sponsor di questa classifica né dei premi e non vi sono coinvolte in alcun modo.</p>
-<h2>10. Pacchetti a pagamento</h2>
+<p>Apple Inc. e Google LLC non sono sponsor di questa classifica né dei premi e non vi sono coinvolte in alcun modo.</p></section>
+<section id="b10"><h2>10. Pacchetti a pagamento</h2>
 <p>Il contenuto, la durata e il prezzo IVA inclusa di ogni pacchetto sono mostrati nell'Applicazione prima dell'acquisto. I pacchetti offrono strumenti di analisi aggiuntivi, un badge fedeltà e opzioni di aspetto per la scheda profilo.</p>
 <p>Se indicato nella descrizione del pacchetto, il pacchetto dà accesso anche a viste aggiuntive come lo storico dettagliato delle schedine degli altri utenti e le loro schedine in attesa aperte alla condivisione. Questo accesso non amplia le scelte di privacy e di condivisione degli altri utenti; riguarda solo le informazioni che, secondo l'Informativa sulla privacy, possono essere mostrate agli altri utenti.</p>
 <p>Gli acquisti avvengono tramite uno store di app (Google Play, App Store) o un istituto di pagamento autorizzato con cui WinwayStats ha un contratto; i dati della carta non arrivano mai a WinwayStats. Per gli acquisti effettuati tramite uno store, pagamento, rimborso e annullamento sono soggetti anche alle regole di quello store.</p>
@@ -114,44 +127,49 @@
 <p>Su Google Play, quando l'Utente cambia pacchetto, il vecchio pacchetto termina subito e il valore del tempo residuo viene aggiunto al nuovo pacchetto sotto forma di tempo, secondo le regole di Google Play. Sull'App Store valgono le regole di Apple: il passaggio a un pacchetto superiore inizia subito, quello a un pacchetto inferiore al rinnovo successivo. Su un account può essere attivo un solo pacchetto alla volta.</p>
 <p>L'Utente viene informato in anticipo delle variazioni di prezzo secondo le regole dello store. RevenueCat Inc. viene utilizzata per verificare gli acquisti e trasmettere a WinwayStats le informazioni su rinnovi e disdette.</p>
 <p>I nuovi iscritti ricevono una prova gratuita di 11 giorni (264 ore). La prova non si trasforma da sola in un abbonamento a pagamento; l'Utente che alla fine della prova non acquista un pacchetto continua con l'uso gratuito. Su ogni dispositivo la prova viene concessa solo al primo account creato su quel dispositivo.</p>
-<p>Durante la prova e per la durata di un pacchetto assegnato come promozione o premio, l'accesso di quel pacchetto è aperto. Alla scadenza vale l'accesso dell'uso gratuito; ciò non incide sullo storico delle schedine dell'Utente, sulle schedine già giocate, sui punti guadagnati, sulla classifica né sui diritti ai premi.</p>
-<h2>11. Notifiche e comunicazioni</h2>
+<p>Durante la prova e per la durata di un pacchetto assegnato come promozione o premio, l'accesso di quel pacchetto è aperto. Alla scadenza vale l'accesso dell'uso gratuito; ciò non incide sullo storico delle schedine dell'Utente, sulle schedine già giocate, sui punti guadagnati, sulla classifica né sui diritti ai premi.</p></section>
+<section id="b11"><h2>11. Notifiche e comunicazioni</h2>
 <p>WinwayStats invia via e-mail o nell'Applicazione le informazioni obbligatorie relative all'account, alla sicurezza e al servizio.</p>
-<p>Le notifiche sul telefono sono disattivate per impostazione predefinita; vengono inviate solo per gli argomenti attivati dall'Utente e possono essere disattivate in qualsiasi momento. Nessun messaggio elettronico commerciale (pubblicità, campagne) viene inviato senza il consenso specifico dell'Utente.</p>
-<h2>12. Modifiche e interruzioni del servizio</h2>
+<p>Le notifiche sul telefono sono disattivate per impostazione predefinita; vengono inviate solo per gli argomenti attivati dall'Utente e possono essere disattivate in qualsiasi momento. Nessun messaggio elettronico commerciale (pubblicità, campagne) viene inviato senza il consenso specifico dell'Utente.</p></section>
+<section id="b12"><h2>12. Modifiche e interruzioni del servizio</h2>
 <p>WinwayStats può migliorare, modificare o rimuovere funzioni dell'Applicazione. Possono verificarsi interruzioni dovute a manutenzione, aggiornamenti, fornitori di dati o infrastruttura; non è garantito un funzionamento ininterrotto e privo di errori.</p>
-<p>Se una funzione inclusa in un pacchetto a pagamento viene rimossa mentre il pacchetto è attivo, restano salvi i diritti di legge dell'Utente.</p>
-<h2>13. Limitazione di responsabilità</h2>
+<p>Se una funzione inclusa in un pacchetto a pagamento viene rimossa mentre il pacchetto è attivo, restano salvi i diritti di legge dell'Utente.</p></section>
+<section id="b13"><h2>13. Limitazione di responsabilità</h2>
 <p>WinwayStats non risponde di errori e ritardi causati dai fornitori di dati, delle decisioni prese o delle azioni compiute dall'Utente fuori dall'Applicazione, né dei danni derivanti dal dispositivo dell'Utente, dalla sua connessione a internet o dalla mancata protezione dei suoi dati di accesso.</p>
-<p>Tale limitazione non si applica ai danni causati da dolo o colpa grave di WinwayStats, né alla responsabilità che non può essere limitata per legge.</p>
-<h2>14. Proprietà intellettuale</h2>
+<p>Tale limitazione non si applica ai danni causati da dolo o colpa grave di WinwayStats, né alla responsabilità che non può essere limitata per legge.</p></section>
+<section id="b14"><h2>14. Proprietà intellettuale</h2>
 <p>Il software, il design, i testi, le raccolte di dati, il modello Pisagol, il logo e il nome &quot;WinwayStats&quot; appartengono a WinwayStats o ai suoi licenzianti. All'Utente è concesso solo il diritto di usare l'Applicazione per scopi personali e non commerciali.</p>
-<p>Nomi e loghi di squadre, campionati e club appartengono ai rispettivi titolari e sono mostrati nell'Applicazione solo per identificare le partite.</p>
-<h2>15. Eliminazione, sospensione e chiusura dell'account</h2>
+<p>Nomi e loghi di squadre, campionati e club appartengono ai rispettivi titolari e sono mostrati nell'Applicazione solo per identificare le partite.</p></section>
+<section id="b15"><h2>15. Eliminazione, sospensione e chiusura dell'account</h2>
 <p>L'Utente può eliminare il proprio account in qualsiasi momento nell'Applicazione o su winwaystats.com. Dopo la richiesta di eliminazione l'account resta in attesa per 30 giorni; accedere durante questo periodo annulla la richiesta. I dettagli sono nell'Informativa sulla privacy.</p>
 <p>Se l'Utente viola le presenti Condizioni, WinwayStats può, a seconda della gravità, avvisare l'Utente, annullare le schedine e i punti interessati, sospendere temporaneamente l'account o chiuderlo. L'Utente viene informato dei motivi e può opporsi scrivendo a info@winway.com.tr.</p>
-<p>L'eliminazione dell'account non annulla automaticamente un abbonamento acquistato tramite uno store di app; per evitare ulteriori addebiti, l'Utente deve disdire l'abbonamento su App Store o Google Play prima di eliminare l'account.</p>
-<h2>16. Dati personali</h2>
-<p>I dati personali dell'Utente sono trattati secondo la legge turca n. 6698 sulla protezione dei dati personali, come descritto nell'Informativa sulla privacy e nell'Informativa KVKK.</p>
-<h2>17. Modifiche alle Condizioni</h2>
+<p>L'eliminazione dell'account non annulla automaticamente un abbonamento acquistato tramite uno store di app; per evitare ulteriori addebiti, l'Utente deve disdire l'abbonamento su App Store o Google Play prima di eliminare l'account.</p></section>
+<section id="b16"><h2>16. Dati personali</h2>
+<p>I dati personali dell'Utente sono trattati secondo la legge turca n. 6698 sulla protezione dei dati personali, come descritto nell'Informativa sulla privacy e nell'Informativa KVKK.</p></section>
+<section id="b17"><h2>17. Modifiche alle Condizioni</h2>
 <p>WinwayStats può aggiornare le presenti Condizioni per modifiche normative o del servizio. Le modifiche rilevanti sfavorevoli all'Utente vengono comunicate nell'Applicazione o via e-mail almeno 15 giorni prima della loro entrata in vigore.</p>
-<p>L'Utente che non accetta una modifica può porre fine alle Condizioni eliminando il proprio account; se ha un pacchetto a pagamento, restano salvi i suoi diritti di legge per il periodo residuo. Il testo vigente e la data di aggiornamento sono pubblicati nell'Applicazione e su winwaystats.com.</p>
-<h2>18. Legge applicabile e risoluzione delle controversie</h2>
+<p>L'Utente che non accetta una modifica può porre fine alle Condizioni eliminando il proprio account; se ha un pacchetto a pagamento, restano salvi i suoi diritti di legge per il periodo residuo. Il testo vigente e la data di aggiornamento sono pubblicati nell'Applicazione e su winwaystats.com.</p></section>
+<section id="b18"><h2>18. Legge applicabile e risoluzione delle controversie</h2>
 <p>Le presenti Condizioni sono regolate dalla legge turca.</p>
 <p>Gli Utenti che agiscono come consumatori possono rivolgersi alla Commissione arbitrale per i consumatori del luogo di residenza o del luogo della transazione, entro i limiti di valore stabiliti ogni anno dal Ministero del Commercio turco, e ai Tribunali dei consumatori per le controversie oltre tali limiti.</p>
-<p>Per le controversie con Utenti che non sono consumatori sono competenti i Tribunali e gli Uffici esecutivi di Denizli.</p>
-<h2>19. Prova ed entrata in vigore</h2>
+<p>Per le controversie con Utenti che non sono consumatori sono competenti i Tribunali e gli Uffici esecutivi di Denizli.</p></section>
+<section id="b19"><h2>19. Prova ed entrata in vigore</h2>
 <p>In caso di controversia, le registrazioni elettroniche di WinwayStats (registri del server, delle schedine e delle operazioni) possono essere usate come prova, salvo prova contraria.</p>
 <p>Le Condizioni entrano in vigore quando l'Utente le accetta elettronicamente durante la registrazione e restano valide fino all'eliminazione dell'account. L'Utente può sempre consultare le Condizioni vigenti nella sezione Impostazioni dell'Applicazione e su winwaystats.com.</p>
-<p>Prevale il testo turco delle Condizioni; i testi in altre lingue hanno solo valore informativo.</p>
+<p>Prevale il testo turco delle Condizioni; i testi in altre lingue hanno solo valore informativo.</p></section>
 </article>
-</div></main>
-<footer class="site"><div class="wrap">
-  <nav><a href="/it/gizlilik">Informativa sulla privacy</a><a href="/it/kullanici-sozlesmesi">Condizioni d'uso</a><a href="/it/kvkk">Informativa KVKK</a><a href="/it/hakkimizda">Chi siamo</a><a href="/it/on-bilgilendirme">Modulo di informazioni precontrattuali</a><a href="/it/mesafeli-satis">Contratto di vendita a distanza</a><a href="/it/yarisma-kurallari">Regole del concorso e dei premi</a><a href="#" data-cerez="ayar">Preferenze cookie</a><a href="mailto:info@winway.com.tr">Contatti: info@winway.com.tr</a></nav>
-  <div>© 2026 Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi · MERSİS 0813151660800001 · KEP winway@hs01.kep.tr</div>
-</div></footer>
+</div>
+</main>
+<footer class="foot">
+  <div class="foot-brand"><b>WinwayStats</b><span>Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</span><span>MERSİS 0813151660800001</span><span>KEP winway@hs01.kep.tr</span><span>© 2026 · 18+ · Niente denaro reale</span></div>
+  <nav aria-label="Account e contenuti"><h3>Account e contenuti</h3><a href="/it/yazilar">Articoli</a><a href="/it/verilerim">I miei dati</a><a href="/it/hesap-silme">Elimina account</a><a href="mailto:info@winway.com.tr">Contatti</a></nav>
+  <nav aria-label="Azienda"><h3>Azienda</h3><a href="/it/hakkimizda">Chi siamo</a><a href="/it/yarisma-kurallari">Regole del concorso e dei premi</a><a href="/it/mesafeli-satis">Contratto di vendita a distanza</a><a href="/it/on-bilgilendirme">Modulo di informazioni precontrattuali</a></nav>
+  <nav aria-label="Note legali"><h3>Note legali</h3><a href="/it/gizlilik">Informativa sulla privacy</a><a href="/it/kvkk">Informativa KVKK</a><a href="/it/kullanici-sozlesmesi">Condizioni d'uso</a><a href="#" data-cerez="ayar">Preferenze cookie</a></nav>
+</footer>
+<link rel="stylesheet" href="/cerez.css?v=844dd70211">
 <div id="cerez-bant" class="cerez" role="region" aria-label="Preferenze cookie" hidden><div class="wrap"><p>Usiamo i cookie per misurare l'efficacia dei nostri annunci. Se non accetti, questi cookie non vengono caricati. <a href="/it/gizlilik">Informativa sulla privacy</a></p><div class="cerez-btns"><button type="button" class="secondary" data-cerez="red">Rifiuta</button><button type="button" class="secondary" data-cerez="kabul">Accetta</button></div></div></div>
 <script src="/cerez.js?v=80df89eff5" data-pixel="1210208118245576" defer></script>
+<script src="/site.js?v=2fccc3d2f5" defer></script>
 
 </body>
 </html>

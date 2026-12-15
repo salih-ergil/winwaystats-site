@@ -5,10 +5,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Cyg1qhKVyS1XvSyd+hQMhN5/E6YljDWuiMbT4Kj6vO4=' 'sha256-dvKPgMcO8901GsxVY6FyT23jdV1aEtVFWw0cb1rrjMk=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://gvpyzzcbcvlwrqhcnrqf.supabase.co; connect-src 'self' https://gvpyzzcbcvlwrqhcnrqf.supabase.co wss://gvpyzzcbcvlwrqhcnrqf.supabase.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>if(top!==self){document.documentElement.style.display='none';top.location=self.location.href;}</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Купон · WinwayStats</title>
 <meta name="description" content="В WinwayStats ты делаешь футбольные прогнозы без реальных денег. Монеты бесплатны и обновляются 1-го числа каждого месяца; их нельзя купить или обменять на деньги.">
-<meta name="theme-color" content="#1d211d">
+<meta name="theme-color" content="#0b110c">
 <meta name="facebook-domain-verification" content="mmcepxg8l0q2dr0wh0cwvobyrvut7m">
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.png">
@@ -21,16 +21,29 @@
 <meta property="og:image" content="https://winwaystats.com/icon.png">
 <meta property="og:locale" content="ru_RU">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/style.css">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/Montserrat.woff2" crossorigin>
+<link rel="stylesheet" href="/ortak.css?v=646709d2c9">
+<link rel="stylesheet" href="/sayfa.css?v=b2657ca6cf">
 </head>
-<body>
-<header class="site"><div class="wrap">
-  <a class="brand" href="/ru"><img src="/icon.png" alt="" width="32" height="32">WinwayStats</a>
-  <nav class="main"><a href="/ru">Главная</a><a href="/ru/yazilar">Статьи</a><a href="/ru/verilerim">Мои данные</a><a href="/ru/hesap-silme">Удаление аккаунта</a></nav>
-  <div class="langs"><a href="/" hreflang="tr">TR</a><a href="/en" hreflang="en">EN</a><a href="/de" hreflang="de">DE</a><a href="/ru" hreflang="ru" aria-current="true">RU</a><a href="/es" hreflang="es">ES</a><a href="/fr" hreflang="fr">FR</a><a href="/pt" hreflang="pt">PT</a><a href="/it" hreflang="it">IT</a><a href="/pl" hreflang="pl">PL</a></div>
-</div></header>
-<main><div class="wrap">
-<h1 id="k-by">Купон</h1>
+<body class="ic">
+<div class="spot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a class="brand" href="/ru"><img src="/img/simge.png" alt="" width="34" height="34"><span>Winway<b>Stats</b></span></a>
+  <nav class="links"><a href="/ru">Главная</a><a href="/ru/yazilar">Статьи</a><a href="/ru/verilerim">Мои данные</a><a href="/ru/hesap-silme">Удаление аккаунта</a></nav>
+  <div class="nav-right">
+    <a class="btn btn-sm magnet" href="/ru#indir"><span class="uzun">Скачать бесплатно</span><span class="kisa">Скачать</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Меню" data-open="Меню" data-close="Закрыть меню"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden><div class="menu-in">
+  <div class="menu-main"><a href="/ru/yazilar"><b>Статьи</b></a><a href="/ru/verilerim"><b>Мои данные</b></a><a href="/ru/hesap-silme"><b>Удаление аккаунта</b></a><a href="mailto:info@winway.com.tr"><b>Контакты</b><span>info@winway.com.tr</span></a></div>
+  <div class="menu-cols"><div><h3>Аккаунт и материалы</h3><a href="/ru">Главная</a><a href="/ru/yazilar">Статьи</a><a href="/ru/verilerim">Мои данные</a><a href="/ru/hesap-silme">Удаление аккаунта</a></div><div><h3>Компания и документы</h3><a href="/ru/hakkimizda">О нас</a><a href="/ru/yarisma-kurallari">Правила соревнования и наград</a><a href="/ru/gizlilik">Политика конфиденциальности</a><a href="/ru/kvkk">Уведомление KVKK</a><a href="/ru/kullanici-sozlesmesi">Пользовательское соглашение</a></div></div>
+  <div class="menu-lang"><a href="/" hreflang="tr">TR</a><a href="/en" hreflang="en">EN</a><a href="/de" hreflang="de">DE</a><a href="/ru" hreflang="ru" class="on" aria-current="true">RU</a><a href="/es" hreflang="es">ES</a><a href="/fr" hreflang="fr">FR</a><a href="/pt" hreflang="pt">PT</a><a href="/it" hreflang="it">IT</a><a href="/pl" hreflang="pl">PL</a></div>
+</div></div>
+<main id="top">
+<section class="sh sh-slim"><svg class="sh-pitch" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><line x1="600" y1="0" x2="600" y2="420"/><circle cx="600" cy="210" r="120"/><rect x="-10" y="60" width="200" height="300"/><rect x="1010" y="60" width="200" height="300"/><path d="M190 140 A86 86 0 0 1 190 280"/><path d="M1010 140 A86 86 0 0 0 1010 280"/></g></svg><div class="sw"><h1 id="k-by">Купон</h1></div></section>
+<div class="sw slim">
 <div id="k-card"><p class="muted">Загрузка…</p></div>
 <section class="card panel k-app">
   <a id="k-open" class="button" href="#" hidden>Открыть в приложении</a>
@@ -39,11 +52,15 @@
   <h2>Скачать приложение</h2>
   <div class="k-stores"><a class="button secondary" href="https://apps.apple.com/app/id6830619789" rel="noopener">App Store</a><a class="button secondary" href="https://play.google.com/store/apps/details?id=com.winwaystats.app" rel="noopener">Google Play</a></div>
 </section>
-</div></main>
-<footer class="site"><div class="wrap">
-  <nav><a href="/ru/gizlilik">Политика конфиденциальности</a><a href="/ru/kullanici-sozlesmesi">Пользовательское соглашение</a><a href="/ru/kvkk">Уведомление KVKK</a><a href="/ru/hakkimizda">О нас</a><a href="/ru/on-bilgilendirme">Предварительная информация</a><a href="/ru/mesafeli-satis">Договор дистанционной продажи</a><a href="/ru/yarisma-kurallari">Правила соревнования и наград</a><a href="mailto:info@winway.com.tr">Контакты: info@winway.com.tr</a></nav>
-  <div>© 2026 Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi · MERSİS 0813151660800001 · KEP winway@hs01.kep.tr</div>
-</div></footer>
+</div>
+</main>
+<footer class="foot">
+  <div class="foot-brand"><b>WinwayStats</b><span>Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</span><span>MERSİS 0813151660800001</span><span>KEP winway@hs01.kep.tr</span><span>© 2026 · 18+ · Без реальных денег</span></div>
+  <nav aria-label="Аккаунт и материалы"><h3>Аккаунт и материалы</h3><a href="/ru/yazilar">Статьи</a><a href="/ru/verilerim">Мои данные</a><a href="/ru/hesap-silme">Удаление аккаунта</a><a href="mailto:info@winway.com.tr">Контакты</a></nav>
+  <nav aria-label="Компания"><h3>Компания</h3><a href="/ru/hakkimizda">О нас</a><a href="/ru/yarisma-kurallari">Правила соревнования и наград</a><a href="/ru/mesafeli-satis">Договор дистанционной продажи</a><a href="/ru/on-bilgilendirme">Предварительная информация</a></nav>
+  <nav aria-label="Документы"><h3>Документы</h3><a href="/ru/gizlilik">Политика конфиденциальности</a><a href="/ru/kvkk">Уведомление KVKK</a><a href="/ru/kullanici-sozlesmesi">Пользовательское соглашение</a></nav>
+</footer>
+<script src="/site.js?v=2fccc3d2f5" defer></script>
 <style>.wc{background:#232C23;border:1.5px solid #3A463A;border-radius:24px;padding:14px;display:grid;gap:12px}.wc.won{border-color:#5CB85F}.wc.lost{border-color:#EF5B51}.wc.void{border-color:#F4E145}.wc-author{display:flex;align-items:center;gap:10px}.wc-av{width:32px;height:32px;border-radius:999px;background:#5B3DF5;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;overflow:hidden;flex:none}.wc-av img{width:100%;height:100%;object-fit:cover}.wc-name{flex:1;font-weight:600;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.wc-brand{letter-spacing:.12em;color:#A0A6A0;font-size:13px;font-weight:600}.wc-head{display:flex;align-items:center;gap:8px;justify-content:space-between}.wc-tag{border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600;background:#2C352C;color:#fff;white-space:nowrap}.wc-tag.won{background:#5CB85F;color:#0F160F}.wc-tag.lost{background:#EF5B51;color:#fff}.wc-tag.void{background:#2F2F1E;color:#F4E145}.wc-date{color:#fff;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.wc-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:6px}.wc-tile{background:#2C352C;border-radius:12px;padding:8px;display:grid;gap:2px;min-width:0}.wc-tile span{font-size:12px;color:#A0A6A0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.wc-tile b{font-size:16px;white-space:nowrap}.wc-legs{background:#1D211D;border-radius:14px;overflow:hidden}.wc-leg{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:12px;border-top:1px solid #2C352C}.wc-leg:first-child{border-top:0}.wc-no{width:26px;height:26px;border-radius:8px;background:#2C352C;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px}.wc-l1{display:flex;justify-content:space-between;gap:8px;align-items:baseline}.wc-l1 b{font-size:15px}.wc-live{color:#5CB85F;font-size:13px;white-space:nowrap}.wc-fin{color:#A0A6A0;font-size:13px;white-space:nowrap}.wc-sub{color:#A0A6A0;font-size:13px;margin-top:2px}.wc-chips{display:flex;gap:6px;align-items:center;margin-top:8px;flex-wrap:wrap}.wc-chip{background:#2C352C;border-radius:999px;padding:4px 10px;font-size:13px;font-weight:600}.wc-pick{background:#1F3A22;color:#5CB85F}.wc-odds{margin-left:auto;background:#2C352C;border-radius:999px;padding:4px 10px;font-weight:700;font-size:13px}.wc-leg.won .wc-odds{background:#1F3A22;color:#5CB85F}.wc-leg.lost .wc-odds{background:#3A2522;color:#EF5B51}.wc-title{display:flex;justify-content:space-between;gap:10px}.wc-title b{font-size:17px;line-height:1.3}.wc-score{text-align:right}.wc-score b{font-size:26px;color:#fff}.wc-score.live b{color:#5CB85F}.wc-score span{display:block;font-size:13px;color:#A0A6A0}.wc-score.live span{color:#5CB85F}.wc-likes{color:#A0A6A0;font-size:14px;margin:0}.k-app{display:grid;gap:10px}.k-stores{display:flex;gap:10px;flex-wrap:wrap}.k-app a.button{display:block;text-align:center;text-decoration:none;background:var(--green);color:var(--on-green);border-radius:10px;padding:12px 16px;font-weight:700;font-size:16px}.k-app a.button.secondary{display:inline-block;flex:1;background:transparent;color:var(--text);border:1px solid var(--border)}.k-app a.button[hidden]{display:none}</style>
 <script>window.WWC = {"url":"https://gvpyzzcbcvlwrqhcnrqf.supabase.co","key":"sb_publishable_IoXxY_9W4YiY8y_cW0Ztng_InPR04BO","lang":"ru","s":{"title":"Купон","by":"{{user}} поделился купоном","loading":"Загрузка…","notFound":"Купон не найден или больше не доступен.","totalOdds":"Общий коэффициент","stake":"Сумма","potential":"Возможный выигрыш","likes":"Лайков: {{n}}","status":{"pending":"Ожидает","won":"Выиграл","lost":"Проиграл","void":"Возврат"},"openApp":"Открыть в приложении","openHint":"Если приложение установлено, купон откроется в нём; комментарии можно читать и писать в приложении.","getApp":"Скачать приложение","pitch":"В WinwayStats ты делаешь футбольные прогнозы без реальных денег. Монеты бесплатны и обновляются 1-го числа каждого месяца; их нельзя купить или обменять на деньги.","single":"Одиночный","combo":"Экспресс ({{n}} матча)"},"a":{"pisagolGroup.tips":"Прогнозы","pisagolGroup.atStake":"В игре","pisagolGroup.potential":"Возм. выигрыш","pisagolGroup.netSoFar":"Пока","pisagolGroup.won":"Выиграно","pisagolGroup.points":"Очки","pisagolGroup.net":"Итого","pisagolGroup.voided":"возврат: {{n}}","pisagolGroup.atHalfTime":"Перерыв","predictions.totalOdds":"Общий коэфф.:","predictions.stake":"Сумма купона:","predictions.potential":"Возможный выигрыш:","predictions.pending":"Ожидает","predictions.won":"Выигрыш!","predictions.lost":"Проигрыш!","predictions.void":"Возврат","predictions.comboTag":"Экспресс ({{count}} матча)","predictions.comboTag_one":"Экспресс ({{count}} матч)","predictions.comboTag_few":"Экспресс ({{count}} матча)","predictions.comboTag_many":"Экспресс ({{count}} матчей)","matches.halfTimeBreak":"Перерыв","score.htShort":"1Т","date.today":"Сегодня","date.tomorrow":"Завтра","date.yesterday":"Вчера","date.monthsShort":["янв.","февр.","марта","апр.","мая","июня","июля","авг.","сент.","окт.","нояб.","дек."],"date.shortDay":"{{day}} {{month}}","myCoupons.points":"Очки"}};</script>
 <script type="module" src="/kupon.js?v=f3dc6fe1b7"></script>

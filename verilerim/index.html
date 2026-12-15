@@ -5,10 +5,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Cyg1qhKVyS1XvSyd+hQMhN5/E6YljDWuiMbT4Kj6vO4=' 'sha256-3Mvg3pnj6QPIYEMGYW/A2UWIhzF47Vk0AfHjNLSDzWE=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://gvpyzzcbcvlwrqhcnrqf.supabase.co; connect-src 'self' https://gvpyzzcbcvlwrqhcnrqf.supabase.co wss://gvpyzzcbcvlwrqhcnrqf.supabase.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>if(top!==self){document.documentElement.style.display='none';top.location=self.location.href;}</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Verilerim · WinwayStats</title>
 <meta name="description" content="WinwayStats: gerçek para olmadan futbol tahmini ve davranış farkındalığı.">
-<meta name="theme-color" content="#1d211d">
+<meta name="theme-color" content="#0b110c">
 <meta name="facebook-domain-verification" content="mmcepxg8l0q2dr0wh0cwvobyrvut7m">
 <link rel="icon" href="/favicon.png">
 <link rel="canonical" href="https://winwaystats.com/verilerim">
@@ -30,18 +30,30 @@
 <meta property="og:image" content="https://winwaystats.com/icon.png">
 <meta property="og:locale" content="tr_TR">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/style.css">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/Montserrat.woff2" crossorigin>
+<link rel="stylesheet" href="/ortak.css?v=646709d2c9">
+<link rel="stylesheet" href="/sayfa.css?v=b2657ca6cf">
 </head>
-<body>
-<header class="site"><div class="wrap">
-  <a class="brand" href="/"><img src="/icon.png" alt="" width="32" height="32">WinwayStats</a>
-  <nav class="main"><a href="/">Anasayfa</a><a href="/yazilar">Yazılar</a><a href="/verilerim" aria-current="page">Verilerim</a><a href="/hesap-silme">Hesap Silme</a></nav>
-  <div class="langs"><a href="/verilerim" hreflang="tr" aria-current="true">TR</a><a href="/en/verilerim" hreflang="en">EN</a><a href="/de/verilerim" hreflang="de">DE</a><a href="/ru/verilerim" hreflang="ru">RU</a><a href="/es/verilerim" hreflang="es">ES</a><a href="/fr/verilerim" hreflang="fr">FR</a><a href="/pt/verilerim" hreflang="pt">PT</a><a href="/it/verilerim" hreflang="it">IT</a><a href="/pl/verilerim" hreflang="pl">PL</a></div>
-</div></header>
-<main><div class="wrap">
-<h1>Verilerim</h1>
-<p class="muted">Hesabına ait bilgileri buradan görebilir ve indirebilirsin. Kupon oynamak için uygulamayı kullan.</p>
-<div id="login" hidden>
+<body class="ic">
+<div class="spot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a class="brand" href="/"><img src="/img/simge.png" alt="" width="34" height="34"><span>Winway<b>Stats</b></span></a>
+  <nav class="links"><a href="/#nasil">Nasıl çalışır</a><a href="/yazilar">Yazılar</a><a href="/verilerim" aria-current="page">Verilerim</a><a href="/#sss">SSS</a></nav>
+  <div class="nav-right">
+    <a class="btn btn-sm magnet" href="/#indir"><span class="uzun">Ücretsiz indir</span><span class="kisa">İndir</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü" data-open="Menü" data-close="Menüyü kapat"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden><div class="menu-in">
+  <div class="menu-main"><a href="/yazilar"><b>Yazılar</b><span>WinwayStats hakkında yazılar</span></a><a href="/verilerim"><b>Verilerim</b><span>Hesabındaki verileri gör</span></a><a href="/hesap-silme"><b>Hesap Silme</b><span>Hesabını ve verilerini sil</span></a><a href="mailto:info@winway.com.tr"><b>İletişim</b><span>info@winway.com.tr</span></a></div>
+  <div class="menu-cols"><div><h3>Anasayfa</h3><a href="/#nasil">Nasıl çalışır</a><a href="/#kurallar">Değişmez kurallar</a><a href="/#pisagol">Pisagol</a><a href="/#sss">Sık sorulanlar</a></div><div><h3>Kurumsal ve yasal</h3><a href="/hakkimizda">Hakkımızda</a><a href="/yarisma-kurallari">Yarışma ve Ödül Kuralları</a><a href="/gizlilik">Gizlilik Politikası</a><a href="/kvkk">KVKK Aydınlatma Metni</a><a href="/kullanici-sozlesmesi">Kullanıcı Sözleşmesi</a></div></div>
+  <div class="menu-lang"><a href="/verilerim" hreflang="tr" class="on" aria-current="true">TR</a><a href="/en/verilerim" hreflang="en">EN</a><a href="/de/verilerim" hreflang="de">DE</a><a href="/ru/verilerim" hreflang="ru">RU</a><a href="/es/verilerim" hreflang="es">ES</a><a href="/fr/verilerim" hreflang="fr">FR</a><a href="/pt/verilerim" hreflang="pt">PT</a><a href="/it/verilerim" hreflang="it">IT</a><a href="/pl/verilerim" hreflang="pl">PL</a></div>
+</div></div>
+<main id="top">
+<section class="sh"><svg class="sh-pitch" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><line x1="600" y1="0" x2="600" y2="420"/><circle cx="600" cy="210" r="120"/><rect x="-10" y="60" width="200" height="300"/><rect x="1010" y="60" width="200" height="300"/><path d="M190 140 A86 86 0 0 1 190 280"/><path d="M1010 140 A86 86 0 0 0 1010 280"/></g></svg><div class="sw"><h1>Verilerim</h1><p class="sh-lead">Hesabına ait bilgileri buradan görebilir ve indirebilirsin. Kupon oynamak için uygulamayı kullan.</p></div></section>
+<div class="sw">
+<div class="login-row"><div id="login" class="box login" hidden>
 <p class="muted">Uygulamadaki hesabınla giriş yap.</p>
 <form id="login-form">
   <label>E-posta<input id="email" type="email" autocomplete="email" required></label>
@@ -50,7 +62,7 @@
   <button id="login-btn" type="submit">Giriş Yap</button>
   <div id="login-msg" class="msg" aria-live="polite"></div>
 </form>
-</div>
+</div><img class="login-shot" src="/img/verilerim.webp" alt="" loading="lazy"></div>
 <div id="account" hidden>
   <div class="account-bar"><b id="who"></b><button id="signout" class="secondary small" type="button">Çıkış Yap</button></div>
   <div id="d-deletion" class="notice" hidden><span id="d-deletion-text"></span> <button id="d-cancel" class="secondary" type="button">Silme talebini iptal et</button></div>
@@ -69,11 +81,15 @@
     <div class="actions"><button id="d-more" class="secondary" type="button" hidden>Daha fazla göster (20 kupon)</button><button id="d-download" type="button">Verilerimi indir (JSON)</button></div>
   </div>
 </div>
-</div></main>
-<footer class="site"><div class="wrap">
-  <nav><a href="/gizlilik">Gizlilik Politikası</a><a href="/kullanici-sozlesmesi">Kullanıcı Sözleşmesi</a><a href="/kvkk">KVKK Aydınlatma Metni</a><a href="/hakkimizda">Hakkımızda</a><a href="/on-bilgilendirme">Ön Bilgilendirme Formu</a><a href="/mesafeli-satis">Mesafeli Satış Sözleşmesi</a><a href="/yarisma-kurallari">Yarışma ve Ödül Kuralları</a><a href="mailto:info@winway.com.tr">İletişim: info@winway.com.tr</a></nav>
-  <div>© 2026 Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi · MERSİS 0813151660800001 · KEP winway@hs01.kep.tr</div>
-</div></footer>
+</div>
+</main>
+<footer class="foot">
+  <div class="foot-brand"><b>WinwayStats</b><span>Winway Veri Analizi ve Yazılım Danışmanlık Hizmetleri Limited Şirketi</span><span>MERSİS 0813151660800001</span><span>KEP winway@hs01.kep.tr</span><span>© 2026 · 18+ · Gerçek Para Yok</span></div>
+  <nav aria-label="Hesap ve içerik"><h3>Hesap ve içerik</h3><a href="/yazilar">Yazılar</a><a href="/verilerim">Verilerim</a><a href="/hesap-silme">Hesap Silme</a><a href="mailto:info@winway.com.tr">İletişim</a></nav>
+  <nav aria-label="Kurumsal"><h3>Kurumsal</h3><a href="/hakkimizda">Hakkımızda</a><a href="/yarisma-kurallari">Yarışma ve Ödül Kuralları</a><a href="/mesafeli-satis">Mesafeli Satış Sözleşmesi</a><a href="/on-bilgilendirme">Ön Bilgilendirme Formu</a></nav>
+  <nav aria-label="Yasal"><h3>Yasal</h3><a href="/gizlilik">Gizlilik Politikası</a><a href="/kvkk">KVKK Aydınlatma Metni</a><a href="/kullanici-sozlesmesi">Kullanıcı Sözleşmesi</a></nav>
+</footer>
+<script src="/site.js?v=2fccc3d2f5" defer></script>
 <script>window.WW = {"url":"https://gvpyzzcbcvlwrqhcnrqf.supabase.co","key":"sb_publishable_IoXxY_9W4YiY8y_cW0Ztng_InPR04BO","siteKey":"0x4AAAAAAFQSM-0eSAvDTe0g","lang":"tr","page":"verilerim","s":{"login":{"email":"E-posta","password":"Şifre","signIn":"Giriş Yap","signOut":"Çıkış Yap","intro":"Uygulamadaki hesabınla giriş yap.","invalid":"E-posta ya da şifre hatalı.","notConfirmed":"E-posta adresin henüz doğrulanmamış. Uygulamadan giriş yapıp doğrulayabilirsin.","captcha":"Robot doğrulaması tamamlanmadı. Biraz bekleyip yeniden dene.","generic":"Bir sorun oluştu. Lütfen yeniden dene."},"myData":{"title":"Verilerim","intro":"Hesabına ait bilgileri buradan görebilir ve indirebilirsin. Kupon oynamak için uygulamayı kullan.","username":"Kullanıcı adı","balance":"Güncel bakiye","monthPoints":"Bu ayın puanı","coupons":"Toplam kupon","won":"Kazanan","lost":"Kaybeden","void":"İade","pending":"Bekleyen","recent":"Son kuponlar","cols":["Tarih","Maç","Toplam oran","Tutar","Durum","Dönen","Puan"],"empty":"Henüz kupon yok.","download":"Verilerimi indir (JSON)","pendingDeletion":"Hesabın silinme sürecinde. {{date}} tarihinde kalıcı olarak silinecek.","more":"Daha fazla göster (20 kupon)","shown":"{{shown}} / {{total}} kupon gösteriliyor","tapHint":"Ayrıntısını görmek için kupona tıkla.","detailCols":["Maç","Tahmin","Oran","Sonuç"],"statsTitle":"İstatistiklerim","resultsChart":"Kupon sonuçları","loading":"Veriler yükleniyor…","appNote":"Uygulamanın ana sayfasındaki verilerin aynısı. Davranış analizleri 12 saatte bir güncellenir.","cancelDeletion":"Silme talebini iptal et","cancelled":"Silme talebin iptal edildi."},"del":{"title":"Hesap Silme","intro":"WinwayStats hesabını uygulamadan (Ayarlar > Hesabı Sil) ya da bu sayfadan silebilirsin.","rules":["Talepten sonra hesap 30 gün bekler. Bu sürede uygulamaya giriş yaparsan talep iptal olur.","30 gün sonunda hesabın ve kişisel verilerin (ad, e-posta, telefon, doğum tarihi, favoriler, takip, anket oyları, maç yorumları, beğeniler, etiketler, şikâyetler, engellemeler) kalıcı olarak silinir.","Kupon ve sanal coin kayıtları silinmez; hesabınla bağlantısı kaldırılır ve yalnızca anonim istatistiklerde kullanılır.","Aktif aboneliğin varsa hesabı silmek aboneliği iptal etmez; ödeme uygulama mağazası üzerinden sürer. Silmeden önce aboneliğini App Store ya da Google Play'den iptal et."],"confirm":"Hesabımın silinmesini istiyorum.","button":"Silme talebini gönder","done":"Talebin alındı. Hesabın {{date}} tarihinde silinecek. Bu tarihe kadar uygulamaya giriş yaparsan talep iptal olur.","already":"Hesabın zaten silinme sürecinde ({{date}})."},"status":{"won":"Kazandı","lost":"Kaybetti","void":"İade","pending":"Bekliyor"}}};</script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTurnstileLoad" async defer></script>
 <script src="/js/supabase.js?v=16aeff365b" defer></script>
