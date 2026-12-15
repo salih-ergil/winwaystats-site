@@ -229,8 +229,11 @@ async function showMyData(user, profile) {
   // Özet kutuları
   const count = (st) => coupons.filter((c) => c.status === st).length;
   const start = monthStartTr();
-  const monthSettled = coupons.filter((c) => c.status !== 'pending' && c.points != null && c.settledAt && Date.parse(c.settledAt) >= start);
-  const monthPoints = monthSettled.reduce((a, c) => a + c.points, 0);
+  // Uygulamadaki monthPointsOf ile aynı (2026-12-15): puan kuponun oynandığı aya yazılır, haftalık ek puan dahil
+  const monthSettled = coupons.filter((c) => c.status !== 'pending' && c.points != null && Date.parse(c.createdAt) >= start);
+  const bonusRes = await client.rpc('my_start_bonus');
+  const monthBonus = (bonusRes.data ?? []).map((b) => ({ at: Date.parse(`${b.end}T00:00:00+03:00`), points: Number(b.points) })).filter((b) => b.at >= start);
+  const monthPoints = monthSettled.reduce((a, c) => a + c.points, 0) + monthBonus.reduce((a, b) => a + b.points, 0);
   $('d-balance').textContent = `₵${n0(balance.current)}`;
   $('d-points').textContent = F.formatNumber(monthPoints, 2);
   $('d-coupons').textContent = n0(coupons.length);
@@ -313,7 +316,8 @@ async function showMyData(user, profile) {
   const trDay = (ms) => new Date(ms + 3 * 3600000).getUTCDate();
   const today = trDay(now);
   const perDay = Array.from({ length: today }, () => 0);
-  for (const c of monthSettled) perDay[trDay(Date.parse(c.settledAt)) - 1] += c.points;
+  for (const c of monthSettled) perDay[trDay(Date.parse(c.createdAt)) - 1] += c.points;
+  for (const b of monthBonus) perDay[trDay(b.at) - 1] += b.points;
   fillCard('c-points', 
     el('h2', {}, T.cards.pointsTitle),
     el('p', { class: 'muted' }, `${m.monthPoints}: ${F.formatNumber(monthPoints, 2)}`),
