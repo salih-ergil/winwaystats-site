@@ -207,3 +207,20 @@ table.inner td { white-space: normal; }
 .k-app a.button.secondary{box-shadow:none}
 .legal section[id]{scroll-margin-top:0}
 button.pk-btn{box-shadow:none;font-weight:400}
+
+/* duruş sayfası (/durusumuz) */
+.durus h2{margin-top:64px;text-wrap:balance}
+.durus .buyuk{font-family:Mont;font-weight:800;font-size:clamp(26px,3.6vw,40px);line-height:1.22;letter-spacing:-.02em;color:var(--green);margin:56px 0;text-wrap:balance}
+.durus .buyuk:last-child{margin-bottom:0}
+.durus blockquote{margin:30px 0 34px;padding:4px 0 4px 26px;border-left:3px solid var(--green);font-size:1.25em;line-height:1.5;font-weight:600;color:var(--text)}
+.sinir{list-style:none;margin:24px 0 0;padding:0}
+.sinir li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px 26px;padding:20px 0;border-top:1px solid var(--line);line-height:1.5}
+.sinir li:last-child{border-bottom:1px solid var(--line)}
+.sinir span{color:#cfdad0}
+.destek{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:center;margin:44px 0 0;padding:clamp(24px,3.4vw,36px);border-radius:22px;background:var(--surface-high);border:1px solid var(--border)}
+.destek h2{margin:0 0 10px}
+.destek p{margin:0}
+main .destek-no{display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px 24px;border-radius:16px;background:var(--green);color:var(--on-green);text-align:center}
+.destek-no b{font-family:Mont;font-weight:900;font-size:44px;line-height:1}
+.destek-no span{font-size:14px;font-weight:600}
+@media (max-width:620px){.sinir li,.destek{grid-template-columns:minmax(0,1fr)}.durus h2{margin-top:50px}}
